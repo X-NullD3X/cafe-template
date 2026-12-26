@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Sunlit oak cafe counter with glass pour-over carafe, stoneware vase, and soft morning window light">
+  <defs>
+  <filter id="paper-grain" x="0%" y="0%" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="3" seed="14" result="noise"/>
+    <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+    <feComponentTransfer in="mono" result="soft"><feFuncA type="linear" slope="0.04"/></feComponentTransfer>
+    <feBlend in="SourceGraphic" in2="soft" mode="multiply"/>
+  </filter>
+  <filter id="soft-shadow" x="-15%" y="-15%" width="130%" height="140%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="10"/>
+    <feOffset dx="0" dy="10"/>
+    <feComponentTransfer><feFuncA type="linear" slope="0.11"/></feComponentTransfer>
+    <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF9F5"/><stop offset="100%" stop-color="#ECE7DC"/>
+    </linearGradient>
+    <linearGradient id="oak" x1="0" y1="0" x2="1" y2="0.2">
+      <stop offset="0%" stop-color="#EADAC4"/><stop offset="100%" stop-color="#D7BE9F"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.58"/><stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#wall)" filter="url(#paper-grain)"/>
+  <polygon points="100,0 250,0 130,420 -20,420" fill="url(#sun)"/>
+  <polygon points="320,0 470,0 350,420 200,420" fill="url(#sun)"/>
+  <rect x="116" y="138" width="236" height="10" rx="5" fill="#DFCBB0"/>
+  <path d="M156,138 L162,102 C164,96 202,96 204,102 L210,138 Z" fill="#F3F6EE" stroke="#D5DEC8" stroke-width="1.2"/>
+  <path d="M242,138 L248,108 C250,102 288,102 290,108 L296,138 Z" fill="#F8F2EC" stroke="#DFD4C8" stroke-width="1.2"/>
+  <polygon points="0,378 800,378 800,520 0,520" fill="url(#oak)"/>
+  <rect x="0" y="518" width="800" height="82" fill="#C4A886"/>
+  <!-- Stoneware vase & eucalyptus branch -->
+  <g filter="url(#soft-shadow)">
+    <path d="M598,278 C606,232 630,192 668,154" fill="none" stroke="#5B7356" stroke-width="2.6" stroke-linecap="round"/>
+    <ellipse cx="606" cy="204" rx="18" ry="11" transform="rotate(-32 606 204)" fill="#8EAD85"/>
+    <ellipse cx="644" cy="186" rx="18" ry="11" transform="rotate(18 644 186)" fill="#77996F"/>
+    <ellipse cx="668" cy="154" rx="15" ry="9" transform="rotate(-14 668 154)" fill="#B8D4B0"/>
+    <path d="M578,274 L618,274 C622,298 644,326 644,376 C644,412 624,424 598,424 C572,424 552,412 552,376 C552,326 574,298 578,274 Z" fill="#FAF8F3" stroke="#D9D3C7" stroke-width="1.4"/>
+  </g>
+  <!-- Glass coffee carafe + ceramic mug -->
+  <g filter="url(#soft-shadow)">
+    <path d="M242,306 L306,306 L332,424 C334,436 214,436 216,424 Z" fill="#FFFFFF" fill-opacity="0.76" stroke="#D5CFC4" stroke-width="1.6"/>
+    <path d="M228,370 L320,370 L330,420 C332,430 216,430 218,420 Z" fill="#8C6242" opacity="0.86"/>
+    <path d="M306,326 C336,326 338,382 320,388" fill="none" stroke="#D5CFC4" stroke-width="6" stroke-linecap="round"/>
+    <path d="M398,358 C398,408 416,436 448,436 C480,436 498,408 498,358 Z" fill="#FAF8F3" stroke="#DCD8CE" stroke-width="1.5"/>
+    <ellipse cx="448" cy="358" rx="50" ry="14" fill="#9E7452"/>
+  </g>
+</svg>

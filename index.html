@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Asagiri 朝霧 — Uji Ceremonial Matcha House</title>
-  <meta name="description" content="Asagiri Matcha House — first-harvest single-cultivar Uji matcha stone-milled daily, hand-whisked bowls, velvet oat lattes, and seasonal Kyoto wagashi.">
+  <title>Linden — Neighborhood Cafe &amp; Kitchen</title>
+  <meta name="description" content="Linden Cafe &amp; Kitchen — seasonal small-batch coffee, ceremonial tea, morning pastries baked daily, and warm all-day kitchen plates.">
   <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,27 +14,25 @@
 <body data-page="home">
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <!-- Harvest Announcement Ribbon -->
-  <div class="announcement-bar" id="announcement-bar" role="region" aria-label="Seasonal harvest notice">
+  <div class="announcement-bar" id="announcement-bar" role="region" aria-label="Seasonal cafe notice">
     <div class="container announcement-inner">
       <span class="announcement-dot" aria-hidden="true"></span>
-      <p id="announcement-text">Spring Ichibancha Harvest · Single-cultivar Uji Samidori &amp; Gokou stone-milled daily</p>
+      <p id="announcement-text">Seasonal Menu Live · Fresh house roasts, morning pastries &amp; all-day kitchen plates</p>
     </div>
   </div>
 
-  <!-- Sticky Minimal Navigation Header -->
   <header class="site-header" id="site-header">
     <div class="container header-inner">
-      <a class="brand-mark" href="./index.html" aria-label="Asagiri Matcha House — Home">
-        <span class="brand-name">Asagiri</span>
-        <span class="brand-jp" lang="ja">朝霧</span>
+      <a class="brand-mark" href="./index.html" aria-label="Linden Cafe &amp; Kitchen — Home">
+        <span class="brand-name">Linden</span>
+        <span class="brand-jp">Cafe &amp; Kitchen</span>
       </a>
 
       <nav class="desktop-nav" aria-label="Primary navigation">
         <a href="./index.html" class="nav-link is-current" aria-current="page">Home</a>
         <a href="./menu.html" class="nav-link">Menu</a>
-        <a href="./cultivars.html" class="nav-link">Cultivars</a>
-        <a href="./ritual.html" class="nav-link">Whisking Ritual</a>
+        <a href="./origins.html" class="nav-link">Origins</a>
+        <a href="./craft.html" class="nav-link">Brew Guide</a>
         <a href="./visit.html" class="nav-link">Visit</a>
       </nav>
 
@@ -43,7 +41,7 @@
           type="button"
           class="bag-trigger"
           id="open-bag-btn"
-          aria-label="Open Tasting Bag"
+          aria-label="Open Order Bag"
           aria-controls="bag-drawer"
           aria-expanded="false"
         >
@@ -51,7 +49,7 @@
             <path d="M6 8h12l-1 12H7L6 8Z"/>
             <path d="M9 8V6a3 3 0 0 1 6 0v2"/>
           </svg>
-          <span class="bag-trigger-label">Tasting Bag</span>
+          <span class="bag-trigger-label">Order Bag</span>
           <span class="bag-count-badge" id="bag-count-badge" aria-live="polite">0</span>
         </button>
 
@@ -80,10 +78,10 @@
       <div class="mobile-nav-clip">
         <div class="container mobile-nav-inner">
           <a href="./index.html" class="mobile-nav-link is-current" aria-current="page">Home</a>
-          <a href="./menu.html" class="mobile-nav-link">Seasonal Menu</a>
-          <a href="./cultivars.html" class="mobile-nav-link">Uji Single Cultivars</a>
-          <a href="./ritual.html" class="mobile-nav-link">Whisking Ritual</a>
-          <a href="./visit.html" class="mobile-nav-link">Visit &amp; Tea Counter</a>
+          <a href="./menu.html" class="mobile-nav-link">Cafe &amp; Kitchen Menu</a>
+          <a href="./origins.html" class="mobile-nav-link">Roasts &amp; Origins</a>
+          <a href="./craft.html" class="mobile-nav-link">Brew Guide</a>
+          <a href="./visit.html" class="mobile-nav-link">Visit &amp; Reservations</a>
         </div>
       </div>
     </nav>
@@ -93,42 +91,42 @@
     <div class="container">
       <div class="data-error-banner" id="data-error-banner" role="alert" hidden>
         <div>
-          <p class="data-error-title">We couldn’t load today’s tea bar list.</p>
+          <p class="data-error-title">We couldn’t load today’s cafe details.</p>
           <p class="data-error-copy" id="data-error-copy">Please check your connection and try refreshing.</p>
         </div>
         <button type="button" class="btn btn-secondary btn-sm" id="data-retry-btn">Try Again</button>
       </div>
     </div>
 
-    <!-- Editorial Asymmetrical Hero -->
+    <!-- Editorial Hero -->
     <section class="hero-section" aria-labelledby="hero-heading">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow" id="hero-eyebrow">UJI, KYOTO · STONE-MILLED DAILY</p>
+          <p class="eyebrow" id="hero-eyebrow">NEIGHBORHOOD CAFE &amp; KITCHEN · OPEN DAILY</p>
           <h1 class="hero-title" id="hero-heading">
-            Quiet mornings, whisked from <em>first-harvest</em> leaves.
+            Warm mornings, brewed fresh and served <em>from scratch</em>.
           </h1>
           <p class="hero-description" id="hero-description">
-            We direct-source single-cultivar ceremonial tencha from partner family gardens in Uji and Wazuka, stone-milled in small batches and whisked to order alongside seasonal wagashi.
+            Small-batch seasonal espresso, single-origin pour-overs, laminated pastries baked every dawn, and simple all-day kitchen plates in a sunlit dining room.
           </p>
 
           <div class="hero-cta-row">
             <a href="./menu.html" class="btn btn-primary">Explore the Menu</a>
-            <a href="./ritual.html" class="btn btn-secondary">Whisking Ritual</a>
+            <a href="./visit.html" class="btn btn-secondary">Reserve a Table</a>
           </div>
 
-          <dl class="hero-stats" id="hero-stats" aria-label="Tea house craft metrics">
+          <dl class="hero-stats" id="hero-stats" aria-label="Cafe highlights">
             <div class="hero-stat">
-              <dt>Soft Spring Water</dt>
-              <dd class="tabular">78°C</dd>
+              <dt>Precision Brew Water</dt>
+              <dd class="tabular">93°C</dd>
             </div>
             <div class="hero-stat">
-              <dt>Shade-Grown Leaves</dt>
-              <dd class="tabular">21 Days</dd>
+              <dt>Baked Fresh Daily</dt>
+              <dd class="tabular">6:00 AM</dd>
             </div>
             <div class="hero-stat">
-              <dt>Granite Stone Mill</dt>
-              <dd class="tabular">40g / hr</dd>
+              <dt>Seasonal Roasts</dt>
+              <dd class="tabular">Small-Batch</dd>
             </div>
           </dl>
         </div>
@@ -137,8 +135,8 @@
           <figure class="hero-figure">
             <img
               id="hero-image"
-              src="./assets/hero-matcha-bowl.svg"
-              alt="Freshly whisked Uji matcha with fine jade micro-foam inside a handmade speckled ceramic chawan resting on a blonde hinoki wood tray"
+              src="./assets/hero-cafe-table.svg"
+              alt="Morning ceramic latte cup with micro-foam art, flaky croissant on a stoneware plate, and sunlit wooden cafe table"
               width="800"
               height="600"
               decoding="async"
@@ -146,22 +144,22 @@
             <figcaption class="hero-pour-note" id="hero-pour-note">
               <span class="pour-kicker">
                 <span class="pour-dot" aria-hidden="true"></span>
-                <span id="pour-label">Now Pouring</span>
+                <span id="pour-label">House Feature</span>
               </span>
-              <strong class="pour-title" id="pour-title">Uji Samidori</strong>
-              <span class="pour-notes" id="pour-notes">Sweet walnut, cocoa nibs &amp; velvet umami</span>
+              <strong class="pour-title" id="pour-title">Ethiopia Yirgacheffe</strong>
+              <span class="pour-notes" id="pour-notes">Bergamot blossom, sweet peach &amp; honeyed finish</span>
             </figcaption>
           </figure>
         </div>
       </div>
     </section>
 
-    <!-- Three-Pillar Craft & Tea House Atmosphere Band -->
+    <!-- Three-Pillar Cafe & Kitchen Band -->
     <section class="pillars-section" aria-labelledby="pillars-heading">
       <div class="container">
         <div class="section-header section-header-compact">
-          <p class="eyebrow">CRAFT &amp; ORIGIN</p>
-          <h2 class="section-title" id="pillars-heading">Rooted in Uji stillness, prepared by hand.</h2>
+          <p class="eyebrow">CAFE &amp; KITCHEN</p>
+          <h2 class="section-title" id="pillars-heading">Thoughtful coffee, warm bakery, and simple plates.</h2>
         </div>
 
         <div class="pillars-grid" id="pillars-grid">
@@ -175,43 +173,43 @@
       <div class="container">
         <div class="home-directory-head">
           <div class="section-header section-header-flush">
-            <p class="eyebrow">INSIDE THE TEA HOUSE</p>
+            <p class="eyebrow">INSIDE LINDEN</p>
             <h2 class="section-title" id="directory-heading">Explore at your own pace.</h2>
           </div>
 
           <span class="status-pill" id="live-status-pill" aria-live="polite">
             <span class="status-dot" aria-hidden="true"></span>
-            <span id="live-status-text">Checking Portland counter hours…</span>
+            <span id="live-status-text">Checking cafe hours…</span>
           </span>
         </div>
 
         <div class="directory-grid">
-          <a href="./cultivars.html" class="directory-card">
+          <a href="./origins.html" class="directory-card">
             <span class="directory-num tabular">01</span>
-            <h3 class="directory-title">Four Leaves of Kyoto</h3>
-            <p class="directory-desc">Compare Samidori, Okumidori, Gokou, and Saemidori across umami depth, sweetness, and shading practice.</p>
+            <h3 class="directory-title">Roasts &amp; Tea Origins</h3>
+            <p class="directory-desc">Compare our house espresso blend, seasonal single-origin coffees, and first-harvest tea across body, aroma, and sweetness.</p>
             <span class="pillar-link">
-              <span>Explore Cultivars</span>
+              <span>Explore Origins</span>
               <span class="pillar-link-arrow" aria-hidden="true">→</span>
             </span>
           </a>
 
-          <a href="./ritual.html" class="directory-card">
+          <a href="./craft.html" class="directory-card">
             <span class="directory-num tabular">02</span>
-            <h3 class="directory-title">Usucha &amp; Koicha Ritual</h3>
-            <p class="directory-desc">Step-by-step water ratios, cooling temperatures, and a guided 18-second &amp; 30-second bamboo whisking timer.</p>
+            <h3 class="directory-title">Pour-Over &amp; Espresso Guide</h3>
+            <p class="directory-desc">Step-by-step brew ratios, water temperatures, and an interactive guided timer for home brewers.</p>
             <span class="pillar-link">
-              <span>Open Whisking Guide</span>
+              <span>Open Brew Guide</span>
               <span class="pillar-link-arrow" aria-hidden="true">→</span>
             </span>
           </a>
 
           <a href="./visit.html" class="directory-card">
             <span class="directory-num tabular">03</span>
-            <h3 class="directory-title">Ten Seats Along Hinoki</h3>
-            <p class="directory-desc">Check live Portland counter hours, reserve a quiet seat at our laptop-free tea bar, or join the seasonal harvest letter.</p>
+            <h3 class="directory-title">Tables &amp; Dining Room</h3>
+            <p class="directory-desc">Check live daily hours, reserve a sunlit table for coffee or brunch, or join our seasonal menu newsletter.</p>
             <span class="pillar-link">
-              <span>Plan Your Visit</span>
+              <span>Visit &amp; Reserve</span>
               <span class="pillar-link-arrow" aria-hidden="true">→</span>
             </span>
           </a>
@@ -220,17 +218,16 @@
     </section>
   </main>
 
-  <!-- Serene Minimal Footer -->
   <footer class="site-footer" id="site-footer">
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand-col">
           <a class="brand-mark" href="./index.html">
-            <span class="brand-name">Asagiri</span>
-            <span class="brand-jp" lang="ja">朝霧</span>
+            <span class="brand-name">Linden</span>
+            <span class="brand-jp">Cafe &amp; Kitchen</span>
           </a>
           <p class="footer-tagline" id="footer-tagline">
-            First-harvest Uji matcha, whisked to quiet perfection.
+            Seasonal coffee, warm pastries, and unhurried neighborhood plates.
           </p>
         </div>
 
@@ -238,25 +235,25 @@
           <h3 class="footer-heading">Explore</h3>
           <ul>
             <li><a href="./index.html">Home</a></li>
-            <li><a href="./menu.html">Seasonal Menu</a></li>
-            <li><a href="./cultivars.html">Uji Cultivars</a></li>
-            <li><a href="./ritual.html">Whisking Ritual</a></li>
+            <li><a href="./menu.html">Menu</a></li>
+            <li><a href="./origins.html">Origins</a></li>
+            <li><a href="./craft.html">Brew Guide</a></li>
             <li><a href="./visit.html">Visit &amp; Hours</a></li>
           </ul>
         </nav>
 
         <div class="footer-origin-col">
-          <h3 class="footer-heading">Origin &amp; Hours</h3>
+          <h3 class="footer-heading">Sourcing &amp; Hours</h3>
           <p class="footer-origin-copy" id="footer-origin">
-            Direct-trade ceremonial tencha sourced from family estates in Uji &amp; Wazuka, Kyoto.
+            Direct-trade seasonal coffee, artisanal tea, and locally sourced bakery &amp; kitchen ingredients.
           </p>
-          <p class="footer-hours tabular">Mon–Fri 8:00 AM – 6:00 PM · Sat–Sun 9:00 AM – 6:30 PM</p>
+          <p class="footer-hours tabular">Mon–Fri 7:00 AM – 6:00 PM · Sat–Sun 8:00 AM – 7:00 PM</p>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <p>© <span id="footer-year">2026</span> Asagiri Matcha House. All rights reserved.</p>
-        <p class="footer-mode-note">Pearl District, Portland · Direct-Trade Uji Tea</p>
+        <p>© <span id="footer-year">2026</span> Linden Cafe &amp; Kitchen. All rights reserved.</p>
+        <p class="footer-mode-note">240 Maple Street · Neighborhood Cafe &amp; Kitchen</p>
       </div>
     </div>
   </footer>

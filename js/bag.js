@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Tasting Bag Drawer (Keyed In-Place Updates, Edit Action, Max Cap & Catalog Sync)
+   Order Bag Drawer (Keyed In-Place Updates, Edit Action, Max Cap & Catalog Sync)
    ========================================================================== */
 
 import { state, STORAGE_KEYS, MAX_ITEM_QTY, safeStorageGet, safeStorageSet } from './state.js';
@@ -20,10 +20,6 @@ function persistBag() {
   safeStorageSet(STORAGE_KEYS.bag, state.bag);
 }
 
-/**
- * Reconciles persisted localStorage items against current menu.json catalog
- * so item names, prices, options, and max qty (12) are always authoritative.
- */
 export function loadBagFromStorage() {
   const saved = safeStorageGet(STORAGE_KEYS.bag, []);
   if (!Array.isArray(saved) || !state.menu) {
@@ -64,16 +60,16 @@ export function loadBagFromStorage() {
       const sweetness = opts.sweetness.some((s) => s.id === rawSel.sweetness)
         ? rawSel.sweetness
         : 'unsweetened';
-      const cultivarUpgrade = catalogItem.allowCultivarUpgrade
-        ? opts.cultivarUpgrades.some((c) => c.id === rawSel.cultivarUpgrade)
-          ? rawSel.cultivarUpgrade
-          : 'house-samidori'
+      const originUpgrade = catalogItem.allowOriginUpgrade
+        ? opts.originUpgrades.some((o) => o.id === rawSel.originUpgrade)
+          ? rawSel.originUpgrade
+          : 'house-blend'
         : null;
 
-      const selections = { temp, milk, sweetness, cultivarUpgrade };
+      const selections = { temp, milk, sweetness, originUpgrade };
       const unitPrice = computeUnitPriceForSelections(catalogItem, selections, opts);
       const mods = buildModLabels(catalogItem, selections, opts);
-      const signature = `${catalogItem.id}::${temp}|${milk || ''}|${sweetness}|${cultivarUpgrade || ''}`;
+      const signature = `${catalogItem.id}::${temp}|${milk || ''}|${sweetness}|${originUpgrade || ''}`;
 
       const existing = reconciled.find((r) => r.signature === signature);
       if (existing) {
@@ -154,9 +150,7 @@ export function addOrUpdateBagEntry(entry, replacingSignature = null) {
     const nextQty = Math.min(MAX_ITEM_QTY, existing.qty + entry.qty);
     const capped = existing.qty + entry.qty > MAX_ITEM_QTY;
     existing.qty = nextQty;
-    if (capped) {
-      showToast(`Maximum ${MAX_ITEM_QTY} per offering reached`);
-    }
+    if (capped) showToast(`Maximum ${MAX_ITEM_QTY} per item reached`);
   } else {
     state.bag.push({ ...entry, qty: Math.min(MAX_ITEM_QTY, Math.max(1, entry.qty)) });
   }
@@ -181,7 +175,7 @@ export function quickAddItemToBag(itemId) {
     selections: null
   });
 
-  showToast(`Added ${item.name} to Tasting Bag`);
+  showToast(`Added ${item.name} to Order Bag`);
 }
 
 function updateBagQty(signature, delta) {
@@ -194,7 +188,7 @@ function updateBagQty(signature, delta) {
     return;
   }
   if (nextQty > MAX_ITEM_QTY) {
-    showToast(`Maximum ${MAX_ITEM_QTY} per offering reached`);
+    showToast(`Maximum ${MAX_ITEM_QTY} per item reached`);
     return;
   }
 
@@ -210,7 +204,6 @@ function removeBagItem(signature) {
   persistBag();
   renderBag();
 
-  // Move focus cleanly to the next bag item or browse/close button
   const listEl = byId('bag-items-list');
   const remainingItems = listEl ? Array.from(listEl.children) : [];
   if (remainingItems.length > 0) {
@@ -223,45 +216,47 @@ function removeBagItem(signature) {
   }
 }
 
-function getSmartWagashiRecommendation() {
+function getSmartBakeryRecommendation() {
   if (!state.menu || state.bag.length === 0) return null;
-  if (state.bag.some((entry) => entry.category === 'wagashi')) return null;
+  if (state.bag.some((entry) => entry.category === 'bakery' || entry.category === 'kitchen')) return null;
 
-  const wagashiItems = state.menu.items.filter((item) => item.category === 'wagashi');
-  if (wagashiItems.length === 0) return null;
+  const foodItems = state.menu.items.filter((item) => item.category === 'bakery' || item.category === 'kitchen');
+  if (foodItems.length === 0) return null;
 
-  const latestDrink = [...state.bag].reverse().find((entry) => entry.category !== 'wagashi');
+  const latestDrink = [...state.bag]
+    .reverse()
+    .find((entry) => entry.category !== 'bakery' && entry.category !== 'kitchen');
   if (latestDrink && latestDrink.pairing) {
     const pairingLower = latestDrink.pairing.toLowerCase();
-    const matched = wagashiItems.find(
-      (w) =>
-        w.name.toLowerCase().includes(pairingLower) ||
-        pairingLower.includes(w.name.toLowerCase().split(' ')[0])
+    const matched = foodItems.find(
+      (f) =>
+        f.name.toLowerCase().includes(pairingLower) ||
+        pairingLower.includes(f.name.toLowerCase().split(' ')[0])
     );
     if (matched) {
-      return { item: matched, reason: `Pairs naturally with your ${latestDrink.name}.` };
+      return { item: matched, reason: `Pairs nicely with your ${latestDrink.name}.` };
     }
   }
 
-  const fallbackPastry = wagashiItems.find((w) => w.id === 'yuzu-shortbread') || wagashiItems[0];
+  const fallbackPastry = foodItems.find((f) => f.id === 'butter-croissant') || foodItems[0];
   return {
     item: fallbackPastry,
-    reason: 'A gentle sweet contrast to round out ceremonial umami.'
+    reason: 'Freshly baked this morning to pair with coffee or tea.'
   };
 }
 
 function computeBagTotals() {
   let totalItems = 0;
   let subtotal = 0;
-  let drinkCount = 0;
+  let prepUnits = 0;
 
   for (const row of state.bag) {
     totalItems += row.qty;
     subtotal += row.unitPrice * row.qty;
-    if (row.category !== 'wagashi') drinkCount += row.qty;
+    if (row.category !== 'bakery') prepUnits += row.qty;
   }
 
-  const prepMins = Math.min(18, Math.max(4, 4 + drinkCount * 2));
+  const prepMins = Math.min(20, Math.max(4, 4 + prepUnits * 2));
   return { totalItems, subtotal, prepMins };
 }
 
@@ -309,10 +304,6 @@ function updateBagItemElementInPlace(li, row) {
   if (incBtn) incBtn.disabled = row.qty >= MAX_ITEM_QTY;
 }
 
-/**
- * Reconciles bag items by signature in-place so clicking + / - with keyboard
- * never tears down the focused button.
- */
 function syncBagListInPlace(listEl) {
   const existingMap = new Map();
   Array.from(listEl.children).forEach((li) => {
@@ -329,15 +320,11 @@ function syncBagListInPlace(listEl) {
 
   state.bag.forEach((row, index) => {
     let li = existingMap.get(row.signature);
-    if (li) {
-      updateBagItemElementInPlace(li, row);
-    } else {
-      li = createBagItemElement(row);
-    }
+    if (li) updateBagItemElementInPlace(li, row);
+    else li = createBagItemElement(row);
+
     const currentAtIndex = listEl.children[index];
-    if (currentAtIndex !== li) {
-      listEl.insertBefore(li, currentAtIndex || null);
-    }
+    if (currentAtIndex !== li) listEl.insertBefore(li, currentAtIndex || null);
   });
 }
 
@@ -379,7 +366,7 @@ export function renderBag() {
   if (prepEl) prepEl.textContent = `~${prepMins} mins`;
   if (subEl) subEl.textContent = formatPrice(subtotal);
 
-  const suggestion = getSmartWagashiRecommendation();
+  const suggestion = getSmartBakeryRecommendation();
   if (suggestion && suggestion.item && nudgeEl) {
     const titleEl = byId('pairing-nudge-title');
     const copyEl = byId('pairing-nudge-copy');
@@ -441,7 +428,12 @@ export function closeBagDrawer({ restoreFocus = true } = {}) {
 
   syncBodyOverlayState();
 
-  if (restoreFocus && state.lastDrawerFocus && typeof state.lastDrawerFocus.focus === 'function' && state.lastDrawerFocus.isConnected) {
+  if (
+    restoreFocus &&
+    state.lastDrawerFocus &&
+    typeof state.lastDrawerFocus.focus === 'function' &&
+    state.lastDrawerFocus.isConnected
+  ) {
     state.lastDrawerFocus.focus();
   }
 }
@@ -457,8 +449,8 @@ function showPickupSlip() {
   const subEl = byId('receipt-subtotal');
   const listEl = byId('receipt-items-list');
 
-  if (codeEl) codeEl.textContent = `Slip #ASG-${orderNumber}`;
-  if (metaEl) metaEl.textContent = `Estimated ready in ~${prepMins} mins at ${state.cafe?.location?.addressLine1 || '418 NW 11th Ave'}`;
+  if (codeEl) codeEl.textContent = `Slip #LND-${orderNumber}`;
+  if (metaEl) metaEl.textContent = `Estimated ready in ~${prepMins} mins at ${state.cafe?.location?.addressLine1 || '240 Maple Street'}`;
   if (subEl) subEl.textContent = formatPrice(subtotal);
 
   if (listEl) {
@@ -560,7 +552,7 @@ export function bindBagEvents() {
       persistBag();
       resetReceiptViewIfShowing();
       renderBag();
-      showToast('Started a fresh Tasting Bag');
+      showToast('Started a fresh Order Bag');
     });
   }
 }

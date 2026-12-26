@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Seasonal Menu — Asagiri 朝霧 Matcha House</title>
-  <meta name="description" content="Explore Asagiri Matcha House’s seasonal menu of whisked ceremonial Uji bowls, velvet oat lattes, charcoal-roasted hojicha, and handmade Kyoto wagashi.">
+  <title>Menu — Linden Cafe &amp; Kitchen</title>
+  <meta name="description" content="Explore Linden Cafe &amp; Kitchen’s menu of espresso, pour-over coffee, tea, seasonal drinks, morning pastries, and all-day kitchen plates.">
   <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,25 +14,25 @@
 <body data-page="menu">
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <div class="announcement-bar" id="announcement-bar" role="region" aria-label="Seasonal harvest notice">
+  <div class="announcement-bar" id="announcement-bar" role="region" aria-label="Seasonal cafe notice">
     <div class="container announcement-inner">
       <span class="announcement-dot" aria-hidden="true"></span>
-      <p id="announcement-text">Spring Ichibancha Harvest · Single-cultivar Uji Samidori &amp; Gokou stone-milled daily</p>
+      <p id="announcement-text">Seasonal Menu Live · Fresh house roasts, morning pastries &amp; all-day kitchen plates</p>
     </div>
   </div>
 
   <header class="site-header" id="site-header">
     <div class="container header-inner">
-      <a class="brand-mark" href="./index.html" aria-label="Asagiri Matcha House — Home">
-        <span class="brand-name">Asagiri</span>
-        <span class="brand-jp" lang="ja">朝霧</span>
+      <a class="brand-mark" href="./index.html" aria-label="Linden Cafe &amp; Kitchen — Home">
+        <span class="brand-name">Linden</span>
+        <span class="brand-jp">Cafe &amp; Kitchen</span>
       </a>
 
       <nav class="desktop-nav" aria-label="Primary navigation">
         <a href="./index.html" class="nav-link">Home</a>
         <a href="./menu.html" class="nav-link is-current" aria-current="page">Menu</a>
-        <a href="./cultivars.html" class="nav-link">Cultivars</a>
-        <a href="./ritual.html" class="nav-link">Whisking Ritual</a>
+        <a href="./origins.html" class="nav-link">Origins</a>
+        <a href="./craft.html" class="nav-link">Brew Guide</a>
         <a href="./visit.html" class="nav-link">Visit</a>
       </nav>
 
@@ -41,7 +41,7 @@
           type="button"
           class="bag-trigger"
           id="open-bag-btn"
-          aria-label="Open Tasting Bag"
+          aria-label="Open Order Bag"
           aria-controls="bag-drawer"
           aria-expanded="false"
         >
@@ -49,7 +49,7 @@
             <path d="M6 8h12l-1 12H7L6 8Z"/>
             <path d="M9 8V6a3 3 0 0 1 6 0v2"/>
           </svg>
-          <span class="bag-trigger-label">Tasting Bag</span>
+          <span class="bag-trigger-label">Order Bag</span>
           <span class="bag-count-badge" id="bag-count-badge" aria-live="polite">0</span>
         </button>
 
@@ -78,10 +78,10 @@
       <div class="mobile-nav-clip">
         <div class="container mobile-nav-inner">
           <a href="./index.html" class="mobile-nav-link">Home</a>
-          <a href="./menu.html" class="mobile-nav-link is-current" aria-current="page">Seasonal Menu</a>
-          <a href="./cultivars.html" class="mobile-nav-link">Uji Single Cultivars</a>
-          <a href="./ritual.html" class="mobile-nav-link">Whisking Ritual</a>
-          <a href="./visit.html" class="mobile-nav-link">Visit &amp; Tea Counter</a>
+          <a href="./menu.html" class="mobile-nav-link is-current" aria-current="page">Cafe &amp; Kitchen Menu</a>
+          <a href="./origins.html" class="mobile-nav-link">Roasts &amp; Origins</a>
+          <a href="./craft.html" class="mobile-nav-link">Brew Guide</a>
+          <a href="./visit.html" class="mobile-nav-link">Visit &amp; Reservations</a>
         </div>
       </div>
     </nav>
@@ -91,8 +91,8 @@
     <div class="container">
       <div class="data-error-banner" id="data-error-banner" role="alert" hidden>
         <div>
-          <p class="data-error-title">We couldn’t load today’s tea bar list.</p>
-          <p class="data-error-copy" id="data-error-copy">Please check your connection and try refreshing the menu.</p>
+          <p class="data-error-title">We couldn’t load today’s menu.</p>
+          <p class="data-error-copy" id="data-error-copy">Please check your connection and try refreshing.</p>
         </div>
         <button type="button" class="btn btn-secondary btn-sm" id="data-retry-btn">Try Again</button>
       </div>
@@ -102,14 +102,14 @@
       <div class="container">
         <div class="page-intro-row">
           <div class="section-header section-header-flush">
-            <p class="eyebrow">SEASONAL MENU</p>
-            <h1 class="page-title" id="menu-heading">Whisked Bowls, Lattes &amp; Confections</h1>
+            <p class="eyebrow">CAFE &amp; KITCHEN MENU</p>
+            <h1 class="page-title" id="menu-heading">Coffee, Tea, Pastries &amp; All-Day Plates</h1>
             <p class="section-lead">
-              Every ceremonial bowl and latte is sifted to order from small-batch Kyoto harvests. Customize temperature, milk, and sweetness at your pace.
+              Every espresso, pour-over, and plate is prepared to order. Customize temperature, milk, and sweetness—or build a pickup slip for the counter.
             </p>
           </div>
 
-          <a href="./cultivars.html" class="btn btn-secondary">Compare Uji Cultivars →</a>
+          <a href="./origins.html" class="btn btn-secondary">Explore Roasts &amp; Origins →</a>
         </div>
 
         <div class="menu-controls">
@@ -120,21 +120,21 @@
           </div>
 
           <div class="preference-bar">
-            <div class="preference-pills" role="group" aria-label="Dietary and seasonal filters">
-              <button type="button" class="filter-chip" data-filter-tag="oat-friendly" aria-pressed="false">
+            <div class="preference-pills" role="group" aria-label="Dietary and preference filters">
+              <button type="button" class="filter-chip" data-filter-tag="dairy-free" aria-pressed="false">
                 <span class="chip-dot" aria-hidden="true"></span>
-                Oat / Dairy-Free
+                Dairy-Free / Oat
               </button>
-              <button type="button" class="filter-chip" data-filter-tag="caffeine-light" aria-pressed="false">
+              <button type="button" class="filter-chip" data-filter-tag="caffeine-free" aria-pressed="false">
                 <span class="chip-dot" aria-hidden="true"></span>
-                Caffeine-Light
+                Caffeine-Free
               </button>
-              <button type="button" class="filter-chip" data-filter-tag="seasonal" aria-pressed="false">
+              <button type="button" class="filter-chip" data-filter-tag="vegetarian" aria-pressed="false">
                 <span class="chip-dot" aria-hidden="true"></span>
-                Seasonal
+                Vegetarian
               </button>
-              <button type="button" class="filter-chip filter-chip-cultivar" id="active-cultivar-chip" hidden>
-                <span id="active-cultivar-chip-label">Cultivar: Samidori</span>
+              <button type="button" class="filter-chip filter-chip-cultivar" id="active-origin-chip" hidden>
+                <span id="active-origin-chip-label">Origin: House Blend</span>
                 <span class="chip-clear" aria-hidden="true">×</span>
               </button>
             </div>
@@ -147,8 +147,8 @@
         </div>
 
         <div class="menu-empty" id="menu-empty" hidden>
-          <p class="menu-empty-title">No offerings match that quiet combination.</p>
-          <p class="menu-empty-copy">Try clearing one filter to return to our full seasonal tea bar list.</p>
+          <p class="menu-empty-title">No menu items match that combination.</p>
+          <p class="menu-empty-copy">Try clearing a filter to see the full cafe and kitchen menu.</p>
           <button type="button" class="btn btn-secondary" id="reset-menu-filters-btn">Reset filters</button>
         </div>
       </div>
@@ -160,11 +160,11 @@
       <div class="footer-grid">
         <div class="footer-brand-col">
           <a class="brand-mark" href="./index.html">
-            <span class="brand-name">Asagiri</span>
-            <span class="brand-jp" lang="ja">朝霧</span>
+            <span class="brand-name">Linden</span>
+            <span class="brand-jp">Cafe &amp; Kitchen</span>
           </a>
           <p class="footer-tagline" id="footer-tagline">
-            First-harvest Uji matcha, whisked to quiet perfection.
+            Seasonal coffee, warm pastries, and unhurried neighborhood plates.
           </p>
         </div>
 
@@ -172,25 +172,25 @@
           <h3 class="footer-heading">Explore</h3>
           <ul>
             <li><a href="./index.html">Home</a></li>
-            <li><a href="./menu.html">Seasonal Menu</a></li>
-            <li><a href="./cultivars.html">Uji Cultivars</a></li>
-            <li><a href="./ritual.html">Whisking Ritual</a></li>
+            <li><a href="./menu.html">Menu</a></li>
+            <li><a href="./origins.html">Origins</a></li>
+            <li><a href="./craft.html">Brew Guide</a></li>
             <li><a href="./visit.html">Visit &amp; Hours</a></li>
           </ul>
         </nav>
 
         <div class="footer-origin-col">
-          <h3 class="footer-heading">Origin &amp; Hours</h3>
+          <h3 class="footer-heading">Sourcing &amp; Hours</h3>
           <p class="footer-origin-copy" id="footer-origin">
-            Direct-trade ceremonial tencha sourced from family estates in Uji &amp; Wazuka, Kyoto.
+            Direct-trade seasonal coffee, artisanal tea, and locally sourced bakery &amp; kitchen ingredients.
           </p>
-          <p class="footer-hours tabular">Mon–Fri 8:00 AM – 6:00 PM · Sat–Sun 9:00 AM – 6:30 PM</p>
+          <p class="footer-hours tabular">Mon–Fri 7:00 AM – 6:00 PM · Sat–Sun 8:00 AM – 7:00 PM</p>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <p>© <span id="footer-year">2026</span> Asagiri Matcha House. All rights reserved.</p>
-        <p class="footer-mode-note">Pearl District, Portland · Direct-Trade Uji Tea</p>
+        <p>© <span id="footer-year">2026</span> Linden Cafe &amp; Kitchen. All rights reserved.</p>
+        <p class="footer-mode-note">240 Maple Street · Neighborhood Cafe &amp; Kitchen</p>
       </div>
     </div>
   </footer>

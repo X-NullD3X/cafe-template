@@ -3,9 +3,9 @@
    ========================================================================== */
 
 export const STORAGE_KEYS = {
-  bag: 'asagiri_tasting_bag_v1',
-  seatRequest: 'asagiri_seat_requests_v1',
-  harvestEmail: 'asagiri_harvest_letter_v1'
+  bag: 'cafe_template_order_bag_v1',
+  reservation: 'cafe_template_reservation_v1',
+  newsletter: 'cafe_template_newsletter_v1'
 };
 
 export const MAX_ITEM_QTY = 12;
@@ -15,9 +15,9 @@ export const state = {
   menu: null,
   activeCategory: 'all',
   activeTags: new Set(),
-  activeCultivarFilter: null,
-  activeCultivarTab: 'samidori',
-  activeRitual: 'usucha',
+  activeOriginFilter: null,
+  activeOriginTab: 'house-blend',
+  activeCraft: 'pourover',
   bag: [],
   customizer: {
     item: null,
@@ -26,7 +26,7 @@ export const state = {
     temp: 'hot',
     milk: 'oat',
     sweetness: 'unsweetened',
-    cultivarUpgrade: 'house-samidori',
+    originUpgrade: 'house-blend',
     qty: 1
   },
   lastModalFocus: null,
@@ -79,7 +79,7 @@ export async function loadSiteData() {
   } catch (fetchErr) {
     try {
       const mod = await import('../data/fallback-data.js');
-      const fallback = mod.ASAGIRI_FALLBACK_DATA || mod.default;
+      const fallback = mod.CAFE_FALLBACK_DATA || mod.default;
       if (fallback && fallback.cafe && fallback.menu) {
         return { cafe: fallback.cafe, menu: fallback.menu };
       }

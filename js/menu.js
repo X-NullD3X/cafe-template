@@ -3,7 +3,7 @@
    ========================================================================== */
 
 import { state } from './state.js';
-import { byId, $$, escapeHtml, formatPrice, capitalize, scrollToSection } from './dom.js';
+import { byId, $$, escapeHtml, formatPrice, capitalize } from './dom.js';
 
 let categoryTabsBuilt = false;
 
@@ -87,24 +87,30 @@ export function renderPillars() {
     .join('');
 }
 
+export function clearDietaryTags() {
+  state.activeTags.clear();
+  $$('[data-filter-tag]').forEach((btn) => {
+    btn.setAttribute('aria-pressed', 'false');
+  });
+}
+
 export function applyMenuQueryParams() {
   if (!state.menu) return;
   const params = new URLSearchParams(window.location.search);
   const categoryParam = params.get('category');
-  const cultivarParam = params.get('cultivar');
+  const originParam = params.get('origin');
 
   if (categoryParam && state.menu.categories.some((c) => c.id === categoryParam)) {
     state.activeCategory = categoryParam;
     clearDietaryTags();
   }
-  if (cultivarParam && state.cafe?.cultivars?.some((c) => c.id === cultivarParam)) {
+  if (originParam && state.cafe?.origins?.some((o) => o.id === originParam)) {
     state.activeCategory = 'all';
     clearDietaryTags();
-    state.activeCultivarFilter = cultivarParam;
+    state.activeOriginFilter = originParam;
   }
 }
 
-/* Build category tab DOM once, then update attributes in-place so focus is never lost */
 export function buildMenuCategoriesOnce() {
   const container = byId('menu-category-tabs');
   if (!container || !state.menu || categoryTabsBuilt) return;
@@ -171,7 +177,7 @@ export function getFilteredMenuItems() {
     if (state.activeCategory !== 'all' && item.category !== state.activeCategory) {
       return false;
     }
-    if (state.activeCultivarFilter && item.cultivar !== state.activeCultivarFilter) {
+    if (state.activeOriginFilter && item.origin !== state.activeOriginFilter) {
       return false;
     }
     for (const tag of state.activeTags) {
@@ -183,21 +189,26 @@ export function getFilteredMenuItems() {
   });
 }
 
+function getOriginDisplayName(originId) {
+  if (!originId || originId === 'none') return '';
+  const match = state.cafe?.origins?.find((o) => o.id === originId);
+  return match ? match.name : capitalize(originId.replace(/-/g, ' '));
+}
+
 export function renderMenuGrid() {
   const grid = byId('menu-grid');
   const emptyEl = byId('menu-empty');
   const countEl = byId('menu-count');
-  const cultivarChip = byId('active-cultivar-chip');
-  const cultivarChipLabel = byId('active-cultivar-chip-label');
+  const originChip = byId('active-origin-chip');
+  const originChipLabel = byId('active-origin-chip-label');
   if (!grid || !state.menu) return;
 
-  if (cultivarChip && cultivarChipLabel) {
-    if (state.activeCultivarFilter) {
-      const matched = state.cafe?.cultivars?.find((c) => c.id === state.activeCultivarFilter);
-      cultivarChipLabel.textContent = `Cultivar: ${matched ? matched.name : capitalize(state.activeCultivarFilter)}`;
-      cultivarChip.hidden = false;
+  if (originChip && originChipLabel) {
+    if (state.activeOriginFilter) {
+      originChipLabel.textContent = `Origin: ${getOriginDisplayName(state.activeOriginFilter)}`;
+      originChip.hidden = false;
     } else {
-      cultivarChip.hidden = true;
+      originChip.hidden = true;
     }
   }
 
@@ -219,16 +230,16 @@ export function renderMenuGrid() {
   grid.innerHTML = items
     .map((item) => {
       const badgeClass = `badge-${item.badgeToken || 'matcha'}`;
-      const cultivarBadge =
-        item.cultivar && item.cultivar !== 'none'
-          ? `<span class="tasting-pill tasting-pill-cultivar">${escapeHtml(capitalize(item.cultivar))} Cultivar</span>`
-          : '';
+      const originLabel = getOriginDisplayName(item.origin);
+      const originBadge = originLabel
+        ? `<span class="tasting-pill tasting-pill-cultivar">${escapeHtml(originLabel)}</span>`
+        : '';
       const notesHtml = (item.tastingNotes || [])
         .map((note) => `<span class="tasting-pill">${escapeHtml(note)}</span>`)
         .join('');
       const actionLabel = item.customizable ? 'Customize' : '+ Add';
       const actionClass = item.customizable ? 'btn btn-soft btn-sm' : 'btn btn-secondary btn-sm';
-      const thumbSrc = item.image || './assets/thumbs/ceremonial-usucha.svg';
+      const thumbSrc = item.image || './assets/thumbs/coffee-oat-latte.svg';
 
       return `
         <article class="menu-card" data-item-id="${escapeHtml(item.id)}">
@@ -251,7 +262,7 @@ export function renderMenuGrid() {
               <div class="menu-card-header">
                 <div>
                   <h3 class="menu-card-title">${escapeHtml(item.name)}</h3>
-                  <p class="menu-card-jp" lang="ja">${escapeHtml(item.japanese)}</p>
+                  <p class="menu-card-jp">${escapeHtml(item.subtitle || '')}</p>
                 </div>
                 <span class="menu-card-price tabular">${formatPrice(item.price)}</span>
               </div>
@@ -261,7 +272,7 @@ export function renderMenuGrid() {
           <p class="menu-card-desc">${escapeHtml(item.description)}</p>
 
           <div class="tasting-notes">
-            ${cultivarBadge}
+            ${originBadge}
             ${notesHtml}
           </div>
 
@@ -281,44 +292,15 @@ export function renderMenuGrid() {
     .join('');
 }
 
-export function clearDietaryTags() {
-  state.activeTags.clear();
-  $$('[data-filter-tag]').forEach((btn) => {
-    btn.setAttribute('aria-pressed', 'false');
-  });
-}
-
 export function resetMenuFilters() {
   state.activeCategory = 'all';
-  state.activeCultivarFilter = null;
+  state.activeOriginFilter = null;
   clearDietaryTags();
   syncMenuCategoryTabs();
   renderMenuGrid();
 }
 
 export function bindMenuEvents({ onCustomize, onQuickAdd }) {
-  const pillarsGrid = byId('pillars-grid');
-  if (pillarsGrid) {
-    pillarsGrid.addEventListener('click', (event) => {
-      const btn = event.target.closest('.pillar-link');
-      if (!btn) return;
-      const target = btn.dataset.target;
-      const filterCat = btn.dataset.filterCategory;
-
-      if (filterCat) {
-        state.activeCategory = filterCat;
-        state.activeCultivarFilter = null;
-        // Clear active dietary tags so Craft Pillar links never hit an accidentally empty menu
-        clearDietaryTags();
-        syncMenuCategoryTabs();
-        renderMenuGrid();
-      }
-      if (target) {
-        scrollToSection(target);
-      }
-    });
-  }
-
   const tabsEl = byId('menu-category-tabs');
   if (tabsEl) {
     tabsEl.addEventListener('click', (event) => {
@@ -351,10 +333,10 @@ export function bindMenuEvents({ onCustomize, onQuickAdd }) {
     });
   });
 
-  const cultivarChip = byId('active-cultivar-chip');
-  if (cultivarChip) {
-    cultivarChip.addEventListener('click', () => {
-      state.activeCultivarFilter = null;
+  const originChip = byId('active-origin-chip');
+  if (originChip) {
+    originChip.addEventListener('click', () => {
+      state.activeOriginFilter = null;
       renderMenuGrid();
     });
   }

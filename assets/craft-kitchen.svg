@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Artisan bakery pastries, sourdough toast, and lemon cake on handmade ceramic plates">
+  <defs>
+  <filter id="paper-grain" x="0%" y="0%" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="3" seed="14" result="noise"/>
+    <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+    <feComponentTransfer in="mono" result="soft"><feFuncA type="linear" slope="0.04"/></feComponentTransfer>
+    <feBlend in="SourceGraphic" in2="soft" mode="multiply"/>
+  </filter>
+  <filter id="soft-shadow" x="-15%" y="-15%" width="130%" height="140%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="10"/>
+    <feOffset dx="0" dy="10"/>
+    <feComponentTransfer><feFuncA type="linear" slope="0.11"/></feComponentTransfer>
+    <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF9F5"/><stop offset="100%" stop-color="#F2EFE6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)" filter="url(#paper-grain)"/>
+  <!-- Sourdough toast plate (left) -->
+  <g filter="url(#soft-shadow)">
+    <ellipse cx="262" cy="316" rx="164" ry="148" fill="#FFFFFF" stroke="#E0DBD0" stroke-width="1.8"/>
+    <ellipse cx="262" cy="316" rx="126" ry="114" fill="#F5F2EA"/>
+    <path d="M174,270 C174,224 218,208 262,212 C306,208 350,224 350,270 L342,374 C340,394 184,394 182,374 Z" fill="#C9A273" stroke="#AD8656" stroke-width="2"/>
+    <path d="M190,274 C190,238 224,226 262,228 C300,226 334,238 334,274 L328,362 C326,376 198,376 196,362 Z" fill="#EBDAC2"/>
+    <!-- Sliced avocado & herbs -->
+    <ellipse cx="236" cy="294" rx="44" ry="26" transform="rotate(-14 236 294)" fill="#96B88D"/>
+    <ellipse cx="288" cy="316" rx="46" ry="28" transform="rotate(10 288 316)" fill="#7EA374"/>
+    <circle cx="256" cy="284" r="4" fill="#F5EBC8"/><circle cx="278" cy="306" r="3.5" fill="#F5EBC8"/><circle cx="242" cy="322" r="3" fill="#232B24" opacity="0.5"/>
+  </g>
+  <!-- Lemon olive oil cake & cardamom bun (right) -->
+  <g filter="url(#soft-shadow)">
+    <circle cx="576" cy="212" r="108" fill="#FFFFFF" stroke="#E0DBD0" stroke-width="1.8"/>
+    <polygon points="512,248 634,248 616,144 532,170" fill="#F2E2A4" stroke="#DCC67B" stroke-width="1.5"/>
+    <polygon points="532,170 616,144 636,158 552,184" fill="#FAF3D5"/>
+    <circle cx="628" cy="236" r="20" fill="#FFFDF9" stroke="#E8E3D8"/>
+  </g>
+  <g filter="url(#soft-shadow)">
+    <circle cx="570" cy="434" r="92" fill="#FAF9F5" stroke="#E0DBD0" stroke-width="1.8"/>
+    <circle cx="570" cy="434" r="56" fill="#D4A36C" stroke="#B6824B" stroke-width="1.6"/>
+    <path d="M538,434 C544,404 596,404 602,434 C596,462 548,460 546,434 C546,420 582,420 582,434" fill="none" stroke="#9B6936" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

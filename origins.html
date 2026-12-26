@@ -3,36 +3,36 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Uji Single Cultivars — Asagiri 朝霧 Matcha House</title>
-  <meta name="description" content="Discover four single-cultivar Uji and Wazuka matcha leaves—Samidori, Okumidori, Gokou, and Saemidori—with tasting notes and sensory balance.">
+  <title>Roasts &amp; Origins — Linden Cafe &amp; Kitchen</title>
+  <meta name="description" content="Explore Linden Cafe’s seasonal coffee roasts and tea origins—compare body, sweetness, aroma, and acidity.">
   <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./styles.css">
 </head>
-<body data-page="cultivars">
+<body data-page="origins">
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <div class="announcement-bar" id="announcement-bar" role="region" aria-label="Seasonal harvest notice">
+  <div class="announcement-bar" id="announcement-bar" role="region" aria-label="Seasonal cafe notice">
     <div class="container announcement-inner">
       <span class="announcement-dot" aria-hidden="true"></span>
-      <p id="announcement-text">Spring Ichibancha Harvest · Single-cultivar Uji Samidori &amp; Gokou stone-milled daily</p>
+      <p id="announcement-text">Seasonal Menu Live · Fresh house roasts, morning pastries &amp; all-day kitchen plates</p>
     </div>
   </div>
 
   <header class="site-header" id="site-header">
     <div class="container header-inner">
-      <a class="brand-mark" href="./index.html" aria-label="Asagiri Matcha House — Home">
-        <span class="brand-name">Asagiri</span>
-        <span class="brand-jp" lang="ja">朝霧</span>
+      <a class="brand-mark" href="./index.html" aria-label="Linden Cafe &amp; Kitchen — Home">
+        <span class="brand-name">Linden</span>
+        <span class="brand-jp">Cafe &amp; Kitchen</span>
       </a>
 
       <nav class="desktop-nav" aria-label="Primary navigation">
         <a href="./index.html" class="nav-link">Home</a>
         <a href="./menu.html" class="nav-link">Menu</a>
-        <a href="./cultivars.html" class="nav-link is-current" aria-current="page">Cultivars</a>
-        <a href="./ritual.html" class="nav-link">Whisking Ritual</a>
+        <a href="./origins.html" class="nav-link is-current" aria-current="page">Origins</a>
+        <a href="./craft.html" class="nav-link">Brew Guide</a>
         <a href="./visit.html" class="nav-link">Visit</a>
       </nav>
 
@@ -41,7 +41,7 @@
           type="button"
           class="bag-trigger"
           id="open-bag-btn"
-          aria-label="Open Tasting Bag"
+          aria-label="Open Order Bag"
           aria-controls="bag-drawer"
           aria-expanded="false"
         >
@@ -49,7 +49,7 @@
             <path d="M6 8h12l-1 12H7L6 8Z"/>
             <path d="M9 8V6a3 3 0 0 1 6 0v2"/>
           </svg>
-          <span class="bag-trigger-label">Tasting Bag</span>
+          <span class="bag-trigger-label">Order Bag</span>
           <span class="bag-count-badge" id="bag-count-badge" aria-live="polite">0</span>
         </button>
 
@@ -78,10 +78,10 @@
       <div class="mobile-nav-clip">
         <div class="container mobile-nav-inner">
           <a href="./index.html" class="mobile-nav-link">Home</a>
-          <a href="./menu.html" class="mobile-nav-link">Seasonal Menu</a>
-          <a href="./cultivars.html" class="mobile-nav-link is-current" aria-current="page">Uji Single Cultivars</a>
-          <a href="./ritual.html" class="mobile-nav-link">Whisking Ritual</a>
-          <a href="./visit.html" class="mobile-nav-link">Visit &amp; Tea Counter</a>
+          <a href="./menu.html" class="mobile-nav-link">Cafe &amp; Kitchen Menu</a>
+          <a href="./origins.html" class="mobile-nav-link is-current" aria-current="page">Roasts &amp; Origins</a>
+          <a href="./craft.html" class="mobile-nav-link">Brew Guide</a>
+          <a href="./visit.html" class="mobile-nav-link">Visit &amp; Reservations</a>
         </div>
       </div>
     </nav>
@@ -91,65 +91,65 @@
     <div class="container">
       <div class="data-error-banner" id="data-error-banner" role="alert" hidden>
         <div>
-          <p class="data-error-title">We couldn’t load today’s cultivar guide.</p>
+          <p class="data-error-title">We couldn’t load today’s roasts and origins.</p>
           <p class="data-error-copy" id="data-error-copy">Please check your connection and try refreshing.</p>
         </div>
         <button type="button" class="btn btn-secondary btn-sm" id="data-retry-btn">Try Again</button>
       </div>
     </div>
 
-    <section class="cultivars-section page-section-first" id="cultivars" aria-labelledby="cultivars-heading">
+    <section class="cultivars-section page-section-first" id="origins" aria-labelledby="origins-heading">
       <div class="container">
         <div class="section-header">
-          <p class="eyebrow">SINGLE CULTIVARS · KYOTO</p>
-          <h1 class="page-title" id="cultivars-heading">Four Leaves of Kyoto</h1>
+          <p class="eyebrow">ROASTS &amp; TEA ORIGINS</p>
+          <h1 class="page-title" id="origins-heading">Seasonal Lots on Bar</h1>
           <p class="section-lead">
-            Just like single-origin tea gardens or vineyards, each shade-grown cultivar brings its own aroma, umami depth, and natural sweetness.
+            We rotate direct-trade coffees and artisanal teas through the year. Compare tasting profiles below and jump straight to drinks crafted with each lot.
           </p>
         </div>
 
-        <div class="cultivar-tabs" id="cultivar-tabs" role="tablist" aria-label="Uji single cultivars">
-          <!-- Persistent cultivar tabs rendered once by cultivars.js -->
+        <div class="cultivar-tabs" id="origin-tabs" role="tablist" aria-label="House roasts and origins">
+          <!-- Persistent origin tabs rendered once by origins.js -->
         </div>
 
-        <div class="cultivar-panel" id="cultivar-panel" role="tabpanel" aria-labelledby="cultivar-tab-samidori" aria-live="polite">
+        <div class="cultivar-panel" id="origin-panel" role="tabpanel" aria-labelledby="origin-tab-house-blend" aria-live="polite">
           <div class="cultivar-panel-grid">
             <div>
-              <span class="pastel-badge badge-matcha" id="cultivar-prep-badge">Usucha &amp; Signature Lattes</span>
+              <span class="pastel-badge badge-hojicha" id="origin-prep-badge">Espresso, Cappuccinos &amp; Oat Lattes</span>
               <div class="cultivar-title-row">
-                <h2 class="cultivar-name" id="cultivar-name">Samidori</h2>
-                <span class="cultivar-jp" id="cultivar-jp" lang="ja">さみどり</span>
-                <span class="cultivar-meaning" id="cultivar-meaning">“Early Green”</span>
+                <h2 class="cultivar-name" id="origin-name">Linden House Blend</h2>
+                <span class="cultivar-jp" id="origin-sublabel">Signature Espresso</span>
+                <span class="cultivar-meaning" id="origin-tagline">“Balanced &amp; Velvet”</span>
               </div>
 
               <dl class="cultivar-meta-list">
                 <div class="cultivar-meta-item">
-                  <dt>Origin Garden</dt>
-                  <dd id="cultivar-origin">Uji, Kyoto Prefecture</dd>
+                  <dt>Growing Region</dt>
+                  <dd id="origin-region">Colombia &amp; Brazil Partner Farms</dd>
                 </div>
                 <div class="cultivar-meta-item">
-                  <dt>Harvest Window</dt>
-                  <dd id="cultivar-harvest">Early May · First Harvest (Ichibancha)</dd>
+                  <dt>Roast / Harvest</dt>
+                  <dd id="origin-harvest">Year-Round · Medium Roast</dd>
                 </div>
                 <div class="cultivar-meta-item">
-                  <dt>Shading Practice</dt>
-                  <dd id="cultivar-shading">21 days under woven reed screens (honzu)</dd>
+                  <dt>Process</dt>
+                  <dd id="origin-process">Washed &amp; Natural Blend</dd>
                 </div>
                 <div class="cultivar-meta-item">
                   <dt>Best Expression</dt>
-                  <dd id="cultivar-expression">Usucha &amp; Signature Lattes</dd>
+                  <dd id="origin-expression">Espresso, Cappuccinos &amp; Oat Lattes</dd>
                 </div>
               </dl>
 
-              <p class="cultivar-summary" id="cultivar-summary"></p>
+              <p class="cultivar-summary" id="origin-summary"></p>
 
-              <div class="tasting-notes" id="cultivar-notes"></div>
+              <div class="tasting-notes" id="origin-notes"></div>
             </div>
 
             <div class="cultivar-sensory-box">
               <div class="sensory-head-row">
-                <h3 class="sensory-box-title">Sensory Tasting Profile</h3>
-                <svg class="cultivar-radar" viewBox="0 0 180 180" width="124" height="124" role="img" aria-label="Cultivar sensory balance diagram">
+                <h3 class="sensory-box-title">Tasting Profile</h3>
+                <svg class="cultivar-radar" viewBox="0 0 180 180" width="124" height="124" role="img" aria-label="Tasting balance diagram">
                   <g fill="none" stroke="#DCE3D6" stroke-width="1">
                     <polygon points="90,26 154,90 90,154 26,90"/>
                     <polygon points="90,48 132,90 90,132 48,90"/>
@@ -157,12 +157,12 @@
                     <line x1="90" y1="26" x2="90" y2="154"/>
                     <line x1="26" y1="90" x2="154" y2="90"/>
                   </g>
-                  <path id="cultivar-radar-polygon" class="radar-shape" d="M 90 34 L 147 90 L 90 145 L 74 90 Z"/>
+                  <path id="origin-radar-polygon" class="radar-shape" d="M 90 34 L 147 90 L 90 145 L 62 90 Z"/>
                   <g font-size="9" fill="#5B675C" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif">
-                    <text x="90" y="16">Umami</text>
+                    <text x="90" y="16">Body</text>
                     <text x="166" y="93" text-anchor="end">Sweet</text>
-                    <text x="90" y="172">Body</text>
-                    <text x="14" y="93" text-anchor="start">Crisp</text>
+                    <text x="90" y="172">Aroma</text>
+                    <text x="14" y="93" text-anchor="start">Bright</text>
                   </g>
                 </svg>
               </div>
@@ -170,11 +170,11 @@
               <div class="sensory-rows">
                 <div class="sensory-row">
                   <div class="sensory-row-head">
-                    <span class="sensory-row-label">Umami Depth</span>
-                    <span class="sensory-row-score tabular" id="sensory-score-umami">4.4 / 5.0</span>
+                    <span class="sensory-row-label">Body &amp; Texture</span>
+                    <span class="sensory-row-score tabular" id="sensory-score-body">4.6 / 5.0</span>
                   </div>
-                  <div class="sensory-track" id="sensory-track-umami" role="progressbar" aria-label="Umami Depth" aria-valuemin="0" aria-valuemax="5" aria-valuenow="4.4">
-                    <div class="sensory-fill" id="sensory-fill-umami"></div>
+                  <div class="sensory-track" id="sensory-track-body" role="progressbar" aria-label="Body and Texture" aria-valuemin="0" aria-valuemax="5" aria-valuenow="4.6">
+                    <div class="sensory-fill" id="sensory-fill-body"></div>
                   </div>
                 </div>
 
@@ -190,28 +190,28 @@
 
                 <div class="sensory-row">
                   <div class="sensory-row-head">
-                    <span class="sensory-row-label">Creamy Body</span>
-                    <span class="sensory-row-score tabular" id="sensory-score-creaminess">4.3 / 5.0</span>
+                    <span class="sensory-row-label">Aroma &amp; Finish</span>
+                    <span class="sensory-row-score tabular" id="sensory-score-aroma">4.3 / 5.0</span>
                   </div>
-                  <div class="sensory-track" id="sensory-track-creaminess" role="progressbar" aria-label="Creamy Body" aria-valuemin="0" aria-valuemax="5" aria-valuenow="4.3">
-                    <div class="sensory-fill" id="sensory-fill-creaminess"></div>
+                  <div class="sensory-track" id="sensory-track-aroma" role="progressbar" aria-label="Aroma and Finish" aria-valuemin="0" aria-valuemax="5" aria-valuenow="4.3">
+                    <div class="sensory-fill" id="sensory-fill-aroma"></div>
                   </div>
                 </div>
 
                 <div class="sensory-row">
                   <div class="sensory-row-head">
-                    <span class="sensory-row-label">Astringency</span>
-                    <span class="sensory-row-score tabular" id="sensory-score-astringency">1.2 / 5.0</span>
+                    <span class="sensory-row-label">Brightness / Acidity</span>
+                    <span class="sensory-row-score tabular" id="sensory-score-acidity">2.2 / 5.0</span>
                   </div>
-                  <div class="sensory-track" id="sensory-track-astringency" role="progressbar" aria-label="Astringency" aria-valuemin="0" aria-valuemax="5" aria-valuenow="1.2">
-                    <div class="sensory-fill sensory-fill-muted" id="sensory-fill-astringency"></div>
+                  <div class="sensory-track" id="sensory-track-acidity" role="progressbar" aria-label="Brightness and Acidity" aria-valuemin="0" aria-valuemax="5" aria-valuenow="2.2">
+                    <div class="sensory-fill sensory-fill-muted" id="sensory-fill-acidity"></div>
                   </div>
                 </div>
               </div>
 
               <div class="cultivar-filter-action">
-                <button type="button" class="btn btn-primary btn-full" id="cultivar-filter-btn" data-filter-by-cultivar="samidori">
-                  Filter Menu by Samidori
+                <button type="button" class="btn btn-primary btn-full" id="origin-filter-btn" data-filter-by-origin="house-blend">
+                  View Drinks with Linden House Blend
                 </button>
               </div>
             </div>
@@ -226,11 +226,11 @@
       <div class="footer-grid">
         <div class="footer-brand-col">
           <a class="brand-mark" href="./index.html">
-            <span class="brand-name">Asagiri</span>
-            <span class="brand-jp" lang="ja">朝霧</span>
+            <span class="brand-name">Linden</span>
+            <span class="brand-jp">Cafe &amp; Kitchen</span>
           </a>
           <p class="footer-tagline" id="footer-tagline">
-            First-harvest Uji matcha, whisked to quiet perfection.
+            Seasonal coffee, warm pastries, and unhurried neighborhood plates.
           </p>
         </div>
 
@@ -238,25 +238,25 @@
           <h3 class="footer-heading">Explore</h3>
           <ul>
             <li><a href="./index.html">Home</a></li>
-            <li><a href="./menu.html">Seasonal Menu</a></li>
-            <li><a href="./cultivars.html">Uji Cultivars</a></li>
-            <li><a href="./ritual.html">Whisking Ritual</a></li>
+            <li><a href="./menu.html">Menu</a></li>
+            <li><a href="./origins.html">Origins</a></li>
+            <li><a href="./craft.html">Brew Guide</a></li>
             <li><a href="./visit.html">Visit &amp; Hours</a></li>
           </ul>
         </nav>
 
         <div class="footer-origin-col">
-          <h3 class="footer-heading">Origin &amp; Hours</h3>
+          <h3 class="footer-heading">Sourcing &amp; Hours</h3>
           <p class="footer-origin-copy" id="footer-origin">
-            Direct-trade ceremonial tencha sourced from family estates in Uji &amp; Wazuka, Kyoto.
+            Direct-trade seasonal coffee, artisanal tea, and locally sourced bakery &amp; kitchen ingredients.
           </p>
-          <p class="footer-hours tabular">Mon–Fri 8:00 AM – 6:00 PM · Sat–Sun 9:00 AM – 6:30 PM</p>
+          <p class="footer-hours tabular">Mon–Fri 7:00 AM – 6:00 PM · Sat–Sun 8:00 AM – 7:00 PM</p>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <p>© <span id="footer-year">2026</span> Asagiri Matcha House. All rights reserved.</p>
-        <p class="footer-mode-note">Pearl District, Portland · Direct-Trade Uji Tea</p>
+        <p>© <span id="footer-year">2026</span> Linden Cafe &amp; Kitchen. All rights reserved.</p>
+        <p class="footer-mode-note">240 Maple Street · Neighborhood Cafe &amp; Kitchen</p>
       </div>
     </div>
   </footer>

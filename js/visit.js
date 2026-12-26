@@ -1,23 +1,22 @@
 /* ==========================================================================
-   Visit Section: Portland (PT) Live Counter Hours + Booking & Harvest Forms
+   Visit Section: Configurable Timezone Live Hours + Reservations & Newsletter
    ========================================================================== */
 
 import { state, STORAGE_KEYS, safeStorageGet, safeStorageSet, safeStorageRemove } from './state.js';
 import { byId, $$, escapeHtml, showToast } from './dom.js';
 
-const PORTLAND_TZ = 'America/Los_Angeles';
 const BOOKING_MAX_DAYS = 60;
 const WEEKDAY_MAP = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
 
 let statusIntervalId = null;
 
-/**
- * Computes current wall-clock date/time in Portland, OR (America/Los_Angeles)
- * regardless of the visitor's local system timezone.
- */
-export function getPortlandNow(now = new Date()) {
+function getCafeTimezone() {
+  return state.cafe?.location?.timezone || 'America/Los_Angeles';
+}
+
+export function getCafeNow(now = new Date()) {
   const formatter = new Intl.DateTimeFormat('en-US', {
-    timeZone: PORTLAND_TZ,
+    timeZone: getCafeTimezone(),
     weekday: 'short',
     year: 'numeric',
     month: '2-digit',
@@ -56,8 +55,9 @@ export function computeAndRenderCounterStatus(hours) {
   const textEl = byId('live-status-text');
   if (!pill || !textEl || !Array.isArray(hours) || hours.length < 2) return;
 
-  const pt = getPortlandNow();
-  const isWeekend = pt.dayIndex === 0 || pt.dayIndex === 6;
+  const now = getCafeNow();
+  const tzLabel = state.cafe?.location?.timezoneLabel || 'PT';
+  const isWeekend = now.dayIndex === 0 || now.dayIndex === 6;
   const todaySchedule = isWeekend ? hours[1] : hours[0];
 
   const [openH, openM] = todaySchedule.open.split(':').map(Number);
@@ -65,18 +65,18 @@ export function computeAndRenderCounterStatus(hours) {
   const openMinutes = openH * 60 + openM;
   const closeMinutes = closeH * 60 + closeM;
 
-  const isOpen = pt.totalMinutes >= openMinutes && pt.totalMinutes < closeMinutes;
+  const isOpen = now.totalMinutes >= openMinutes && now.totalMinutes < closeMinutes;
   pill.classList.toggle('is-closed', !isOpen);
 
   if (isOpen) {
-    textEl.textContent = `Open Now in Portland · ${todaySchedule.display} PT`;
-  } else if (pt.totalMinutes < openMinutes) {
-    textEl.textContent = `Quiet Hours · Opens Today at ${todaySchedule.display.split('–')[0].trim()} PT`;
+    textEl.textContent = `Open Now · ${todaySchedule.display} ${tzLabel}`;
+  } else if (now.totalMinutes < openMinutes) {
+    textEl.textContent = `Closed · Opens Today at ${todaySchedule.display.split('–')[0].trim()} ${tzLabel}`;
   } else {
-    const tomorrowIndex = (pt.dayIndex + 1) % 7;
+    const tomorrowIndex = (now.dayIndex + 1) % 7;
     const tomorrowWeekend = tomorrowIndex === 0 || tomorrowIndex === 6;
     const nextSchedule = tomorrowWeekend ? hours[1] : hours[0];
-    textEl.textContent = `Quiet Hours · Opens Tomorrow at ${nextSchedule.display.split('–')[0].trim()} PT`;
+    textEl.textContent = `Closed · Opens Tomorrow at ${nextSchedule.display.split('–')[0].trim()} ${tzLabel}`;
   }
 }
 
@@ -124,7 +124,6 @@ export function renderLocationAndStatus() {
   }, 60000);
 }
 
-/* Sync radio pill selection + roving tabindex */
 function selectRadioPill(group, targetBtn) {
   if (!group || !targetBtn || targetBtn.disabled) return;
   $$('.choice-pill', group).forEach((pill) => {
@@ -141,14 +140,14 @@ function syncTimeWindowAvailability() {
   const noteEl = byId('time-window-note');
   if (!dateInput || !windowGroup) return;
 
-  const pt = getPortlandNow();
-  const isToday = dateInput.value === pt.isoDate;
+  const now = getCafeNow();
+  const isToday = dateInput.value === now.isoDate;
   const pills = $$('.choice-pill', windowGroup);
-  let enabledPills = [];
+  const enabledPills = [];
 
   pills.forEach((pill) => {
     const cutoff = Number(pill.dataset.cutoffMinutes || 0);
-    const expired = isToday && cutoff > 0 && pt.totalMinutes >= cutoff;
+    const expired = isToday && cutoff > 0 && now.totalMinutes >= cutoff;
     pill.disabled = expired;
     if (expired) {
       pill.classList.remove('is-selected');
@@ -161,7 +160,7 @@ function syncTimeWindowAvailability() {
 
   if (enabledPills.length === 0) {
     if (noteEl) {
-      noteEl.textContent = 'Today’s counter windows have passed in Portland—select tomorrow or another upcoming date.';
+      noteEl.textContent = 'Today’s reservation windows have passed—please choose tomorrow or another upcoming date.';
       noteEl.hidden = false;
     }
     return;
@@ -170,9 +169,7 @@ function syncTimeWindowAvailability() {
   if (noteEl) noteEl.hidden = true;
 
   const currentSelected = enabledPills.find((p) => p.classList.contains('is-selected'));
-  if (!currentSelected) {
-    selectRadioPill(windowGroup, enabledPills[0]);
-  }
+  if (!currentSelected) selectRadioPill(windowGroup, enabledPills[0]);
 }
 
 function showSeatConfirmation(record) {
@@ -185,45 +182,43 @@ function showSeatConfirmation(record) {
   const guestLabel = String(record.partySize) === '1' ? '1 guest' : `${record.partySize} guests`;
   if (codeEl) codeEl.textContent = `Request #${record.code}`;
   if (summaryEl) {
-    summaryEl.textContent = `${record.guestName} · ${guestLabel} on ${record.visitDate} during ${record.timeWindow} (${record.flight}).`;
+    summaryEl.textContent = `${record.guestName} · ${guestLabel} on ${record.visitDate} during ${record.timeWindow} (${record.seating}).`;
   }
   seatForm.hidden = true;
   seatConf.hidden = false;
 }
 
-function showHarvestConfirmation(email) {
-  const harvestForm = byId('harvest-letter-form');
-  const harvestConf = byId('harvest-confirmation');
-  const summaryEl = byId('harvest-conf-summary');
-  if (!harvestForm || !harvestConf) return;
+function showNewsletterConfirmation(email) {
+  const form = byId('newsletter-form');
+  const conf = byId('newsletter-confirmation');
+  const summaryEl = byId('newsletter-conf-summary');
+  if (!form || !conf) return;
 
   if (summaryEl) {
-    summaryEl.textContent = `We’ve noted ${email} for our next Uji micro-lot arrival and seasonal wagashi release.`;
+    summaryEl.textContent = `We’ve added ${email} for seasonal menu drops and fresh roast arrivals.`;
   }
-  harvestForm.hidden = true;
-  harvestConf.hidden = false;
+  form.hidden = true;
+  conf.hidden = false;
 }
 
 export function initVisitForms() {
   const dateInput = byId('visit-date');
-  const pt = getPortlandNow();
-  const maxDate = addDaysToIso(pt.isoDate, BOOKING_MAX_DAYS);
+  const now = getCafeNow();
+  const maxDate = addDaysToIso(now.isoDate, BOOKING_MAX_DAYS);
 
   if (dateInput) {
-    dateInput.min = pt.isoDate;
+    dateInput.min = now.isoDate;
     dateInput.max = maxDate;
-    // If all today's windows already passed in Portland, default to tomorrow
-    const defaultDate = pt.totalMinutes >= 990 ? addDaysToIso(pt.isoDate, 1) : pt.isoDate;
+    const defaultDate = now.totalMinutes >= 1020 ? addDaysToIso(now.isoDate, 1) : now.isoDate;
     dateInput.value = defaultDate;
     dateInput.addEventListener('change', syncTimeWindowAvailability);
   }
   syncTimeWindowAvailability();
 
-  // Counter card tabs with roving tabindex
   const tabSeat = byId('tab-seat-request');
-  const tabHarvest = byId('tab-harvest-letter');
+  const tabNewsletter = byId('tab-newsletter');
   const panelSeat = byId('panel-seat-request');
-  const panelHarvest = byId('panel-harvest-letter');
+  const panelNewsletter = byId('panel-newsletter');
 
   function switchVisitTab(which) {
     const isSeat = which === 'seat';
@@ -234,19 +229,18 @@ export function initVisitForms() {
     }
     if (panelSeat) panelSeat.hidden = !isSeat;
 
-    if (tabHarvest) {
-      tabHarvest.classList.toggle('is-active', !isSeat);
-      tabHarvest.setAttribute('aria-selected', !isSeat ? 'true' : 'false');
-      tabHarvest.tabIndex = !isSeat ? 0 : -1;
+    if (tabNewsletter) {
+      tabNewsletter.classList.toggle('is-active', !isSeat);
+      tabNewsletter.setAttribute('aria-selected', !isSeat ? 'true' : 'false');
+      tabNewsletter.tabIndex = !isSeat ? 0 : -1;
     }
-    if (panelHarvest) panelHarvest.hidden = isSeat;
+    if (panelNewsletter) panelNewsletter.hidden = isSeat;
   }
 
   if (tabSeat) tabSeat.addEventListener('click', () => switchVisitTab('seat'));
-  if (tabHarvest) tabHarvest.addEventListener('click', () => switchVisitTab('harvest'));
+  if (tabNewsletter) tabNewsletter.addEventListener('click', () => switchVisitTab('newsletter'));
 
-  // Bind radio pill groups
-  ['party-size-group', 'time-window-group', 'flight-choice-group'].forEach((groupId) => {
+  ['party-size-group', 'time-window-group', 'seating-choice-group'].forEach((groupId) => {
     const group = byId(groupId);
     if (!group) return;
     group.addEventListener('click', (event) => {
@@ -256,21 +250,20 @@ export function initVisitForms() {
     });
   });
 
-  // Hydrate saved seat request & harvest subscription from localStorage on load
-  const savedSeats = safeStorageGet(STORAGE_KEYS.seatRequest, []);
+  // Restore saved reservation & newsletter state on reload
+  const savedSeats = safeStorageGet(STORAGE_KEYS.reservation, []);
   if (Array.isArray(savedSeats) && savedSeats.length > 0) {
     const latest = savedSeats[0];
-    if (latest && latest.code && latest.guestName && latest.visitDate && latest.visitDate >= pt.isoDate) {
+    if (latest && latest.code && latest.guestName && latest.visitDate && latest.visitDate >= now.isoDate) {
       showSeatConfirmation(latest);
     }
   }
 
-  const savedHarvest = safeStorageGet(STORAGE_KEYS.harvestEmail, null);
-  if (savedHarvest && typeof savedHarvest.email === 'string' && savedHarvest.email.includes('@')) {
-    showHarvestConfirmation(savedHarvest.email);
+  const savedNews = safeStorageGet(STORAGE_KEYS.newsletter, null);
+  if (savedNews && typeof savedNews.email === 'string' && savedNews.email.includes('@')) {
+    showNewsletterConfirmation(savedNews.email);
   }
 
-  // Seat Request submit
   const seatForm = byId('seat-request-form');
   const seatError = byId('seat-form-error');
   const seatConf = byId('seat-confirmation');
@@ -285,19 +278,19 @@ export function initVisitForms() {
       const visitDate = (dateInput?.value || '').trim();
       const partyBtn = byId('party-size-group')?.querySelector('.choice-pill.is-selected');
       const windowBtn = byId('time-window-group')?.querySelector('.choice-pill.is-selected:not([disabled])');
-      const flightBtn = byId('flight-choice-group')?.querySelector('.choice-pill.is-selected');
+      const seatingBtn = byId('seating-choice-group')?.querySelector('.choice-pill.is-selected');
 
-      const currentPt = getPortlandNow();
-      const currentMax = addDaysToIso(currentPt.isoDate, BOOKING_MAX_DAYS);
+      const currentNow = getCafeNow();
+      const currentMax = addDaysToIso(currentNow.isoDate, BOOKING_MAX_DAYS);
 
       if (!guestName) {
-        seatError.textContent = 'Please share a name for your counter seat note.';
+        seatError.textContent = 'Please enter a name for your reservation request.';
         seatError.hidden = false;
         guestInput?.focus();
         return;
       }
 
-      if (!visitDate || visitDate < currentPt.isoDate || visitDate > currentMax) {
+      if (!visitDate || visitDate < currentNow.isoDate || visitDate > currentMax) {
         seatError.textContent = `Please choose a date between today and ${currentMax}.`;
         seatError.hidden = false;
         dateInput?.focus();
@@ -313,8 +306,8 @@ export function initVisitForms() {
 
       const partySize = partyBtn ? partyBtn.dataset.party : '2';
       const timeWindow = windowBtn.dataset.window;
-      const flight = flightBtn ? flightBtn.dataset.flight : 'Order at Counter';
-      const code = `TEA-${Math.floor(120 + Math.random() * 860)}`;
+      const seating = seatingBtn ? seatingBtn.dataset.seating : 'Dining Room Table';
+      const code = `LND-${Math.floor(120 + Math.random() * 860)}`;
 
       const record = {
         code,
@@ -322,23 +315,23 @@ export function initVisitForms() {
         partySize,
         visitDate,
         timeWindow,
-        flight,
+        seating,
         createdAt: new Date().toISOString()
       };
-      const existingRaw = safeStorageGet(STORAGE_KEYS.seatRequest, []);
+      const existingRaw = safeStorageGet(STORAGE_KEYS.reservation, []);
       const existing = Array.isArray(existingRaw) ? existingRaw : [];
       existing.unshift(record);
-      safeStorageSet(STORAGE_KEYS.seatRequest, existing.slice(0, 5));
+      safeStorageSet(STORAGE_KEYS.reservation, existing.slice(0, 5));
 
       showSeatConfirmation(record);
-      showToast(`Tea counter seat request #${code} saved`);
+      showToast(`Table reservation request #${code} saved`);
     });
   }
 
   const seatResetBtn = byId('seat-reset-btn');
   if (seatResetBtn && seatForm && seatConf) {
     seatResetBtn.addEventListener('click', () => {
-      safeStorageRemove(STORAGE_KEYS.seatRequest);
+      safeStorageRemove(STORAGE_KEYS.reservation);
       seatConf.hidden = true;
       seatForm.hidden = false;
       const guestInput = byId('guest-name');
@@ -350,40 +343,39 @@ export function initVisitForms() {
     });
   }
 
-  // Harvest Letter submit
-  const harvestForm = byId('harvest-letter-form');
-  const harvestError = byId('harvest-form-error');
-  const harvestConf = byId('harvest-confirmation');
+  const newsletterForm = byId('newsletter-form');
+  const newsletterError = byId('newsletter-form-error');
+  const newsletterConf = byId('newsletter-confirmation');
 
-  if (harvestForm && harvestError) {
-    harvestForm.addEventListener('submit', (event) => {
+  if (newsletterForm && newsletterError) {
+    newsletterForm.addEventListener('submit', (event) => {
       event.preventDefault();
-      harvestError.hidden = true;
+      newsletterError.hidden = true;
 
-      const emailInput = byId('harvest-email');
+      const emailInput = byId('newsletter-email');
       const email = (emailInput?.value || '').trim();
       const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
       if (!emailPattern.test(email)) {
-        harvestError.textContent = 'Please enter a valid email address for our seasonal harvest letter.';
-        harvestError.hidden = false;
+        newsletterError.textContent = 'Please enter a valid email address.';
+        newsletterError.hidden = false;
         emailInput?.focus();
         return;
       }
 
-      safeStorageSet(STORAGE_KEYS.harvestEmail, { email, subscribedAt: new Date().toISOString() });
-      showHarvestConfirmation(email);
-      showToast('Joined the Seasonal Harvest Letter');
+      safeStorageSet(STORAGE_KEYS.newsletter, { email, subscribedAt: new Date().toISOString() });
+      showNewsletterConfirmation(email);
+      showToast('Subscribed to the cafe newsletter');
     });
   }
 
-  const harvestResetBtn = byId('harvest-reset-btn');
-  if (harvestResetBtn && harvestForm && harvestConf) {
-    harvestResetBtn.addEventListener('click', () => {
-      safeStorageRemove(STORAGE_KEYS.harvestEmail);
-      harvestConf.hidden = true;
-      harvestForm.hidden = false;
-      const emailInput = byId('harvest-email');
+  const newsletterResetBtn = byId('newsletter-reset-btn');
+  if (newsletterResetBtn && newsletterForm && newsletterConf) {
+    newsletterResetBtn.addEventListener('click', () => {
+      safeStorageRemove(STORAGE_KEYS.newsletter);
+      newsletterConf.hidden = true;
+      newsletterForm.hidden = false;
+      const emailInput = byId('newsletter-email');
       if (emailInput) {
         emailInput.value = '';
         emailInput.focus();

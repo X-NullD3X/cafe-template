@@ -1,6 +1,6 @@
 /* ==========================================================================
-   Asagiri Matcha House — Multi-Page Application Bootstrap, Nav & A11y
-   Supports dedicated pages: index.html, menu.html, cultivars.html, ritual.html, visit.html
+   Cafe Template — Multi-Page Application Bootstrap, Nav & A11y
+   Pages: index.html, menu.html, origins.html, craft.html, visit.html
    ========================================================================== */
 
 import { state, loadSiteData } from './state.js';
@@ -22,8 +22,8 @@ import {
   renderMenuGrid,
   bindMenuEvents
 } from './menu.js';
-import { buildCultivarTabsOnce, renderCultivars, bindCultivarEvents } from './cultivars.js';
-import { renderRitual, bindRitualEvents } from './ritual.js';
+import { buildOriginTabsOnce, renderOrigins, bindOriginEvents } from './origins.js';
+import { renderCraft, bindCraftEvents } from './craft.js';
 import {
   configureCustomizerCallbacks,
   openCustomizer,
@@ -172,10 +172,8 @@ async function bootstrap() {
     state.cafe = cafe;
     state.menu = menu;
 
-    // Shared brand metadata (announcement ribbon, footer year/tagline)
     renderBrandAndHero();
 
-    // Page-specific renders (only run where elements exist on the current page)
     if (byId('pillars-grid')) {
       renderPillars();
     }
@@ -185,18 +183,17 @@ async function bootstrap() {
       syncMenuCategoryTabs();
       renderMenuGrid();
     }
-    if (byId('cultivar-tabs')) {
-      buildCultivarTabsOnce();
-      renderCultivars();
+    if (byId('origin-tabs')) {
+      buildOriginTabsOnce();
+      renderOrigins();
     }
-    if (byId('ritual-detail-panel')) {
-      renderRitual();
+    if (byId('craft-detail-panel')) {
+      renderCraft();
     }
     if (byId('live-status-pill') || byId('visit-hours-list') || byId('footer-origin')) {
       renderLocationAndStatus();
     }
 
-    // Shared Tasting Bag persistence across all pages
     loadBagFromStorage();
 
     if (!eventsBound) {
@@ -210,11 +207,11 @@ async function bootstrap() {
           onQuickAdd: (itemId) => quickAddItemToBag(itemId)
         });
       }
-      if (byId('cultivar-tabs')) {
-        bindCultivarEvents();
+      if (byId('origin-tabs')) {
+        bindOriginEvents();
       }
-      if (byId('ritual-detail-panel')) {
-        bindRitualEvents();
+      if (byId('craft-detail-panel')) {
+        bindCraftEvents();
       }
       bindCustomizerEvents();
       bindBagEvents();
@@ -222,8 +219,8 @@ async function bootstrap() {
     }
   } catch (error) {
     // eslint-disable-next-line no-console
-    console.error('Asagiri initialization error:', error);
-    showDataErrorBanner('Could not load Asagiri cafe data. Please try again.');
+    console.error('Cafe template initialization error:', error);
+    showDataErrorBanner('Could not load cafe data. Please try again.');
   }
 }
 

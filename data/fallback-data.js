@@ -1,281 +1,279 @@
 /* Lazy ES module fallback mirror of ./cafe.json and ./menu.json */
-export const ASAGIRI_FALLBACK_DATA = {
+export const CAFE_FALLBACK_DATA = {
   "cafe": {
     "brand": {
-      "name": "Asagiri",
-      "fullName": "Asagiri Matcha House",
-      "japanese": "朝霧",
-      "meaning": "Morning Mist",
-      "tagline": "First-harvest Uji matcha, whisked to quiet perfection.",
-      "announcement": "Spring Ichibancha Harvest · Single-cultivar Uji Samidori & Gokou stone-milled daily",
-      "heroEyebrow": "UJI, KYOTO · STONE-MILLED DAILY",
-      "heroHeadline": "Quiet mornings, whisked from first-harvest leaves.",
-      "heroDescription": "We direct-source single-cultivar ceremonial tencha from partner family gardens in Uji and Wazuka, stone-milled in small batches and whisked to order alongside seasonal wagashi.",
+      "name": "Linden",
+      "fullName": "Linden Cafe & Kitchen",
+      "subtitle": "Cafe & Kitchen",
+      "tagline": "Seasonal coffee, warm pastries, and unhurried neighborhood plates.",
+      "announcement": "Seasonal Menu Live · Fresh house roasts, morning pastries & all-day kitchen plates",
+      "heroEyebrow": "NEIGHBORHOOD CAFE & KITCHEN · OPEN DAILY",
+      "heroHeadline": "Warm mornings, brewed fresh and served from scratch.",
+      "heroDescription": "Small-batch seasonal espresso, single-origin pour-overs, laminated pastries baked every dawn, and simple all-day kitchen plates in a sunlit dining room.",
       "heroStats": [
         {
-          "value": "78°C",
-          "label": "Soft Spring Water"
+          "value": "93°C",
+          "label": "Precision Brew Water"
         },
         {
-          "value": "21 Days",
-          "label": "Shade-Grown Leaves"
+          "value": "6:00 AM",
+          "label": "Baked Fresh Daily"
         },
         {
-          "value": "40g / hr",
-          "label": "Granite Stone Mill"
+          "value": "Small-Batch",
+          "label": "Seasonal Roasts"
         }
       ],
       "featuredPour": {
-        "label": "Now Pouring",
-        "title": "Uji Samidori",
-        "notes": "Sweet walnut, cocoa nibs & velvet umami"
+        "label": "House Feature",
+        "title": "Ethiopia Yirgacheffe",
+        "notes": "Bergamot blossom, sweet peach & honeyed finish"
       }
     },
     "pillars": [
       {
-        "id": "pillar-lattes",
-        "title": "Whisked to Order",
-        "subtitle": "Bowls & Oat Lattes",
-        "description": "Every bowl is sifted through fine mesh and hand-whisked with a 100-prong bamboo chasen — never pre-batched.",
-        "image": "./assets/iced-matcha-latte.svg",
-        "imageAlt": "Layered iced ceremonial matcha oat latte in a clear fluted glass beside a pastel ceramic plate",
+        "id": "pillar-drinks",
+        "title": "Espresso & Seasonal Drinks",
+        "subtitle": "Coffee, Tea & Matcha",
+        "description": "Dialed-in espresso, single-origin filter pours, ceremonial matcha, and house-made seasonal syrups crafted to order.",
+        "image": "./assets/craft-drinks.svg",
+        "imageAlt": "Layered iced oat latte and ceremonial matcha drink in fluted glasses on warm limestone",
         "actionLabel": "Browse Drinks",
         "targetPage": "./menu.html",
-        "filterCategory": "lattes"
+        "filterCategory": "coffee"
       },
       {
-        "id": "pillar-wagashi",
-        "title": "Seasonal Wagashi",
-        "subtitle": "Pastries & Confections",
-        "description": "Delicate sakura nerikiri, yuzu butter shortbread, and airy matcha chiffon crafted each morning to soften and balance umami.",
-        "image": "./assets/wagashi-pastries.svg",
-        "imageAlt": "Minimalist Japanese wagashi sweets, pastel matcha chiffon slice, and yuzu shortbread on handmade ceramic plates",
-        "actionLabel": "Explore Confections",
+        "id": "pillar-kitchen",
+        "title": "Bakery & All-Day Kitchen",
+        "subtitle": "Pastries & Plates",
+        "description": "Flaky butter croissants, cardamom morning buns, sourdough toasts, and warm grain bowls prepared fresh each morning.",
+        "image": "./assets/craft-kitchen.svg",
+        "imageAlt": "Sourdough avocado toast, lemon olive oil cake, and cardamom morning bun on ceramic plates",
+        "actionLabel": "Explore Food Menu",
         "targetPage": "./menu.html",
-        "filterCategory": "wagashi"
+        "filterCategory": "kitchen"
       },
       {
         "id": "pillar-space",
-        "title": "A Quiet Room",
-        "subtitle": "The Hinoki Counter",
-        "description": "Sunlit pale cypress wood, sheer linen light, and a 10-seat laptop-free tea bar designed for unhurried stillness.",
-        "image": "./assets/hinoki-counter-detail.svg",
-        "imageAlt": "Sunlit pale hinoki wood tea counter with ceramic chawan, matte natsume tea caddy, and camellia stem in a stoneware vase",
-        "actionLabel": "Plan a Visit",
+        "title": "The Dining Room",
+        "subtitle": "Tables & Counter",
+        "description": "Sunlit pale oak counters, quiet window tables, and an inviting neighborhood space designed for coffee dates and unhurried meals.",
+        "image": "./assets/craft-dining-room.svg",
+        "imageAlt": "Sunlit oak cafe counter with glass pour-over carafe, stoneware vase, and soft morning window light",
+        "actionLabel": "Plan Your Visit",
         "targetPage": "./visit.html",
         "filterCategory": null
       }
     ],
-    "cultivars": [
+    "origins": [
       {
-        "id": "samidori",
-        "name": "Samidori",
-        "japanese": "さみどり",
-        "translation": "Early Green",
-        "origin": "Uji, Kyoto Prefecture",
-        "harvest": "Early May · First Harvest (Ichibancha)",
-        "shading": "21 days under woven reed screens (honzu)",
-        "recommendedPrep": "Usucha & Signature Lattes",
-        "badgeToken": "matcha",
-        "summary": "A heritage Uji-native cultivar revered since 1954 for its serene poise. Samidori balances deep, rounded umami with virtually zero astringency, making it the quiet backbone of our house bowls.",
+        "id": "house-blend",
+        "name": "Linden House Blend",
+        "sublabel": "Signature Espresso",
+        "tagline": "Balanced & Velvet",
+        "origin": "Colombia & Brazil Partner Farms",
+        "harvest": "Year-Round · Medium Roast",
+        "process": "Washed & Natural Blend",
+        "recommendedPrep": "Espresso, Cappuccinos & Oat Lattes",
+        "badgeToken": "hojicha",
+        "summary": "Our everyday espresso backbone—roasted gently for syrupy body and natural milk-chocolate sweetness that shines equally bright in black espresso or steamed oat milk.",
         "notes": [
-          "Sweet Walnut",
-          "Cocoa Nibs",
-          "Steamed Cream",
-          "Clean Finish"
+          "Milk Chocolate",
+          "Toasted Hazelnut",
+          "Brown Sugar",
+          "Velvet Crema"
         ],
         "ratings": {
-          "umami": 4.4,
+          "body": 4.6,
           "sweetness": 4.5,
-          "creaminess": 4.3,
-          "astringency": 1.2
+          "aroma": 4.3,
+          "acidity": 2.2
         }
       },
       {
-        "id": "okumidori",
-        "name": "Okumidori",
-        "japanese": "おくみどり",
-        "translation": "Deep Green",
-        "origin": "Wazuka Valley, Kyoto",
-        "harvest": "Mid-May · Late-Budding First Harvest",
-        "shading": "24 days shaded highland gardens",
-        "recommendedPrep": "Koicha & Structured Oat Lattes",
-        "badgeToken": "matcha",
-        "summary": "Prized for its dark emerald brilliance and full-bodied calm. Okumidori yields a mellow, brothy depth with white-chocolate richness that holds its character gracefully both neat and over steamed oat milk.",
-        "notes": [
-          "White Chocolate",
-          "Savory Broth",
-          "Toasted Almond",
-          "Velvet Body"
-        ],
-        "ratings": {
-          "umami": 4.6,
-          "sweetness": 4.1,
-          "creaminess": 4.8,
-          "astringency": 1.4
-        }
-      },
-      {
-        "id": "gokou",
-        "name": "Gokou",
-        "japanese": "ごこう",
-        "translation": "Five Aromas",
-        "origin": "Ujitawara, Kyoto Prefecture",
-        "harvest": "Early May · Single-Estate Micro-Lot",
-        "shading": "28 days traditional full shade",
-        "recommendedPrep": "Pure Koicha & Meditative Usucha",
+        "id": "ethiopia-yirgacheffe",
+        "name": "Ethiopia Yirgacheffe",
+        "sublabel": "Single-Origin Filter",
+        "tagline": "Floral & Tea-Like",
+        "origin": "Gedeb, Yirgacheffe, Ethiopia",
+        "harvest": "Seasonal Lot · Light Roast",
+        "process": "Washed · Raised-Bed Dried",
+        "recommendedPrep": "Hand Pour-Over & Cold Brew Tonic",
         "badgeToken": "yuzu",
-        "summary": "One of Kyoto's rarest heritage cultivars, traditionally reserved for top-tier gyokuro. Stone-milled into single-cultivar matcha, Gokou unfolds with arresting warmth—roasted chestnut, heavy cream, and an enduring sweet-savory finish.",
+        "summary": "A luminous, aromatic highland lot bursting with jasmine and white peach. Clean, crisp, and effortlessly refreshing both hot as a pour-over and chilled over citrus tonic.",
         "notes": [
-          "Roasted Chestnut",
-          "Warm Cream",
-          "Sweet Cocoa",
-          "Lingering Umami"
+          "Bergamot",
+          "White Peach",
+          "Jasmine Blossom",
+          "Crisp Finish"
         ],
         "ratings": {
-          "umami": 5,
+          "body": 3.2,
           "sweetness": 4.7,
-          "creaminess": 4.9,
-          "astringency": 1
+          "aroma": 5,
+          "acidity": 4.4
         }
       },
       {
-        "id": "saemidori",
-        "name": "Saemidori",
-        "japanese": "さえみどり",
-        "translation": "Clear Green",
-        "origin": "Uji & Southern Kyoto Foothills",
-        "harvest": "Late April · Early Spring Flush",
-        "shading": "21 days light-filtered shade",
-        "recommendedPrep": "Bright Usucha & Cold-Whisked Bowls",
+        "id": "colombia-huila",
+        "name": "Colombia Huila Reserve",
+        "sublabel": "Single-Origin Espresso",
+        "tagline": "Caramel & Stone Fruit",
+        "origin": "San Agustín, Huila, Colombia",
+        "harvest": "Spring Micro-Lot · Light-Medium Roast",
+        "process": "Honey Processed",
+        "recommendedPrep": "Single-Origin Espresso & Specialty Lattes",
         "badgeToken": "sakura",
-        "summary": "Born from crossing Yabukita with natural-gyokuro Asatsuyu, Saemidori glows with luminous jade clarity. Naturally fragrant with subtle floral vanilla and silky cashew sweetness, it is effortless for newcomers and cherished by purists.",
+        "summary": "Grown at 1,800 meters in volcanic Huila soil, this honey-processed micro-lot layers silky caramel sweetness with ripe plum and warm baking spice.",
         "notes": [
-          "Steamed Milk",
-          "Soft Vanilla",
-          "Spring Blossom",
-          "Silky Cashew"
+          "Salted Caramel",
+          "Ripe Plum",
+          "Sweet Almond",
+          "Silky Body"
         ],
         "ratings": {
-          "umami": 4.2,
-          "sweetness": 4.9,
-          "creaminess": 4.4,
-          "astringency": 0.9
+          "body": 4.3,
+          "sweetness": 4.8,
+          "aroma": 4.5,
+          "acidity": 3.4
+        }
+      },
+      {
+        "id": "kyoto-matcha",
+        "name": "Kyoto First-Harvest Tea",
+        "sublabel": "Ceremonial Green Tea",
+        "tagline": "Shade-Grown & Creamy",
+        "origin": "Uji & Wazuka, Kyoto, Japan",
+        "harvest": "May First Harvest · Stone-Milled",
+        "process": "21-Day Shaded Tencha",
+        "recommendedPrep": "Whisked Matcha & Botanical Lattes",
+        "badgeToken": "matcha",
+        "summary": "Our non-coffee house staple: vibrant stone-milled first-harvest green tea with soft sweet-cream umami and zero bitterness, whisked fresh to order.",
+        "notes": [
+          "Sweet Cream",
+          "Soft Walnut",
+          "Fresh Leaf",
+          "Smooth Finish"
+        ],
+        "ratings": {
+          "body": 4.4,
+          "sweetness": 4.6,
+          "aroma": 4.4,
+          "acidity": 1.1
         }
       }
     ],
-    "rituals": {
-      "usucha": {
-        "id": "usucha",
-        "name": "Usucha",
-        "japanese": "薄茶",
-        "subtitle": "Thin Tea · Airy Micro-Foam",
-        "image": "./assets/whisking-usucha.svg",
-        "imageAlt": "Usucha thin tea preparation showing ceramic chawan with buoyant jade micro-foam, 100-prong bamboo chasen, and yuzamashi cooling pitcher",
-        "timerSeconds": 18,
-        "description": "Our everyday ceremonial pour. Crisp, buoyant, and crowned with a fine jade crema that carries fresh spring aromatics.",
+    "crafts": {
+      "pourover": {
+        "id": "pourover",
+        "name": "Hand Pour-Over",
+        "sublabel": "Filter · Clean & Aromatic",
+        "subtitle": "Single-Origin · 1:16 Ratio",
+        "image": "./assets/brew-pourover.svg",
+        "imageAlt": "Overhead pour-over coffee preparation with fluted ceramic dripper, gooseneck kettle, and blooming coffee grounds",
+        "timerSeconds": 30,
         "metrics": {
-          "matcha": "2.0 g",
-          "water": "70 ml",
-          "temperature": "78°C",
-          "duration": "18 sec"
+          "dose": "18 g",
+          "water": "300 ml",
+          "temperature": "93°C",
+          "duration": "30s bloom"
         },
-        "tip": "Never use boiling water. Cooling filtered spring water to 78°C preserves delicate L-theanine sweetness and prevents scorching.",
+        "tip": "Wet the paper filter with hot water before adding grounds to remove any paper taste and pre-warm your carafe.",
         "steps": [
           {
             "number": "01",
-            "title": "Warm the Chawan & Soften the Chasen",
-            "detail": "Swirl warm water inside the ceramic tea bowl and soak the bamboo whisk tines for 45 seconds so they flex cleanly without snapping, then wipe dry."
+            "title": "Rinse Filter & Weigh 18g Medium-Fine Grounds",
+            "detail": "Pre-warm your ceramic dripper and glass server, discard rinse water, then level freshly ground coffee evenly in the bed."
           },
           {
             "number": "02",
-            "title": "Sift Two Bamboo Scoops (2g)",
-            "detail": "Press freshly opened ceremonial matcha through a fine mesh chakoshi directly into the bowl to eliminate static clumps."
+            "title": "Bloom with 40ml Water for 30 Seconds",
+            "detail": "Pour 93°C water in a gentle spiral to saturate all grounds. Let the coffee degas and dome for 30 seconds using the bloom timer."
           },
           {
             "number": "03",
-            "title": "Pour 70ml Water at 78°C",
-            "detail": "Cool boiled water in a yuzamashi pitcher before pouring gently down the bowl's edge so the powder suspends evenly."
+            "title": "Slow Concentric Pours to 300ml",
+            "detail": "Continue pouring steadily in two calm stages, keeping the water level consistent without disturbing the paper walls."
           },
           {
             "number": "04",
-            "title": "Whisk in a Brisk M-Motion",
-            "detail": "Using the wrist rather than the arm, whisk back and forth for 15–20 seconds until a velvet jade micro-foam rises, then trace a gentle spiral to settle surface bubbles."
+            "title": "Swirl & Serve Warm",
+            "detail": "Allow drawdown to finish around 2:45, give the server a gentle swirl to blend layers, and pour into a pre-warmed cup."
           }
         ]
       },
-      "koicha": {
-        "id": "koicha",
-        "name": "Koicha",
-        "japanese": "濃茶",
-        "subtitle": "Thick Tea · Glossy Nectar",
-        "image": "./assets/whisking-koicha.svg",
-        "imageAlt": "Koicha thick tea preparation showing artisanal stoneware chawan with glossy dark-emerald matcha nectar, 80-prong chasen, and sakura nerikiri",
-        "timerSeconds": 30,
-        "description": "Reserved for formal tea gatherings and our rarest shaded cultivars like Gokou. Rich, luminous, and velvet-smooth like warm melted chocolate.",
+      "espresso": {
+        "id": "espresso",
+        "name": "Signature Espresso",
+        "sublabel": "9 Bar · Syrupy & Rich",
+        "subtitle": "Double Shot · 1:2 Ratio",
+        "image": "./assets/brew-espresso.svg",
+        "imageAlt": "Overhead espresso preparation with glossy hazelnut crema demitasse, portafilter handle, and walnut tamper",
+        "timerSeconds": 28,
         "metrics": {
-          "matcha": "4.0 g",
-          "water": "35 ml",
-          "temperature": "75°C",
-          "duration": "30 sec"
+          "dose": "18 g",
+          "water": "36 g yield",
+          "temperature": "93°C",
+          "duration": "28 sec"
         },
-        "tip": "Always enjoy a bite of sweet wagashi just before sipping koicha—its gentle bean-paste sweetness opens the palate to pure umami.",
+        "tip": "Stir your espresso gently with a small spoon before sipping so the aromatic top crema blends smoothly with the sweet heart beneath.",
         "steps": [
           {
             "number": "01",
-            "title": "Pre-Warm the Thick-Walled Bowl",
-            "detail": "A warm ceramic chawan retains heat across the smaller 35ml pour. Soften an 80-prong chasen in warm water and dry the bowl thoroughly."
+            "title": "Dose 18g Freshly Ground Espresso",
+            "detail": "Grind fine right before extraction and distribute evenly in a warm, dry 58mm portafilter basket."
           },
           {
             "number": "02",
-            "title": "Sift Four Heaping Scoops (4g)",
-            "detail": "Use only first-harvest, deeply shaded single-cultivar matcha (Gokou or Okumidori) so the concentrated ratio stays sweet and smooth."
+            "title": "Level Tamp with Firm, Even Pressure",
+            "detail": "Compress straight down so water flows uniformly through the coffee puck without channeling."
           },
           {
             "number": "03",
-            "title": "Add 35ml Cooled Water (75°C)",
-            "detail": "Begin with a splash of 15ml to fold the powder into a smooth emerald paste before integrating the remaining 20ml."
+            "title": "Extract 36g in 26–30 Seconds",
+            "detail": "Lock in and start the 28-second pull timer. Look for warm honey-like streams developing a glossy hazelnut crema."
           },
           {
             "number": "04",
-            "title": "Knead Gently — Do Not Froth",
-            "detail": "Move the chasen slowly in calm figure-eight and pressing folds for 30 seconds until glossy, ribbon-like, and completely free of foam."
+            "title": "Enjoy Neat or Pair with Steamed Milk",
+            "detail": "Serve immediately in a warm demitasse, or fold into silky micro-foamed milk heated to 60°C for lattes and cappuccinos."
           }
         ]
       }
     },
     "location": {
-      "addressLine1": "418 NW 11th Avenue",
-      "addressLine2": "Pearl District, Portland, OR 97209",
-      "phone": "(503) 555-0148",
-      "email": "hello@asagiritea.example",
-      "instagram": "@asagiri.matcha",
-      "etiquette": "Our 10-seat hinoki wood counter is laptop-free to preserve a calm space for unhurried conversation, reading, and quiet tea.",
+      "timezone": "America/Los_Angeles",
+      "timezoneLabel": "PT",
+      "cityLabel": "Portland",
+      "addressLine1": "240 Maple Street",
+      "addressLine2": "Downtown District, Portland, OR 97209",
+      "phone": "(503) 555-0192",
+      "email": "hello@lindencafe.example",
+      "etiquette": "Walk-ins are always welcome for coffee and pastries. Reserve a sunlit window table ahead for weekend brunch or groups up to six.",
       "hours": [
         {
           "days": "Monday – Friday",
-          "open": "08:00",
+          "open": "07:00",
           "close": "18:00",
-          "display": "8:00 AM – 6:00 PM"
+          "display": "7:00 AM – 6:00 PM"
         },
         {
           "days": "Saturday – Sunday",
-          "open": "09:00",
-          "close": "18:30",
-          "display": "9:00 AM – 6:30 PM"
+          "open": "08:00",
+          "close": "19:00",
+          "display": "8:00 AM – 7:00 PM"
         }
       ],
-      "originCredit": "Direct-trade ceremonial tencha sourced from family estates in Uji & Wazuka, Kyoto."
+      "originCredit": "Direct-trade seasonal coffee, artisanal tea, and locally sourced bakery & kitchen ingredients."
     },
     "assets": {
-      "hero": "./assets/hero-matcha-bowl.svg",
-      "latte": "./assets/iced-matcha-latte.svg",
-      "wagashi": "./assets/wagashi-pastries.svg",
-      "hinoki": "./assets/hinoki-counter-detail.svg",
-      "ritualUsucha": "./assets/whisking-usucha.svg",
-      "ritualKoicha": "./assets/whisking-koicha.svg",
-      "ritual": "./assets/whisking-usucha.svg",
-      "interior": "./assets/tea-bar-interior.svg"
+      "hero": "./assets/hero-cafe-table.svg",
+      "drinks": "./assets/craft-drinks.svg",
+      "kitchen": "./assets/craft-kitchen.svg",
+      "diningRoom": "./assets/craft-dining-room.svg",
+      "brewPourover": "./assets/brew-pourover.svg",
+      "brewEspresso": "./assets/brew-espresso.svg",
+      "interior": "./assets/cafe-interior.svg"
     }
   },
   "menu": {
@@ -285,24 +283,24 @@ export const ASAGIRI_FALLBACK_DATA = {
         "label": "All Offerings"
       },
       {
-        "id": "ceremonial",
-        "label": "Ceremonial Bowls"
+        "id": "coffee",
+        "label": "Coffee & Espresso"
       },
       {
-        "id": "lattes",
-        "label": "Matcha Lattes"
+        "id": "tea",
+        "label": "Tea & Matcha"
       },
       {
         "id": "seasonal",
         "label": "Seasonal Specials"
       },
       {
-        "id": "hojicha",
-        "label": "Hojicha & Roasted"
+        "id": "bakery",
+        "label": "Bakery & Pastries"
       },
       {
-        "id": "wagashi",
-        "label": "Wagashi & Pastries"
+        "id": "kitchen",
+        "label": "All-Day Kitchen"
       }
     ],
     "customizationOptions": {
@@ -342,475 +340,486 @@ export const ASAGIRI_FALLBACK_DATA = {
           "priceDelta": 0
         },
         {
-          "id": "light-cane",
-          "label": "Subtle Raw Cane (25%)",
+          "id": "light-syrup",
+          "label": "Light Vanilla Syrup (25%)",
           "priceDelta": 0
         },
         {
-          "id": "yuzu-honey",
-          "label": "Yuzu Blossom Honey",
+          "id": "raw-honey",
+          "label": "Local Wildflower Honey",
           "priceDelta": 0.5
         }
       ],
-      "cultivarUpgrades": [
+      "originUpgrades": [
         {
-          "id": "house-samidori",
-          "label": "House Uji Samidori",
+          "id": "house-blend",
+          "label": "Linden House Blend",
           "priceDelta": 0
         },
         {
-          "id": "gokou-reserve",
-          "label": "Single-Cultivar Gokou",
-          "priceDelta": 2
+          "id": "single-origin-reserve",
+          "label": "Single-Origin Reserve",
+          "priceDelta": 1.5
         }
       ]
     },
     "items": [
       {
-        "id": "usucha-samidori",
-        "name": "Usucha — Uji Samidori",
-        "japanese": "薄茶・さみどり",
-        "category": "ceremonial",
-        "cultivar": "samidori",
-        "price": 7.5,
-        "badge": "House Signature",
-        "badgeToken": "matcha",
-        "servingNote": "Hot or Cold-Whisked",
-        "description": "Our flagship first-harvest Uji bowl, whisked to a buoyant micro-foam with pure filtered spring water at 78°C.",
+        "id": "house-pourover",
+        "name": "Single-Origin Pour-Over",
+        "subtitle": "Hand-Brewed Filter",
+        "category": "coffee",
+        "origin": "ethiopia-yirgacheffe",
+        "price": 5.5,
+        "badge": "Single Origin",
+        "badgeToken": "yuzu",
+        "servingNote": "Hot or Flash-Chilled",
+        "description": "Brewed to order with washed Ethiopian Yirgacheffe beans for bright bergamot aroma and a clean, honeyed finish.",
         "tastingNotes": [
-          "Sweet Walnut",
-          "Cocoa Nibs",
-          "Velvet Umami"
+          "Bergamot",
+          "White Peach",
+          "Floral Tea"
         ],
-        "pairing": "Yuzu Butter Shortbread",
+        "pairing": "Lemon Olive Oil Cake",
         "tags": [
-          "oat-friendly"
+          "dairy-free",
+          "vegetarian"
         ],
         "customizable": true,
         "hasMilk": false,
         "allowIced": true,
-        "allowCultivarUpgrade": false,
+        "allowOriginUpgrade": false,
         "defaultTemp": "hot",
-        "image": "./assets/thumbs/ceremonial-usucha.svg"
+        "image": "./assets/thumbs/coffee-pourover.svg"
       },
       {
-        "id": "koicha-gokou",
-        "name": "Koicha — Single-Cultivar Gokou",
-        "japanese": "濃茶・ごこう",
-        "category": "ceremonial",
-        "cultivar": "gokou",
-        "price": 12,
-        "badge": "Rare Micro-Lot",
-        "badgeToken": "yuzu",
-        "servingNote": "Served Warm Only",
-        "description": "Four grams of 28-day shaded Ujitawara Gokou gently kneaded into a glossy, nectar-thick ceremonial pour.",
+        "id": "signature-oat-latte",
+        "name": "Linden Signature Oat Latte",
+        "subtitle": "Double Espresso & Oat",
+        "category": "coffee",
+        "origin": "house-blend",
+        "price": 5.75,
+        "badge": "House Favorite",
+        "badgeToken": "hojicha",
+        "servingNote": "Hot or Iced",
+        "description": "Velvety double shot of our Linden House Blend poured over silky steamed house oat milk.",
         "tastingNotes": [
-          "Roasted Chestnut",
-          "Warm Cream",
-          "Zero Bitterness"
+          "Milk Chocolate",
+          "Toasted Hazelnut",
+          "Creamy Oat"
         ],
-        "pairing": "Sakura Blossom Nerikiri",
+        "pairing": "Butter Croissant",
         "tags": [
-          "oat-friendly",
-          "seasonal"
+          "dairy-free",
+          "vegetarian"
         ],
         "customizable": true,
-        "hasMilk": false,
-        "allowIced": false,
-        "allowCultivarUpgrade": false,
+        "hasMilk": true,
+        "allowIced": true,
+        "allowOriginUpgrade": true,
         "defaultTemp": "hot",
-        "image": "./assets/thumbs/ceremonial-koicha.svg"
+        "image": "./assets/thumbs/coffee-oat-latte.svg"
       },
       {
-        "id": "cold-whisk-saemidori",
-        "name": "Mizudashi — Clear Saemidori",
-        "japanese": "水出し・さえみどり",
-        "category": "ceremonial",
-        "cultivar": "saemidori",
-        "price": 8,
-        "badge": "Spring Flush",
-        "badgeToken": "matcha",
-        "servingNote": "Cold-Whisked Over Ice",
-        "description": "Luminous jade Saemidori hand-whisked directly in chilled mountain water for bright, floral sweetness without heat.",
+        "id": "velvet-cappuccino",
+        "name": "Classic Cappuccino",
+        "subtitle": "6oz Double Espresso",
+        "category": "coffee",
+        "origin": "house-blend",
+        "price": 5,
+        "badge": "Barista Classic",
+        "badgeToken": "hojicha",
+        "servingNote": "Served Hot Only",
+        "description": "Balanced double ristretto topped with thick, glossy micro-foam in a pre-warmed ceramic cup.",
         "tastingNotes": [
-          "Soft Vanilla",
-          "Spring Blossom",
-          "Silky Cashew"
+          "Rich Crema",
+          "Brown Sugar",
+          "Silky Foam"
         ],
-        "pairing": "Matcha Cloud Chiffon",
+        "pairing": "Cardamom Morning Bun",
         "tags": [
-          "oat-friendly"
+          "dairy-free",
+          "vegetarian"
+        ],
+        "customizable": true,
+        "hasMilk": true,
+        "allowIced": false,
+        "allowOriginUpgrade": true,
+        "defaultTemp": "hot",
+        "image": "./assets/thumbs/coffee-cappuccino.svg"
+      },
+      {
+        "id": "cold-brew-tonic",
+        "name": "Citrus Espresso Tonic",
+        "subtitle": "Chilled Sparkling Coffee",
+        "category": "coffee",
+        "origin": "ethiopia-yirgacheffe",
+        "price": 6.25,
+        "badge": "Crisp & Bright",
+        "badgeToken": "yuzu",
+        "servingNote": "Served Over Ice",
+        "description": "Bright single-origin espresso floated over botanical tonic water and fresh expressed orange peel.",
+        "tastingNotes": [
+          "Citrus Zest",
+          "Sparkling Crisp",
+          "Light Floral"
+        ],
+        "pairing": "Lemon Olive Oil Cake",
+        "tags": [
+          "dairy-free",
+          "vegetarian"
         ],
         "customizable": true,
         "hasMilk": false,
         "allowHot": false,
         "allowIced": true,
-        "allowCultivarUpgrade": false,
+        "allowOriginUpgrade": false,
         "defaultTemp": "iced",
-        "image": "./assets/thumbs/ceremonial-cold.svg"
+        "image": "./assets/thumbs/coffee-coldbrew.svg"
       },
       {
-        "id": "dual-cultivar-flight",
-        "name": "Kyoto Two-Bowl Flight",
-        "japanese": "飲み比べ・二種",
-        "category": "ceremonial",
-        "cultivar": "samidori",
-        "price": 14.5,
-        "badge": "Tasting Flight",
-        "badgeToken": "yuzu",
-        "servingNote": "Served at Counter",
-        "description": "Side-by-side tasting of Uji Samidori and Wazuka Okumidori prepared as usucha, accompanied by a pressed wasanbon sugar sweet.",
-        "tastingNotes": [
-          "Guided Contrast",
-          "Wasanbon Included",
-          "Pure Leaf"
-        ],
-        "pairing": "Included Wasanbon Higashi",
-        "tags": [
-          "oat-friendly"
-        ],
-        "customizable": false,
-        "hasMilk": false,
-        "allowIced": false,
-        "allowCultivarUpgrade": false,
-        "defaultTemp": "hot",
-        "image": "./assets/thumbs/ceremonial-flight.svg"
-      },
-      {
-        "id": "asagiri-oat-latte",
-        "name": "Asagiri Velvet Oat Latte",
-        "japanese": "朝霧オーツラテ",
-        "category": "lattes",
-        "cultivar": "okumidori",
-        "price": 6.75,
+        "id": "ceremonial-matcha-latte",
+        "name": "Ceremonial Matcha Latte",
+        "subtitle": "First-Harvest Uji Green Tea",
+        "category": "tea",
+        "origin": "kyoto-matcha",
+        "price": 6.25,
         "badge": "Most Loved",
         "badgeToken": "matcha",
         "servingNote": "Hot or Iced",
-        "description": "Deep emerald Wazuka Okumidori whisked with a splash of 78°C water and poured slowly over lightly steamed house oat milk.",
+        "description": "Stone-milled Kyoto green tea hand-whisked to order and folded gently into your choice of milk.",
         "tastingNotes": [
-          "White Chocolate",
-          "Creamy Oat",
-          "Mellow Finish"
+          "Sweet Cream",
+          "Soft Walnut",
+          "Smooth Umami"
         ],
-        "pairing": "Black Sesame Madeleine",
+        "pairing": "Butter Croissant",
         "tags": [
-          "oat-friendly"
+          "dairy-free",
+          "vegetarian"
         ],
         "customizable": true,
         "hasMilk": true,
         "allowIced": true,
-        "allowCultivarUpgrade": true,
+        "allowOriginUpgrade": false,
         "defaultTemp": "iced",
-        "image": "./assets/thumbs/latte-oat.svg"
+        "image": "./assets/thumbs/tea-matcha.svg"
       },
       {
-        "id": "cloud-cream-matcha",
-        "name": "Kyoto Cloud Cream Matcha",
-        "japanese": "雲クリーム抹茶",
-        "category": "lattes",
-        "cultivar": "samidori",
-        "price": 7.5,
-        "badge": "House Favorite",
-        "badgeToken": "matcha",
-        "servingNote": "Iced Layered",
-        "description": "Ceremonial Samidori layered over chilled milk and crowned with a pillowy cap of lightly salted vanilla-bean oat cream.",
-        "tastingNotes": [
-          "Salted Vanilla",
-          "Velvet Foam",
-          "Sweet Grass"
-        ],
-        "pairing": "Yuzu Butter Shortbread",
-        "tags": [
-          "oat-friendly"
-        ],
-        "customizable": true,
-        "hasMilk": true,
-        "allowHot": false,
-        "allowIced": true,
-        "allowCultivarUpgrade": true,
-        "defaultTemp": "iced",
-        "image": "./assets/thumbs/latte-cloud.svg"
-      },
-      {
-        "id": "kinako-matcha-latte",
-        "name": "Roasted Kinako Matcha Latte",
-        "japanese": "きな粉抹茶ラテ",
-        "category": "lattes",
-        "cultivar": "okumidori",
-        "price": 7.25,
-        "badge": "Nutty & Soft",
-        "badgeToken": "hojicha",
-        "servingNote": "Hot or Iced",
-        "description": "Stone-ground Okumidori harmonized with fragrant Kyoto roasted soybean flour and a whisper of Okinawa kuromitsu.",
-        "tastingNotes": [
-          "Toasted Kinako",
-          "Soft Caramel",
-          "Warm Umami"
-        ],
-        "pairing": "Black Sesame & Hojicha Madeleine",
-        "tags": [
-          "oat-friendly"
-        ],
-        "customizable": true,
-        "hasMilk": true,
-        "allowIced": true,
-        "allowCultivarUpgrade": true,
-        "defaultTemp": "hot",
-        "image": "./assets/thumbs/latte-kinako.svg"
-      },
-      {
-        "id": "sakura-blossom-matcha",
-        "name": "Sakura Milk Matcha",
-        "japanese": "桜ミルク抹茶",
-        "category": "seasonal",
-        "cultivar": "saemidori",
-        "price": 7.75,
-        "badge": "Spring Seasonal",
-        "badgeToken": "sakura",
-        "servingNote": "Iced or Warm",
-        "description": "House-steeped pickled cherry blossom leaf milk tinted delicate blush pink, topped with bright hand-whisked Saemidori.",
-        "tastingNotes": [
-          "Salted Sakura",
-          "Almond Blossom",
-          "Sweet Jade"
-        ],
-        "pairing": "Sakura Blossom Nerikiri",
-        "tags": [
-          "oat-friendly",
-          "seasonal"
-        ],
-        "customizable": true,
-        "hasMilk": true,
-        "allowIced": true,
-        "allowCultivarUpgrade": false,
-        "defaultTemp": "iced",
-        "image": "./assets/thumbs/seasonal-sakura.svg"
-      },
-      {
-        "id": "yuzu-sparkling-matcha",
-        "name": "Kochi Yuzu Tonic Matcha",
-        "japanese": "柚子スパークリング抹茶",
-        "category": "seasonal",
-        "cultivar": "saemidori",
-        "price": 7.5,
-        "badge": "Limited Spring",
-        "badgeToken": "yuzu",
-        "servingNote": "Chilled Over Clear Ice",
-        "description": "Cold-pressed aromatic Kochi yuzu juice and fine mineral bubbles floated beneath a luminous layer of Saemidori matcha.",
-        "tastingNotes": [
-          "Bright Yuzu Peel",
-          "Crisp Effervescence",
-          "Clean Tea"
-        ],
-        "pairing": "Yuzu Butter Shortbread",
-        "tags": [
-          "oat-friendly",
-          "seasonal"
-        ],
-        "customizable": true,
-        "hasMilk": false,
-        "allowHot": false,
-        "allowIced": true,
-        "allowCultivarUpgrade": false,
-        "defaultTemp": "iced",
-        "image": "./assets/thumbs/seasonal-yuzu.svg"
-      },
-      {
-        "id": "white-peach-usucha",
-        "name": "Okayama White Peach Matcha",
-        "japanese": "白桃抹茶ラテ",
-        "category": "seasonal",
-        "cultivar": "samidori",
-        "price": 7.75,
-        "badge": "Spring Seasonal",
-        "badgeToken": "sakura",
-        "servingNote": "Iced Layered",
-        "description": "Gently poached white peach purée folded into silky oat milk and finished with stone-milled Uji Samidori.",
-        "tastingNotes": [
-          "White Peach",
-          "Floral Cream",
-          "Soft Green Tea"
-        ],
-        "pairing": "Matcha Cloud Chiffon",
-        "tags": [
-          "oat-friendly",
-          "seasonal"
-        ],
-        "customizable": true,
-        "hasMilk": true,
-        "allowHot": false,
-        "allowIced": true,
-        "allowCultivarUpgrade": false,
-        "defaultTemp": "iced",
-        "image": "./assets/thumbs/seasonal-peach.svg"
-      },
-      {
-        "id": "velvet-hojicha-latte",
-        "name": "Charcoal-Roasted Hojicha Latte",
-        "japanese": "焙じ茶ラテ",
-        "category": "hojicha",
-        "cultivar": "none",
-        "price": 6.5,
-        "badge": "Low Caffeine",
-        "badgeToken": "hojicha",
-        "servingNote": "Hot or Iced",
-        "description": "First-flush Kyoto bancha stems slow-roasted over binchotan charcoal and micro-milled into a comforting, toasty latte.",
-        "tastingNotes": [
-          "Roasted Hazelnut",
-          "Warm Cacao",
-          "Gentle Smoke"
-        ],
-        "pairing": "Black Sesame Madeleine",
-        "tags": [
-          "oat-friendly",
-          "caffeine-light"
-        ],
-        "customizable": true,
-        "hasMilk": true,
-        "allowIced": true,
-        "allowCultivarUpgrade": false,
-        "defaultTemp": "hot",
-        "image": "./assets/thumbs/roasted-hojicha.svg"
-      },
-      {
-        "id": "genmaicha-oat-mist",
-        "name": "Toasted Genmaicha Oat Mist",
-        "japanese": "玄米茶ミスト",
-        "category": "hojicha",
-        "cultivar": "none",
-        "price": 6.25,
+        "id": "roasted-hojicha-latte",
+        "name": "Roasted Hojicha Latte",
+        "subtitle": "Low-Caffeine Roasted Tea",
+        "category": "tea",
+        "origin": "kyoto-matcha",
+        "price": 5.75,
         "badge": "Afternoon Calm",
         "badgeToken": "hojicha",
-        "servingNote": "Served Warm",
-        "description": "Uji sencha infused with popped roasted mochi brown rice and softened with airy steamed oat milk foam.",
+        "servingNote": "Hot or Iced",
+        "description": "Slow-roasted green tea leaves whisked into a comforting, nutty latte with warm cacao notes.",
         "tastingNotes": [
-          "Popped Brown Rice",
-          "Warm Cereal",
-          "Light Sencha"
+          "Roasted Nut",
+          "Warm Cacao",
+          "Gentle Finish"
         ],
-        "pairing": "Yuzu Butter Shortbread",
+        "pairing": "Cardamom Morning Bun",
         "tags": [
-          "oat-friendly",
-          "caffeine-light"
+          "dairy-free",
+          "vegetarian"
         ],
         "customizable": true,
         "hasMilk": true,
-        "allowIced": false,
-        "allowCultivarUpgrade": false,
+        "allowIced": true,
+        "allowOriginUpgrade": false,
         "defaultTemp": "hot",
-        "image": "./assets/thumbs/roasted-genmaicha.svg"
+        "image": "./assets/thumbs/tea-hojicha.svg"
       },
       {
-        "id": "sakura-nerikiri",
-        "name": "Sakura Blossom Nerikiri",
-        "japanese": "桜練り切り・生菓子",
-        "category": "wagashi",
-        "cultivar": "none",
-        "price": 5.5,
-        "badge": "Handmade Daily",
-        "badgeToken": "sakura",
-        "servingNote": "Seasonal Namagashi",
-        "description": "Sculpted white shiro-an bean paste and soft mochi tinted with natural cherry blossom, designed to melt before your first sip of usucha.",
-        "tastingNotes": [
-          "Silky White Bean",
-          "Delicate Sakura",
-          "Melt-in-Mouth"
-        ],
-        "pairing": "Usucha — Uji Samidori",
-        "tags": [
-          "oat-friendly",
-          "caffeine-light",
-          "seasonal"
-        ],
-        "customizable": false,
-        "hasMilk": false,
-        "allowIced": false,
-        "allowCultivarUpgrade": false,
-        "defaultTemp": "room",
-        "image": "./assets/thumbs/wagashi-sakura.svg"
-      },
-      {
-        "id": "matcha-cloud-chiffon",
-        "name": "Matcha Cloud Chiffon",
-        "japanese": "抹茶シフォンケーキ",
-        "category": "wagashi",
-        "cultivar": "samidori",
-        "price": 6.5,
-        "badge": "House Pastry",
-        "badgeToken": "matcha",
-        "servingNote": "Chilled Slice",
-        "description": "Feather-light Japanese chiffon sponge baked with Uji Samidori and served beside unsweetened Hokkaido-style whipped cream.",
-        "tastingNotes": [
-          "Airy Sponge",
-          "Fresh Cream",
-          "Subtle Matcha"
-        ],
-        "pairing": "Mizudashi — Clear Saemidori",
-        "tags": [
-          "caffeine-light"
-        ],
-        "customizable": false,
-        "hasMilk": false,
-        "allowIced": false,
-        "allowCultivarUpgrade": false,
-        "defaultTemp": "room",
-        "image": "./assets/thumbs/wagashi-chiffon.svg"
-      },
-      {
-        "id": "yuzu-shortbread",
-        "name": "Yuzu Butter Shortbread (2 pcs)",
-        "japanese": "柚子ショートブレッド",
-        "category": "wagashi",
-        "cultivar": "none",
-        "price": 4.5,
-        "badge": "Tea Pairing",
-        "badgeToken": "yuzu",
-        "servingNote": "Baked Each Morning",
-        "description": "Crumbly cultured-butter sablé cookies scented with candied Kochi yuzu zest and a pinch of flaky sea salt.",
-        "tastingNotes": [
-          "Bright Yuzu",
-          "Cultured Butter",
-          "Crisp Crumb"
-        ],
-        "pairing": "Usucha — Uji Samidori",
-        "tags": [
-          "caffeine-light"
-        ],
-        "customizable": false,
-        "hasMilk": false,
-        "allowIced": false,
-        "allowCultivarUpgrade": false,
-        "defaultTemp": "room",
-        "image": "./assets/thumbs/wagashi-yuzu.svg"
-      },
-      {
-        "id": "black-sesame-madeleine",
-        "name": "Black Sesame & Hojicha Madeleine",
-        "japanese": "黒胡麻マドレーヌ",
-        "category": "wagashi",
-        "cultivar": "none",
+        "id": "chamomile-honey-tea",
+        "name": "Chamomile & Wildflower Infusion",
+        "subtitle": "Whole-Blossom Herbal Tea",
+        "category": "tea",
+        "origin": "none",
         "price": 4.75,
-        "badge": "Served Warm",
-        "badgeToken": "hojicha",
-        "servingNote": "Warmed to Order",
-        "description": "Tender shell-shaped sponge steeped with roasted kurogoma paste and dipped lightly in a thin hojicha glaze.",
+        "badge": "Caffeine-Free",
+        "badgeToken": "yuzu",
+        "servingNote": "Hot or Iced",
+        "description": "Fragrant whole chamomile blossoms steeped gently with lemon verbena and a touch of meadow honey.",
         "tastingNotes": [
-          "Toasted Sesame",
-          "Brown Butter",
-          "Roasted Tea"
+          "Apple Blossom",
+          "Lemon Verbena",
+          "Zero Caffeine"
         ],
-        "pairing": "Charcoal-Roasted Hojicha Latte",
+        "pairing": "Lemon Olive Oil Cake",
         "tags": [
-          "caffeine-light"
+          "dairy-free",
+          "caffeine-free",
+          "vegetarian"
+        ],
+        "customizable": true,
+        "hasMilk": false,
+        "allowIced": true,
+        "allowOriginUpgrade": false,
+        "defaultTemp": "hot",
+        "image": "./assets/thumbs/tea-chamomile.svg"
+      },
+      {
+        "id": "brown-sugar-cardamom",
+        "name": "Brown Sugar Cardamom Latte",
+        "subtitle": "House Spiced Espresso",
+        "category": "seasonal",
+        "origin": "colombia-huila",
+        "price": 6.5,
+        "badge": "Seasonal Feature",
+        "badgeToken": "hojicha",
+        "servingNote": "Hot or Iced",
+        "description": "Freshly cracked green cardamom simmered with dark muscovado sugar, paired with our Colombia Huila espresso.",
+        "tastingNotes": [
+          "Warm Cardamom",
+          "Caramelized Sugar",
+          "Velvet Espresso"
+        ],
+        "pairing": "Cardamom Morning Bun",
+        "tags": [
+          "dairy-free",
+          "vegetarian"
+        ],
+        "customizable": true,
+        "hasMilk": true,
+        "allowIced": true,
+        "allowOriginUpgrade": true,
+        "defaultTemp": "hot",
+        "image": "./assets/thumbs/seasonal-cardamom.svg"
+      },
+      {
+        "id": "honey-lavender-latte",
+        "name": "Iced Honey Lavender Latte",
+        "subtitle": "Botanical Espresso",
+        "category": "seasonal",
+        "origin": "colombia-huila",
+        "price": 6.5,
+        "badge": "Spring Special",
+        "badgeToken": "sakura",
+        "servingNote": "Served Over Ice",
+        "description": "Subtle culinary lavender infused into raw wildflower honey, layered with chilled milk and double espresso.",
+        "tastingNotes": [
+          "Soft Lavender",
+          "Wildflower Honey",
+          "Silky Espresso"
+        ],
+        "pairing": "Butter Croissant",
+        "tags": [
+          "dairy-free",
+          "vegetarian"
+        ],
+        "customizable": true,
+        "hasMilk": true,
+        "allowHot": false,
+        "allowIced": true,
+        "allowOriginUpgrade": true,
+        "defaultTemp": "iced",
+        "image": "./assets/thumbs/seasonal-lavender.svg"
+      },
+      {
+        "id": "strawberry-cream-matcha",
+        "name": "Strawberry Cream Matcha",
+        "subtitle": "Layered Fruit & Green Tea",
+        "category": "seasonal",
+        "origin": "kyoto-matcha",
+        "price": 6.75,
+        "badge": "Limited Release",
+        "badgeToken": "sakura",
+        "servingNote": "Served Over Ice",
+        "description": "House-macerated ripe strawberries folded under cold oat milk and topped with hand-whisked ceremonial matcha.",
+        "tastingNotes": [
+          "Fresh Strawberry",
+          "Creamy Oat",
+          "Bright Matcha"
+        ],
+        "pairing": "Lemon Olive Oil Cake",
+        "tags": [
+          "dairy-free",
+          "vegetarian"
+        ],
+        "customizable": true,
+        "hasMilk": true,
+        "allowHot": false,
+        "allowIced": true,
+        "allowOriginUpgrade": false,
+        "defaultTemp": "iced",
+        "image": "./assets/thumbs/seasonal-berry.svg"
+      },
+      {
+        "id": "butter-croissant",
+        "name": "Cultured Butter Croissant",
+        "subtitle": "3-Day Laminated Pastry",
+        "category": "bakery",
+        "origin": "none",
+        "price": 4.75,
+        "badge": "Baked at Dawn",
+        "badgeToken": "yuzu",
+        "servingNote": "Served Warm",
+        "description": "Crisp honeycomb layers made with cultured Normandy-style butter, baked golden every morning.",
+        "tastingNotes": [
+          "Flaky Crust",
+          "Cultured Butter",
+          "Airy Crumb"
+        ],
+        "pairing": "Linden Signature Oat Latte",
+        "tags": [
+          "caffeine-free",
+          "vegetarian"
         ],
         "customizable": false,
         "hasMilk": false,
         "allowIced": false,
-        "allowCultivarUpgrade": false,
+        "allowOriginUpgrade": false,
         "defaultTemp": "room",
-        "image": "./assets/thumbs/wagashi-madeleine.svg"
+        "image": "./assets/thumbs/bakery-croissant.svg"
+      },
+      {
+        "id": "cardamom-morning-bun",
+        "name": "Cardamom Morning Bun",
+        "subtitle": "Spiced Brioche Knot",
+        "category": "bakery",
+        "origin": "none",
+        "price": 5.25,
+        "badge": "House Bakery",
+        "badgeToken": "hojicha",
+        "servingNote": "Baked Fresh Daily",
+        "description": "Tender twisted brioche brushed with brown butter, freshly ground green cardamom, and pearl sugar.",
+        "tastingNotes": [
+          "Cracked Cardamom",
+          "Brown Butter",
+          "Soft Brioche"
+        ],
+        "pairing": "Classic Cappuccino",
+        "tags": [
+          "caffeine-free",
+          "vegetarian"
+        ],
+        "customizable": false,
+        "hasMilk": false,
+        "allowIced": false,
+        "allowOriginUpgrade": false,
+        "defaultTemp": "room",
+        "image": "./assets/thumbs/bakery-cardamom.svg"
+      },
+      {
+        "id": "lemon-olive-oil-cake",
+        "name": "Lemon Olive Oil Cake",
+        "subtitle": "Citrus Tea Cake Slice",
+        "category": "bakery",
+        "origin": "none",
+        "price": 5.5,
+        "badge": "Pastry Favorite",
+        "badgeToken": "yuzu",
+        "servingNote": "Room Temperature",
+        "description": "Moist, fragrant citrus sponge baked with cold-pressed olive oil, Meyer lemon zest, and a light glaze.",
+        "tastingNotes": [
+          "Meyer Lemon",
+          "Fruity Olive Oil",
+          "Tender Crumb"
+        ],
+        "pairing": "Single-Origin Pour-Over",
+        "tags": [
+          "dairy-free",
+          "caffeine-free",
+          "vegetarian"
+        ],
+        "customizable": false,
+        "hasMilk": false,
+        "allowIced": false,
+        "allowOriginUpgrade": false,
+        "defaultTemp": "room",
+        "image": "./assets/thumbs/bakery-lemon-cake.svg"
+      },
+      {
+        "id": "avocado-sourdough-toast",
+        "name": "Avocado & Herb Sourdough Toast",
+        "subtitle": "All-Day Kitchen Plate",
+        "category": "kitchen",
+        "origin": "none",
+        "price": 11.5,
+        "badge": "Kitchen Staple",
+        "badgeToken": "matcha",
+        "servingNote": "Served Until 3 PM",
+        "description": "Thick-cut country sourdough topped with smashed avocado, toasted sesame dukkah, flaky sea salt, and fresh lemon.",
+        "tastingNotes": [
+          "Crisp Sourdough",
+          "Toasted Dukkah",
+          "Bright Lemon"
+        ],
+        "pairing": "Citrus Espresso Tonic",
+        "tags": [
+          "dairy-free",
+          "caffeine-free",
+          "vegetarian"
+        ],
+        "customizable": false,
+        "hasMilk": false,
+        "allowIced": false,
+        "allowOriginUpgrade": false,
+        "defaultTemp": "room",
+        "image": "./assets/thumbs/kitchen-avocado.svg"
+      },
+      {
+        "id": "scrambled-egg-brioche",
+        "name": "Soft-Scrambled Egg Brioche",
+        "subtitle": "Warm Breakfast Sandwich",
+        "category": "kitchen",
+        "origin": "none",
+        "price": 10.75,
+        "badge": "Morning Favorite",
+        "badgeToken": "yuzu",
+        "servingNote": "Served Warm",
+        "description": "Pasture-raised folded eggs, aged white cheddar, chives, and caramelized onion jam on toasted house brioche.",
+        "tastingNotes": [
+          "Custardy Egg",
+          "Aged Cheddar",
+          "Sweet Onion Jam"
+        ],
+        "pairing": "Linden Signature Oat Latte",
+        "tags": [
+          "caffeine-free",
+          "vegetarian"
+        ],
+        "customizable": false,
+        "hasMilk": false,
+        "allowIced": false,
+        "allowOriginUpgrade": false,
+        "defaultTemp": "room",
+        "image": "./assets/thumbs/kitchen-brioche.svg"
+      },
+      {
+        "id": "warm-grain-herb-bowl",
+        "name": "Warm Farro & Roasted Harvest Bowl",
+        "subtitle": "All-Day Lunch Plate",
+        "category": "kitchen",
+        "origin": "none",
+        "price": 13.5,
+        "badge": "Wholesome Plate",
+        "badgeToken": "matcha",
+        "servingNote": "Served Until 4 PM",
+        "description": "Nutty heirloom farro with maple-roasted squash, baby greens, whipped tahini dressing, and toasted pumpkin seeds.",
+        "tastingNotes": [
+          "Roasted Squash",
+          "Creamy Tahini",
+          "Fresh Herbs"
+        ],
+        "pairing": "Chamomile & Wildflower Infusion",
+        "tags": [
+          "dairy-free",
+          "caffeine-free",
+          "vegetarian"
+        ],
+        "customizable": false,
+        "hasMilk": false,
+        "allowIced": false,
+        "allowOriginUpgrade": false,
+        "defaultTemp": "room",
+        "image": "./assets/thumbs/kitchen-grain-bowl.svg"
       }
     ]
   }
 };
-export default ASAGIRI_FALLBACK_DATA;
+export default CAFE_FALLBACK_DATA;

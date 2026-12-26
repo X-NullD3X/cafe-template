@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-label="Lemon olive oil cake slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FCF9EC"/><stop offset="100%" stop-color="#F4EBC9"/></linearGradient>
+    <filter id="g" x="0%" y="0%" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="9" result="n"/><feColorMatrix type="saturate" values="0" in="n" result="m"/><feComponentTransfer in="m" result="s"><feFuncA type="linear" slope="0.038"/></feComponentTransfer><feBlend in="SourceGraphic" in2="s" mode="multiply"/></filter>
+  </defs>
+  <rect width="320" height="240" fill="url(#bg)" filter="url(#g)"/>
+  
+    <ellipse cx="160" cy="176" rx="92" ry="30" fill="#FFFFFF" stroke="#E6DEC2" stroke-width="1.8"/>
+    <polygon points="104,166 196,166 184,74 118,96" fill="#F2E2A4" stroke="#DCC67B" stroke-width="1.5"/>
+    <polygon points="118,96 184,74 202,88 136,112" fill="#FAF3D5"/>
+    <path d="M188,164 C194,142 224,136 232,158 C236,168 202,172 188,164 Z" fill="#FFFDF9" stroke="#EAE6DC"/>
+  
+</svg>

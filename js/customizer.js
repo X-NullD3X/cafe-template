@@ -28,9 +28,9 @@ export function computeUnitPriceForSelections(item, selections, opts) {
   const s = opts.sweetness.find((o) => o.id === selections.sweetness);
   if (s) total += s.priceDelta;
 
-  if (item.allowCultivarUpgrade && selections.cultivarUpgrade) {
-    const c = opts.cultivarUpgrades.find((o) => o.id === selections.cultivarUpgrade);
-    if (c) total += c.priceDelta;
+  if (item.allowOriginUpgrade && selections.originUpgrade) {
+    const o = opts.originUpgrades.find((opt) => opt.id === selections.originUpgrade);
+    if (o) total += o.priceDelta;
   }
   return total;
 }
@@ -48,9 +48,9 @@ export function buildModLabels(item, selections, opts) {
   const sweetObj = opts.sweetness.find((s) => s.id === selections.sweetness);
   if (sweetObj) labels.push(sweetObj.label);
 
-  if (item.allowCultivarUpgrade && selections.cultivarUpgrade && selections.cultivarUpgrade !== 'house-samidori') {
-    const cultObj = opts.cultivarUpgrades.find((c) => c.id === selections.cultivarUpgrade);
-    if (cultObj) labels.push(cultObj.label);
+  if (item.allowOriginUpgrade && selections.originUpgrade && selections.originUpgrade !== 'house-blend') {
+    const origObj = opts.originUpgrades.find((o) => o.id === selections.originUpgrade);
+    if (origObj) labels.push(origObj.label);
   }
   return labels;
 }
@@ -81,10 +81,6 @@ function buildRadioPills(containerId, options, selectedId, groupName, disabledId
     .join('');
 }
 
-/**
- * Updates radio selection attributes IN-PLACE without replacing innerHTML,
- * preserving keyboard focus across clicks and ArrowLeft/ArrowRight navigation.
- */
 function syncRadioGroupInPlace(containerId, selectedId) {
   const container = byId(containerId);
   if (!container) return;
@@ -109,7 +105,7 @@ function syncCustomizerSummary() {
   if (qtyEl) qtyEl.textContent = String(qty);
   if (decBtn) decBtn.disabled = qty <= 1;
   if (incBtn) incBtn.disabled = qty >= MAX_ITEM_QTY;
-  if (addLabel) addLabel.textContent = editingSignature ? 'Update Tasting Bag' : 'Add to Tasting Bag';
+  if (addLabel) addLabel.textContent = editingSignature ? 'Update Order Bag' : 'Add to Order Bag';
 
   const unitPrice = computeUnitPriceForSelections(
     item,
@@ -120,14 +116,14 @@ function syncCustomizerSummary() {
 }
 
 function populateCustomizerForItem() {
-  const { item, temp, milk, sweetness, cultivarUpgrade } = state.customizer;
+  const { item, temp, milk, sweetness, originUpgrade } = state.customizer;
   if (!item || !state.menu) return;
   const opts = state.menu.customizationOptions;
 
-  const jpEl = byId('customizer-jp');
+  const subEl = byId('customizer-sub');
   const titleEl = byId('customizer-title');
   const descEl = byId('customizer-description');
-  if (jpEl) jpEl.textContent = item.japanese || '';
+  if (subEl) subEl.textContent = item.subtitle || '';
   if (titleEl) titleEl.textContent = item.name;
   if (descEl) descEl.textContent = item.description;
 
@@ -141,10 +137,10 @@ function populateCustomizerForItem() {
   const tempNote = byId('opt-temp-note');
   if (tempNote) {
     if (!canIced) {
-      tempNote.textContent = 'Prepared warm to honor the traditional texture and aroma of this pour.';
+      tempNote.textContent = 'Served warm to preserve the texture and balance of this drink.';
       tempNote.hidden = false;
     } else if (!canHot) {
-      tempNote.textContent = 'Prepared chilled over ice to preserve the bright, delicate character of this pour.';
+      tempNote.textContent = 'Prepared chilled over ice for a bright, refreshing pour.';
       tempNote.hidden = false;
     } else {
       tempNote.hidden = true;
@@ -163,18 +159,13 @@ function populateCustomizerForItem() {
 
   buildRadioPills('opt-sweetness-pills', opts.sweetness, sweetness, 'sweetness');
 
-  const cultivarGroup = byId('opt-group-cultivar');
-  if (cultivarGroup) {
-    if (item.allowCultivarUpgrade) {
-      cultivarGroup.hidden = false;
-      const cultivarOptions = opts.cultivarUpgrades.map((opt) =>
-        opt.id === 'house-samidori' && item.cultivar === 'okumidori'
-          ? { ...opt, label: 'House Wazuka Okumidori' }
-          : opt
-      );
-      buildRadioPills('opt-cultivar-pills', cultivarOptions, cultivarUpgrade, 'cultivarUpgrade');
+  const originGroup = byId('opt-group-origin');
+  if (originGroup) {
+    if (item.allowOriginUpgrade) {
+      originGroup.hidden = false;
+      buildRadioPills('opt-origin-pills', opts.originUpgrades, originUpgrade, 'originUpgrade');
     } else {
-      cultivarGroup.hidden = true;
+      originGroup.hidden = true;
     }
   }
 
@@ -192,14 +183,9 @@ export function openCustomizer(itemId, triggerEl, existingEntry = null) {
   if (!item) return;
 
   onCloseMobileNav();
+  onCloseBag({ restoreFocus: false });
 
   const openedFromBag = Boolean(existingEntry);
-  if (openedFromBag) {
-    onCloseBag({ restoreFocus: false });
-  } else {
-    onCloseBag({ restoreFocus: false });
-  }
-
   const canHot = item.allowHot !== false;
   const canIced = item.allowIced !== false;
   const defaultTemp = !canHot ? 'iced' : !canIced ? 'hot' : item.defaultTemp === 'iced' ? 'iced' : 'hot';
@@ -218,7 +204,7 @@ export function openCustomizer(itemId, triggerEl, existingEntry = null) {
     temp: chosenTemp,
     milk: item.hasMilk ? prevSel.milk || 'oat' : null,
     sweetness: prevSel.sweetness || 'unsweetened',
-    cultivarUpgrade: item.allowCultivarUpgrade ? prevSel.cultivarUpgrade || 'house-samidori' : null,
+    originUpgrade: item.allowOriginUpgrade ? prevSel.originUpgrade || 'house-blend' : null,
     qty: existingEntry ? Math.min(MAX_ITEM_QTY, Math.max(1, existingEntry.qty)) : 1
   };
 
@@ -252,13 +238,19 @@ export function closeCustomizer({ restoreFocus = true, returnToBag = false } = {
     return;
   }
 
-  if (restoreFocus && state.lastModalFocus && typeof state.lastModalFocus.focus === 'function' && state.lastModalFocus.isConnected) {
+  if (
+    restoreFocus &&
+    state.lastModalFocus &&
+    typeof state.lastModalFocus.focus === 'function' &&
+    state.lastModalFocus.isConnected
+  ) {
     state.lastModalFocus.focus();
   }
 }
 
 function commitCustomizerSelection() {
-  const { item, editingSignature, openedFromBag, temp, milk, sweetness, cultivarUpgrade, qty } = state.customizer;
+  const { item, editingSignature, openedFromBag, temp, milk, sweetness, originUpgrade, qty } =
+    state.customizer;
   if (!item || !state.menu) return;
 
   const opts = state.menu.customizationOptions;
@@ -266,12 +258,12 @@ function commitCustomizerSelection() {
     temp,
     milk: item.hasMilk ? milk : null,
     sweetness,
-    cultivarUpgrade: item.allowCultivarUpgrade ? cultivarUpgrade : null
+    originUpgrade: item.allowOriginUpgrade ? originUpgrade : null
   };
 
   const modLabels = buildModLabels(item, selections, opts);
   const unitPrice = computeUnitPriceForSelections(item, selections, opts);
-  const signature = `${item.id}::${selections.temp}|${selections.milk || ''}|${selections.sweetness}|${selections.cultivarUpgrade || ''}`;
+  const signature = `${item.id}::${selections.temp}|${selections.milk || ''}|${selections.sweetness}|${selections.originUpgrade || ''}`;
 
   onSaveEntry(
     {
@@ -289,7 +281,7 @@ function commitCustomizerSelection() {
   );
 
   closeCustomizer({ restoreFocus: !openedFromBag, returnToBag: openedFromBag });
-  showToast(editingSignature ? `Updated ${item.name} in Tasting Bag` : `Added ${item.name} to Tasting Bag`);
+  showToast(editingSignature ? `Updated ${item.name} in Order Bag` : `Added ${item.name} to Order Bag`);
 }
 
 export function bindCustomizerEvents() {
@@ -302,14 +294,20 @@ export function bindCustomizerEvents() {
 
   if (closeBtn) {
     closeBtn.addEventListener('click', () =>
-      closeCustomizer({ restoreFocus: !state.customizer.openedFromBag, returnToBag: state.customizer.openedFromBag })
+      closeCustomizer({
+        restoreFocus: !state.customizer.openedFromBag,
+        returnToBag: state.customizer.openedFromBag
+      })
     );
   }
 
   if (backdrop) {
     backdrop.addEventListener('click', (event) => {
       if (event.target === backdrop) {
-        closeCustomizer({ restoreFocus: !state.customizer.openedFromBag, returnToBag: state.customizer.openedFromBag });
+        closeCustomizer({
+          restoreFocus: !state.customizer.openedFromBag,
+          returnToBag: state.customizer.openedFromBag
+        });
       }
     });
   }
@@ -325,7 +323,7 @@ export function bindCustomizerEvents() {
         temp: 'opt-temp-pills',
         milk: 'opt-milk-pills',
         sweetness: 'opt-sweetness-pills',
-        cultivarUpgrade: 'opt-cultivar-pills'
+        originUpgrade: 'opt-origin-pills'
       };
       syncRadioGroupInPlace(groupToContainer[optGroup], optId);
       syncCustomizerSummary();
