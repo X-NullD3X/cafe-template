@@ -450,7 +450,7 @@ function showPickupSlip() {
   const listEl = byId('receipt-items-list');
 
   if (codeEl) codeEl.textContent = `Slip #CAF-${orderNumber}`;
-  if (metaEl) metaEl.textContent = `Estimated ready in ~${prepMins} mins at ${state.cafe?.location?.addressLine1 || '240 Maple Street'}`;
+  if (metaEl) metaEl.textContent = `Estimated ready in ~${prepMins} mins at ${state.cafe?.location?.addressLine1 || 'Corrales Avenue, Cagayan de Oro'}`;
   if (subEl) subEl.textContent = formatPrice(subtotal);
 
   if (listEl) {

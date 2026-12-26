@@ -211,12 +211,12 @@
     }
   },
   "location": {
-    "timezone": "America/Los_Angeles",
-    "timezoneLabel": "PT",
-    "cityLabel": "Portland",
-    "addressLine1": "240 Maple Street",
-    "addressLine2": "Downtown District, Portland, OR 97209",
-    "phone": "(503) 555-0192",
+    "timezone": "Asia/Manila",
+    "timezoneLabel": "PHT",
+    "cityLabel": "Cagayan de Oro",
+    "addressLine1": "Corrales Avenue, Downtown",
+    "addressLine2": "Cagayan de Oro City, 9000 Misamis Oriental, PH",
+    "phone": "+63 (88) 555-0192",
     "email": "hello@housecafe.example",
     "etiquette": "Walk-ins are always welcome for coffee and pastries. Reserve a sunlit window table ahead for weekend brunch or groups up to six.",
     "hours": [

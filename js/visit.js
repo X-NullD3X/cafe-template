@@ -11,7 +11,7 @@ const WEEKDAY_MAP = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
 let statusIntervalId = null;
 
 function getCafeTimezone() {
-  return state.cafe?.location?.timezone || 'America/Los_Angeles';
+  return state.cafe?.location?.timezone || 'Asia/Manila';
 }
 
 export function getCafeNow(now = new Date()) {
@@ -56,7 +56,7 @@ export function computeAndRenderCounterStatus(hours) {
   if (!pill || !textEl || !Array.isArray(hours) || hours.length < 2) return;
 
   const now = getCafeNow();
-  const tzLabel = state.cafe?.location?.timezoneLabel || 'PT';
+  const tzLabel = state.cafe?.location?.timezoneLabel || 'PHT';
   const isWeekend = now.dayIndex === 0 || now.dayIndex === 6;
   const todaySchedule = isWeekend ? hours[1] : hours[0];
 

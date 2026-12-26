@@ -141,7 +141,7 @@ export function mountSharedOverlays() {
       <div class="receipt-card">
         <span class="confirmation-badge">Counter Pickup Slip</span>
         <h3 class="receipt-code tabular" id="receipt-order-code">Slip #CAF-412</h3>
-        <p class="receipt-meta" id="receipt-prep-meta">Estimated ready in ~8 mins at 240 Maple Street</p>
+        <p class="receipt-meta" id="receipt-prep-meta">Estimated ready in ~8 mins at Corrales Avenue, Cagayan de Oro</p>
         <ul class="receipt-list" id="receipt-items-list"></ul>
         <div class="receipt-total-row">
           <span>Estimated Subtotal</span>
