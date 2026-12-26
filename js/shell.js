@@ -66,7 +66,7 @@ export function mountSharedOverlays() {
 
         <button type="button" class="btn btn-primary modal-add-btn" id="customizer-add-btn">
           <span id="customizer-add-label">Add to Order Bag</span>
-          <span class="tabular" id="customizer-live-price">$5.75</span>
+          <span class="tabular" id="customizer-live-price">₱165</span>
         </button>
       </div>
     </div>
@@ -109,13 +109,13 @@ export function mountSharedOverlays() {
       <ul class="bag-items-list" id="bag-items-list" aria-label="Selected menu items"></ul>
 
       <div class="pairing-nudge" id="bag-pairing-nudge" hidden>
-        <p class="pairing-nudge-kicker">Recommended Pairing</p>
+        <p class="pairing-nudge-kicker">Recommended Merienda</p>
         <div class="pairing-nudge-body">
           <div>
-            <p class="pairing-nudge-title" id="pairing-nudge-title">Cultured Butter Croissant</p>
-            <p class="pairing-nudge-copy" id="pairing-nudge-copy">A warm bakery pairing for your coffee or tea.</p>
+            <p class="pairing-nudge-title" id="pairing-nudge-title">Ensaymada Brioche</p>
+            <p class="pairing-nudge-copy" id="pairing-nudge-copy">Warm Filipino merienda baked fresh this morning.</p>
           </div>
-          <button type="button" class="btn btn-soft btn-sm" id="pairing-nudge-add-btn">+ Add · $4.75</button>
+          <button type="button" class="btn btn-soft btn-sm" id="pairing-nudge-add-btn">+ Add · ₱120</button>
         </div>
       </div>
     </div>
@@ -128,7 +128,7 @@ export function mountSharedOverlays() {
         </div>
         <div class="bag-summary-row bag-summary-total">
           <span>Subtotal</span>
-          <span class="tabular" id="bag-subtotal">$0.00</span>
+          <span class="tabular" id="bag-subtotal">₱0</span>
         </div>
       </div>
       <button type="button" class="btn btn-primary btn-full" id="preview-pickup-btn">
@@ -145,7 +145,7 @@ export function mountSharedOverlays() {
         <ul class="receipt-list" id="receipt-items-list"></ul>
         <div class="receipt-total-row">
           <span>Estimated Subtotal</span>
-          <strong class="tabular" id="receipt-subtotal">$0.00</strong>
+          <strong class="tabular" id="receipt-subtotal">₱0</strong>
         </div>
         <p class="receipt-disclaimer">
           Show this slip at the front counter—your order will be prepared fresh when you arrive, and payment is taken in person.

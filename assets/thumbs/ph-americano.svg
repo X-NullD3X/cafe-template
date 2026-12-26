@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-label="Iced Americano">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F6F4EF"/><stop offset="100%" stop-color="#EAE5DC"/></linearGradient>
+    <filter id="g" x="0%" y="0%" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="12" result="n"/><feColorMatrix type="saturate" values="0" in="n" result="m"/><feComponentTransfer in="m" result="s"><feFuncA type="linear" slope="0.038"/></feComponentTransfer><feBlend in="SourceGraphic" in2="s" mode="multiply"/></filter>
+  </defs>
+  <rect width="320" height="240" fill="url(#bg)" filter="url(#g)"/>
+  
+    <ellipse cx="160" cy="200" rx="48" ry="11" fill="#B4ADA2" opacity="0.32"/>
+    <path d="M118,52 L126,194 C127,200 193,200 194,194 L202,52 Z" fill="#FFFFFF" fill-opacity="0.72" stroke="#D5CFC5" stroke-width="1.8"/>
+    <path d="M120,76 L128,192 C129,197 191,197 192,192 L200,76 Z" fill="#5D3A21" opacity="0.88"/>
+    <rect x="134" y="88" width="22" height="22" rx="5" transform="rotate(-12 145 99)" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="164" y="96" width="20" height="20" rx="5" transform="rotate(14 174 106)" fill="#FFFFFF" opacity="0.4"/>
+  
+</svg>

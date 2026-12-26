@@ -16,7 +16,7 @@ export const state = {
   activeCategory: 'all',
   activeTags: new Set(),
   activeOriginFilter: null,
-  activeOriginTab: 'house-blend',
+  activeOriginTab: 'bukidnon-highland',
   activeCraft: 'pourover',
   bag: [],
   customizer: {
@@ -24,9 +24,9 @@ export const state = {
     editingSignature: null,
     openedFromBag: false,
     temp: 'hot',
-    milk: 'oat',
-    sweetness: 'unsweetened',
-    originUpgrade: 'house-blend',
+    milk: 'fresh',
+    sweetness: 'less-sweet',
+    originUpgrade: 'bukidnon-highland',
     qty: 1
   },
   lastModalFocus: null,

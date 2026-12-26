@@ -2,42 +2,42 @@
   "brand": {
     "name": "House",
     "fullName": "House Cafe & Kitchen",
-    "subtitle": "Cafe & Kitchen",
-    "tagline": "Seasonal coffee, warm pastries, and unhurried neighborhood plates.",
-    "announcement": "Seasonal Menu Live · Fresh house roasts, morning pastries & all-day kitchen plates",
-    "heroEyebrow": "NEIGHBORHOOD CAFE & KITCHEN · OPEN DAILY",
-    "heroHeadline": "Warm mornings, brewed fresh and served from scratch.",
-    "heroDescription": "Small-batch seasonal espresso, single-origin pour-overs, laminated pastries baked every dawn, and simple all-day kitchen plates in a sunlit dining room.",
+    "subtitle": "Cagayan de Oro",
+    "tagline": "Mindanao specialty coffee, warm Filipino merienda, and all-day cafe plates.",
+    "announcement": "Fresh Mindanao Harvest · Bukidnon Highland & Mt. Apo Arabica pouring daily in CDO",
+    "heroEyebrow": "CAGAYAN DE ORO, PH · SPECIALTY CAFE & KITCHEN",
+    "heroHeadline": "Warm mornings, brewed from Philippine highlands and served fresh.",
+    "heroDescription": "Small-batch Bukidnon and Mt. Apo Arabica espresso, creamy Spanish lattes, Davao tablea tsokolate, warm ensaymada, and all-day Filipino cafe plates.",
     "heroStats": [
       { "value": "93°C", "label": "Precision Brew Water" },
-      { "value": "6:00 AM", "label": "Baked Fresh Daily" },
-      { "value": "Small-Batch", "label": "Seasonal Roasts" }
+      { "value": "Mindanao", "label": "Highland Arabica" },
+      { "value": "6:00 AM", "label": "Baked Fresh Daily" }
     ],
     "featuredPour": {
-      "label": "House Feature",
-      "title": "Ethiopia Yirgacheffe",
-      "notes": "Bergamot blossom, sweet peach & honeyed finish"
+      "label": "Now Pouring",
+      "title": "Bukidnon Highland",
+      "notes": "Sweet caramel, roasted cacao & bright citrus"
     }
   },
   "pillars": [
     {
       "id": "pillar-drinks",
-      "title": "Espresso & Seasonal Drinks",
-      "subtitle": "Coffee, Tea & Matcha",
-      "description": "Dialed-in espresso, single-origin filter pours, ceremonial matcha, and house-made seasonal syrups crafted to order.",
+      "title": "PH Specialty Coffee & Drinks",
+      "subtitle": "Espresso, Spanish Latte & Tablea",
+      "description": "Creamy Spanish lattes, sea salt espresso, calamansi tonics, and heirloom Davao tablea tsokolate crafted to order.",
       "image": "./assets/craft-drinks.svg",
-      "imageAlt": "Layered iced oat latte and ceremonial matcha drink in fluted glasses on warm limestone",
+      "imageAlt": "Layered iced specialty latte and matcha drink in fluted glasses on warm limestone",
       "actionLabel": "Browse Drinks",
       "targetPage": "./menu.html",
       "filterCategory": "coffee"
     },
     {
       "id": "pillar-kitchen",
-      "title": "Bakery & All-Day Kitchen",
-      "subtitle": "Pastries & Plates",
-      "description": "Flaky butter croissants, cardamom morning buns, sourdough toasts, and warm grain bowls prepared fresh each morning.",
+      "title": "Bakery & All-Day Silog Plates",
+      "subtitle": "Merienda & Kitchen",
+      "description": "Soft ensaymada, warm ube cheese pandesal, burnt Basque cheesecake, and hearty all-day Filipino rice bowls.",
       "image": "./assets/craft-kitchen.svg",
-      "imageAlt": "Sourdough avocado toast, lemon olive oil cake, and cardamom morning bun on ceramic plates",
+      "imageAlt": "Artisan cafe pastries, sourdough toast, and baked cake slices on ceramic plates",
       "actionLabel": "Explore Food Menu",
       "targetPage": "./menu.html",
       "filterCategory": "kitchen"
@@ -45,10 +45,10 @@
     {
       "id": "pillar-space",
       "title": "The Dining Room",
-      "subtitle": "Tables & Counter",
-      "description": "Sunlit pale oak counters, quiet window tables, and an inviting neighborhood space designed for coffee dates and unhurried meals.",
+      "subtitle": "Corrales Ave · CDO",
+      "description": "Sunlit pale wood counters, relaxed tables for tambay or study, and warm Kagay-anon hospitality all day.",
       "image": "./assets/craft-dining-room.svg",
-      "imageAlt": "Sunlit oak cafe counter with glass pour-over carafe, stoneware vase, and soft morning window light",
+      "imageAlt": "Sunlit oak cafe counter with glass pour-over carafe, stoneware vase, and soft morning light",
       "actionLabel": "Plan Your Visit",
       "targetPage": "./visit.html",
       "filterCategory": null
@@ -56,87 +56,87 @@
   ],
   "origins": [
     {
-      "id": "house-blend",
-      "name": "House Espresso Blend",
-      "sublabel": "Signature Espresso",
-      "tagline": "Balanced & Velvet",
-      "origin": "Colombia & Brazil Partner Farms",
-      "harvest": "Year-Round · Medium Roast",
-      "process": "Washed & Natural Blend",
-      "recommendedPrep": "Espresso, Cappuccinos & Oat Lattes",
+      "id": "bukidnon-highland",
+      "name": "Bukidnon Highland",
+      "sublabel": "Northern Mindanao Arabica",
+      "tagline": "Caramel & Citrus",
+      "origin": "Mt. Kitanglad & Malaybalay, Bukidnon",
+      "harvest": "Seasonal Highland Harvest · Medium Roast",
+      "process": "Washed · Sun-Dried",
+      "recommendedPrep": "House Espresso, Spanish Latte & Sea Salt Latte",
       "badgeToken": "hojicha",
-      "summary": "Our everyday espresso backbone—roasted gently for syrupy body and natural milk-chocolate sweetness that shines equally bright in black espresso or steamed oat milk.",
-      "notes": ["Milk Chocolate", "Toasted Hazelnut", "Brown Sugar", "Velvet Crema"],
+      "summary": "Grown right up in the cool highlands neighboring Cagayan de Oro. Smooth dark caramel sweetness, roasted hazelnut, and a gentle calamansi brightness that anchors our house espresso.",
+      "notes": ["Dark Caramel", "Roasted Nut", "Calamansi Zest", "Smooth Body"],
       "ratings": {
         "body": 4.6,
-        "sweetness": 4.5,
-        "aroma": 4.3,
-        "acidity": 2.2
-      }
-    },
-    {
-      "id": "ethiopia-yirgacheffe",
-      "name": "Ethiopia Yirgacheffe",
-      "sublabel": "Single-Origin Filter",
-      "tagline": "Floral & Tea-Like",
-      "origin": "Gedeb, Yirgacheffe, Ethiopia",
-      "harvest": "Seasonal Lot · Light Roast",
-      "process": "Washed · Raised-Bed Dried",
-      "recommendedPrep": "Hand Pour-Over & Cold Brew Tonic",
-      "badgeToken": "yuzu",
-      "summary": "A luminous, aromatic highland lot bursting with jasmine and white peach. Clean, crisp, and effortlessly refreshing both hot as a pour-over and chilled over citrus tonic.",
-      "notes": ["Bergamot", "White Peach", "Jasmine Blossom", "Crisp Finish"],
-      "ratings": {
-        "body": 3.2,
         "sweetness": 4.7,
-        "aroma": 5.0,
-        "acidity": 4.4
-      }
-    },
-    {
-      "id": "colombia-huila",
-      "name": "Colombia Huila Reserve",
-      "sublabel": "Single-Origin Espresso",
-      "tagline": "Caramel & Stone Fruit",
-      "origin": "San Agustín, Huila, Colombia",
-      "harvest": "Spring Micro-Lot · Light-Medium Roast",
-      "process": "Honey Processed",
-      "recommendedPrep": "Single-Origin Espresso & Specialty Lattes",
-      "badgeToken": "sakura",
-      "summary": "Grown at 1,800 meters in volcanic Huila soil, this honey-processed micro-lot layers silky caramel sweetness with ripe plum and warm baking spice.",
-      "notes": ["Salted Caramel", "Ripe Plum", "Sweet Almond", "Silky Body"],
-      "ratings": {
-        "body": 4.3,
-        "sweetness": 4.8,
         "aroma": 4.5,
-        "acidity": 3.4
+        "acidity": 2.9
       }
     },
     {
-      "id": "kyoto-matcha",
-      "name": "Kyoto First-Harvest Tea",
-      "sublabel": "Ceremonial Green Tea",
-      "tagline": "Shade-Grown & Creamy",
-      "origin": "Uji & Wazuka, Kyoto, Japan",
-      "harvest": "May First Harvest · Stone-Milled",
-      "process": "21-Day Shaded Tencha",
-      "recommendedPrep": "Whisked Matcha & Botanical Lattes",
-      "badgeToken": "matcha",
-      "summary": "Our non-coffee house staple: vibrant stone-milled first-harvest green tea with soft sweet-cream umami and zero bitterness, whisked fresh to order.",
-      "notes": ["Sweet Cream", "Soft Walnut", "Fresh Leaf", "Smooth Finish"],
+      "id": "mt-apo-arabica",
+      "name": "Mt. Apo Single Origin",
+      "sublabel": "Davao del Sur Arabica",
+      "tagline": "Sweet & Fruity",
+      "origin": "Bansalan & Kapatagan, Mt. Apo",
+      "harvest": "Micro-Lot Harvest · Light-Medium Roast",
+      "process": "Honey & Natural Process",
+      "recommendedPrep": "Hand Pour-Over & Calamansi Espresso Tonic",
+      "badgeToken": "yuzu",
+      "summary": "Cultivated on the volcanic slopes of the Philippines’ highest peak. Vibrant tropical stone-fruit aroma with muscovado sweetness and a syrupy, clean finish.",
+      "notes": ["Ripe Mango", "Muscovado", "Dark Chocolate", "Bright Finish"],
       "ratings": {
-        "body": 4.4,
-        "sweetness": 4.6,
+        "body": 4.1,
+        "sweetness": 4.8,
+        "aroma": 4.9,
+        "acidity": 4.0
+      }
+    },
+    {
+      "id": "sagada-bourbon",
+      "name": "Sagada Highland",
+      "sublabel": "Cordillera Arabica",
+      "tagline": "Crisp & Nutty",
+      "origin": "Sagada, Mountain Province, Luzon",
+      "harvest": "Dry Season Lot · Medium Roast",
+      "process": "Washed",
+      "recommendedPrep": "Pour-Over & Iced Americano",
+      "badgeToken": "matcha",
+      "summary": "A beloved Philippine highland classic grown among cool pine-scented terraces. Crisp, clean, and balanced with toasted almond and subtle floral tea notes.",
+      "notes": ["Toasted Almond", "Citrus Blossom", "Sweet Cocoa", "Clean Finish"],
+      "ratings": {
+        "body": 3.8,
+        "sweetness": 4.3,
         "aroma": 4.4,
-        "acidity": 1.1
+        "acidity": 3.5
+      }
+    },
+    {
+      "id": "davao-tablea",
+      "name": "Davao Heirloom Tablea",
+      "sublabel": "Single-Origin Cacao",
+      "tagline": "Rich & Velvety",
+      "origin": "Calinan, Davao City, Mindanao",
+      "harvest": "Fermented & Sun-Dried Cacao",
+      "process": "Roasted & Stone-Ground",
+      "recommendedPrep": "Traditional Tsokolate & Iced Tablea",
+      "badgeToken": "sakura",
+      "summary": "Single-estate Mindanao cacao nibs slowly roasted and stone-ground into pure unsweetened tablea discs—whisked warm for deep, bittersweet chocolate richness.",
+      "notes": ["Pure Cacao", "Warm Spice", "Toasted Nut", "Velvet Body"],
+      "ratings": {
+        "body": 5.0,
+        "sweetness": 4.2,
+        "aroma": 4.8,
+        "acidity": 1.6
       }
     }
   ],
   "crafts": {
     "pourover": {
       "id": "pourover",
-      "name": "Hand Pour-Over",
-      "sublabel": "Filter · Clean & Aromatic",
+      "name": "Highland Pour-Over",
+      "sublabel": "Filter · Mt. Apo & Sagada",
       "subtitle": "Single-Origin · 1:16 Ratio",
       "image": "./assets/brew-pourover.svg",
       "imageAlt": "Overhead pour-over coffee preparation with fluted ceramic dripper, gooseneck kettle, and blooming coffee grounds",
@@ -147,34 +147,34 @@
         "temperature": "93°C",
         "duration": "30s bloom"
       },
-      "tip": "Wet the paper filter with hot water before adding grounds to remove any paper taste and pre-warm your carafe.",
+      "tip": "Wet the paper filter with hot water before adding Mt. Apo or Sagada grounds to pre-warm your carafe and keep flavors crisp.",
       "steps": [
         {
           "number": "01",
           "title": "Rinse Filter & Weigh 18g Medium-Fine Grounds",
-          "detail": "Pre-warm your ceramic dripper and glass server, discard rinse water, then level freshly ground coffee evenly in the bed."
+          "detail": "Pre-warm your ceramic dripper and server, discard rinse water, then level freshly ground Philippine highland Arabica in the bed."
         },
         {
           "number": "02",
           "title": "Bloom with 40ml Water for 30 Seconds",
-          "detail": "Pour 93°C water in a gentle spiral to saturate all grounds. Let the coffee degas and dome for 30 seconds using the bloom timer."
+          "detail": "Pour 93°C water in a gentle spiral to saturate all grounds. Let the coffee dome and release fresh aromatics for 30 seconds."
         },
         {
           "number": "03",
           "title": "Slow Concentric Pours to 300ml",
-          "detail": "Continue pouring steadily in two calm stages, keeping the water level consistent without disturbing the paper walls."
+          "detail": "Pour steadily in two calm stages, keeping the water level even without washing grounds down the paper sides."
         },
         {
           "number": "04",
-          "title": "Swirl & Serve Warm",
-          "detail": "Allow drawdown to finish around 2:45, give the server a gentle swirl to blend layers, and pour into a pre-warmed cup."
+          "title": "Swirl & Serve Warm or Over Ice",
+          "detail": "Finish drawdown around 2:45, swirl the server gently, and serve warm—or brew over 120g clear ice for a bright PH afternoon refresher."
         }
       ]
     },
     "espresso": {
       "id": "espresso",
-      "name": "Signature Espresso",
-      "sublabel": "9 Bar · Syrupy & Rich",
+      "name": "Mindanao Espresso",
+      "sublabel": "9 Bar · Bukidnon Blend",
       "subtitle": "Double Shot · 1:2 Ratio",
       "image": "./assets/brew-espresso.svg",
       "imageAlt": "Overhead espresso preparation with glossy hazelnut crema demitasse, portafilter handle, and walnut tamper",
@@ -185,27 +185,27 @@
         "temperature": "93°C",
         "duration": "28 sec"
       },
-      "tip": "Stir your espresso gently with a small spoon before sipping so the aromatic top crema blends smoothly with the sweet heart beneath.",
+      "tip": "Our Bukidnon Highland double shot pairs naturally with sweetened condensed milk for Spanish Latte or salted cream cap for Sea Salt Latte.",
       "steps": [
         {
           "number": "01",
-          "title": "Dose 18g Freshly Ground Espresso",
+          "title": "Dose 18g Freshly Ground Bukidnon Arabica",
           "detail": "Grind fine right before extraction and distribute evenly in a warm, dry 58mm portafilter basket."
         },
         {
           "number": "02",
           "title": "Level Tamp with Firm, Even Pressure",
-          "detail": "Compress straight down so water flows uniformly through the coffee puck without channeling."
+          "detail": "Tamp straight down so 9-bar water extracts smoothly across the entire espresso puck."
         },
         {
           "number": "03",
           "title": "Extract 36g in 26–30 Seconds",
-          "detail": "Lock in and start the 28-second pull timer. Look for warm honey-like streams developing a glossy hazelnut crema."
+          "detail": "Start the 28-second pull timer and watch for syrupy caramel-brown streams developing a thick crema."
         },
         {
           "number": "04",
-          "title": "Enjoy Neat or Pair with Steamed Milk",
-          "detail": "Serve immediately in a warm demitasse, or fold into silky micro-foamed milk heated to 60°C for lattes and cappuccinos."
+          "title": "Serve Neat or Layer for Spanish & Sea Salt Lattes",
+          "detail": "Enjoy immediately as a double shot, or layer over chilled milk, condensed milk, or sea salt micro-foam."
         }
       ]
     }
@@ -218,12 +218,12 @@
     "addressLine2": "Cagayan de Oro City, 9000 Misamis Oriental, PH",
     "phone": "+63 (88) 555-0192",
     "email": "hello@housecafe.example",
-    "etiquette": "Walk-ins are always welcome for coffee and pastries. Reserve a sunlit window table ahead for weekend brunch or groups up to six.",
+    "etiquette": "Walk-ins are always welcome for kape and merienda. Reserve a table ahead for weekend brunch, catch-ups, or groups up to six.",
     "hours": [
-      { "days": "Monday – Friday", "open": "07:00", "close": "18:00", "display": "7:00 AM – 6:00 PM" },
-      { "days": "Saturday – Sunday", "open": "08:00", "close": "19:00", "display": "8:00 AM – 7:00 PM" }
+      { "days": "Monday – Friday", "open": "07:00", "close": "21:00", "display": "7:00 AM – 9:00 PM" },
+      { "days": "Saturday – Sunday", "open": "08:00", "close": "22:00", "display": "8:00 AM – 10:00 PM" }
     ],
-    "originCredit": "Direct-trade seasonal coffee, artisanal tea, and locally sourced bakery & kitchen ingredients."
+    "originCredit": "Direct-trade Bukidnon, Mt. Apo, and Sagada Arabica coffee, Davao tablea cacao, and fresh daily merienda."
   },
   "assets": {
     "hero": "./assets/hero-cafe-table.svg",

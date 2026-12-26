@@ -55,15 +55,15 @@ export function loadBagFromStorage() {
         catalogItem.hasMilk
           ? opts.milks.some((m) => m.id === rawSel.milk)
             ? rawSel.milk
-            : 'oat'
+            : 'fresh'
           : null;
       const sweetness = opts.sweetness.some((s) => s.id === rawSel.sweetness)
         ? rawSel.sweetness
-        : 'unsweetened';
+        : 'less-sweet';
       const originUpgrade = catalogItem.allowOriginUpgrade
         ? opts.originUpgrades.some((o) => o.id === rawSel.originUpgrade)
           ? rawSel.originUpgrade
-          : 'house-blend'
+          : 'bukidnon-highland'
         : null;
 
       const selections = { temp, milk, sweetness, originUpgrade };
@@ -238,10 +238,10 @@ function getSmartBakeryRecommendation() {
     }
   }
 
-  const fallbackPastry = foodItems.find((f) => f.id === 'butter-croissant') || foodItems[0];
+  const fallbackPastry = foodItems.find((f) => f.id === 'ensaymada-brioche') || foodItems[0];
   return {
     item: fallbackPastry,
-    reason: 'Freshly baked this morning to pair with coffee or tea.'
+    reason: 'Warm Filipino merienda baked fresh this morning.'
   };
 }
 

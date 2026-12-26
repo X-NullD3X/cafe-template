@@ -239,7 +239,7 @@ export function renderMenuGrid() {
         .join('');
       const actionLabel = item.customizable ? 'Customize' : '+ Add';
       const actionClass = item.customizable ? 'btn btn-soft btn-sm' : 'btn btn-secondary btn-sm';
-      const thumbSrc = item.image || './assets/thumbs/coffee-oat-latte.svg';
+      const thumbSrc = item.image || './assets/thumbs/ph-spanish-latte.svg';
 
       return `
         <article class="menu-card" data-item-id="${escapeHtml(item.id)}">

@@ -32,7 +32,9 @@ export function escapeHtml(value) {
 }
 
 export function formatPrice(amount) {
-  return `$${Number(amount || 0).toFixed(2)}`;
+  const num = Number(amount || 0);
+  const formatted = Number.isInteger(num) ? String(num) : num.toFixed(2);
+  return `₱${formatted}`;
 }
 
 export function capitalize(str) {

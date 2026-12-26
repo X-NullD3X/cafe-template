@@ -48,7 +48,7 @@ export function buildModLabels(item, selections, opts) {
   const sweetObj = opts.sweetness.find((s) => s.id === selections.sweetness);
   if (sweetObj) labels.push(sweetObj.label);
 
-  if (item.allowOriginUpgrade && selections.originUpgrade && selections.originUpgrade !== 'house-blend') {
+  if (item.allowOriginUpgrade && selections.originUpgrade && selections.originUpgrade !== 'bukidnon-highland') {
     const origObj = opts.originUpgrades.find((o) => o.id === selections.originUpgrade);
     if (origObj) labels.push(origObj.label);
   }
@@ -202,9 +202,9 @@ export function openCustomizer(itemId, triggerEl, existingEntry = null) {
     editingSignature: existingEntry ? existingEntry.signature : null,
     openedFromBag,
     temp: chosenTemp,
-    milk: item.hasMilk ? prevSel.milk || 'oat' : null,
-    sweetness: prevSel.sweetness || 'unsweetened',
-    originUpgrade: item.allowOriginUpgrade ? prevSel.originUpgrade || 'house-blend' : null,
+    milk: item.hasMilk ? prevSel.milk || 'fresh' : null,
+    sweetness: prevSel.sweetness || 'less-sweet',
+    originUpgrade: item.allowOriginUpgrade ? prevSel.originUpgrade || 'bukidnon-highland' : null,
     qty: existingEntry ? Math.min(MAX_ITEM_QTY, Math.max(1, existingEntry.qty)) : 1
   };
 

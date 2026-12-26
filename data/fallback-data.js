@@ -4,51 +4,51 @@ export const CAFE_FALLBACK_DATA = {
     "brand": {
       "name": "House",
       "fullName": "House Cafe & Kitchen",
-      "subtitle": "Cafe & Kitchen",
-      "tagline": "Seasonal coffee, warm pastries, and unhurried neighborhood plates.",
-      "announcement": "Seasonal Menu Live · Fresh house roasts, morning pastries & all-day kitchen plates",
-      "heroEyebrow": "NEIGHBORHOOD CAFE & KITCHEN · OPEN DAILY",
-      "heroHeadline": "Warm mornings, brewed fresh and served from scratch.",
-      "heroDescription": "Small-batch seasonal espresso, single-origin pour-overs, laminated pastries baked every dawn, and simple all-day kitchen plates in a sunlit dining room.",
+      "subtitle": "Cagayan de Oro",
+      "tagline": "Mindanao specialty coffee, warm Filipino merienda, and all-day cafe plates.",
+      "announcement": "Fresh Mindanao Harvest · Bukidnon Highland & Mt. Apo Arabica pouring daily in CDO",
+      "heroEyebrow": "CAGAYAN DE ORO, PH · SPECIALTY CAFE & KITCHEN",
+      "heroHeadline": "Warm mornings, brewed from Philippine highlands and served fresh.",
+      "heroDescription": "Small-batch Bukidnon and Mt. Apo Arabica espresso, creamy Spanish lattes, Davao tablea tsokolate, warm ensaymada, and all-day Filipino cafe plates.",
       "heroStats": [
         {
           "value": "93°C",
           "label": "Precision Brew Water"
         },
         {
-          "value": "6:00 AM",
-          "label": "Baked Fresh Daily"
+          "value": "Mindanao",
+          "label": "Highland Arabica"
         },
         {
-          "value": "Small-Batch",
-          "label": "Seasonal Roasts"
+          "value": "6:00 AM",
+          "label": "Baked Fresh Daily"
         }
       ],
       "featuredPour": {
-        "label": "House Feature",
-        "title": "Ethiopia Yirgacheffe",
-        "notes": "Bergamot blossom, sweet peach & honeyed finish"
+        "label": "Now Pouring",
+        "title": "Bukidnon Highland",
+        "notes": "Sweet caramel, roasted cacao & bright citrus"
       }
     },
     "pillars": [
       {
         "id": "pillar-drinks",
-        "title": "Espresso & Seasonal Drinks",
-        "subtitle": "Coffee, Tea & Matcha",
-        "description": "Dialed-in espresso, single-origin filter pours, ceremonial matcha, and house-made seasonal syrups crafted to order.",
+        "title": "PH Specialty Coffee & Drinks",
+        "subtitle": "Espresso, Spanish Latte & Tablea",
+        "description": "Creamy Spanish lattes, sea salt espresso, calamansi tonics, and heirloom Davao tablea tsokolate crafted to order.",
         "image": "./assets/craft-drinks.svg",
-        "imageAlt": "Layered iced oat latte and ceremonial matcha drink in fluted glasses on warm limestone",
+        "imageAlt": "Layered iced specialty latte and matcha drink in fluted glasses on warm limestone",
         "actionLabel": "Browse Drinks",
         "targetPage": "./menu.html",
         "filterCategory": "coffee"
       },
       {
         "id": "pillar-kitchen",
-        "title": "Bakery & All-Day Kitchen",
-        "subtitle": "Pastries & Plates",
-        "description": "Flaky butter croissants, cardamom morning buns, sourdough toasts, and warm grain bowls prepared fresh each morning.",
+        "title": "Bakery & All-Day Silog Plates",
+        "subtitle": "Merienda & Kitchen",
+        "description": "Soft ensaymada, warm ube cheese pandesal, burnt Basque cheesecake, and hearty all-day Filipino rice bowls.",
         "image": "./assets/craft-kitchen.svg",
-        "imageAlt": "Sourdough avocado toast, lemon olive oil cake, and cardamom morning bun on ceramic plates",
+        "imageAlt": "Artisan cafe pastries, sourdough toast, and baked cake slices on ceramic plates",
         "actionLabel": "Explore Food Menu",
         "targetPage": "./menu.html",
         "filterCategory": "kitchen"
@@ -56,10 +56,10 @@ export const CAFE_FALLBACK_DATA = {
       {
         "id": "pillar-space",
         "title": "The Dining Room",
-        "subtitle": "Tables & Counter",
-        "description": "Sunlit pale oak counters, quiet window tables, and an inviting neighborhood space designed for coffee dates and unhurried meals.",
+        "subtitle": "Corrales Ave · CDO",
+        "description": "Sunlit pale wood counters, relaxed tables for tambay or study, and warm Kagay-anon hospitality all day.",
         "image": "./assets/craft-dining-room.svg",
-        "imageAlt": "Sunlit oak cafe counter with glass pour-over carafe, stoneware vase, and soft morning window light",
+        "imageAlt": "Sunlit oak cafe counter with glass pour-over carafe, stoneware vase, and soft morning light",
         "actionLabel": "Plan Your Visit",
         "targetPage": "./visit.html",
         "filterCategory": null
@@ -67,107 +67,107 @@ export const CAFE_FALLBACK_DATA = {
     ],
     "origins": [
       {
-        "id": "house-blend",
-        "name": "House Espresso Blend",
-        "sublabel": "Signature Espresso",
-        "tagline": "Balanced & Velvet",
-        "origin": "Colombia & Brazil Partner Farms",
-        "harvest": "Year-Round · Medium Roast",
-        "process": "Washed & Natural Blend",
-        "recommendedPrep": "Espresso, Cappuccinos & Oat Lattes",
+        "id": "bukidnon-highland",
+        "name": "Bukidnon Highland",
+        "sublabel": "Northern Mindanao Arabica",
+        "tagline": "Caramel & Citrus",
+        "origin": "Mt. Kitanglad & Malaybalay, Bukidnon",
+        "harvest": "Seasonal Highland Harvest · Medium Roast",
+        "process": "Washed · Sun-Dried",
+        "recommendedPrep": "House Espresso, Spanish Latte & Sea Salt Latte",
         "badgeToken": "hojicha",
-        "summary": "Our everyday espresso backbone—roasted gently for syrupy body and natural milk-chocolate sweetness that shines equally bright in black espresso or steamed oat milk.",
+        "summary": "Grown right up in the cool highlands neighboring Cagayan de Oro. Smooth dark caramel sweetness, roasted hazelnut, and a gentle calamansi brightness that anchors our house espresso.",
         "notes": [
-          "Milk Chocolate",
-          "Toasted Hazelnut",
-          "Brown Sugar",
-          "Velvet Crema"
+          "Dark Caramel",
+          "Roasted Nut",
+          "Calamansi Zest",
+          "Smooth Body"
         ],
         "ratings": {
           "body": 4.6,
-          "sweetness": 4.5,
-          "aroma": 4.3,
-          "acidity": 2.2
-        }
-      },
-      {
-        "id": "ethiopia-yirgacheffe",
-        "name": "Ethiopia Yirgacheffe",
-        "sublabel": "Single-Origin Filter",
-        "tagline": "Floral & Tea-Like",
-        "origin": "Gedeb, Yirgacheffe, Ethiopia",
-        "harvest": "Seasonal Lot · Light Roast",
-        "process": "Washed · Raised-Bed Dried",
-        "recommendedPrep": "Hand Pour-Over & Cold Brew Tonic",
-        "badgeToken": "yuzu",
-        "summary": "A luminous, aromatic highland lot bursting with jasmine and white peach. Clean, crisp, and effortlessly refreshing both hot as a pour-over and chilled over citrus tonic.",
-        "notes": [
-          "Bergamot",
-          "White Peach",
-          "Jasmine Blossom",
-          "Crisp Finish"
-        ],
-        "ratings": {
-          "body": 3.2,
           "sweetness": 4.7,
-          "aroma": 5,
-          "acidity": 4.4
-        }
-      },
-      {
-        "id": "colombia-huila",
-        "name": "Colombia Huila Reserve",
-        "sublabel": "Single-Origin Espresso",
-        "tagline": "Caramel & Stone Fruit",
-        "origin": "San Agustín, Huila, Colombia",
-        "harvest": "Spring Micro-Lot · Light-Medium Roast",
-        "process": "Honey Processed",
-        "recommendedPrep": "Single-Origin Espresso & Specialty Lattes",
-        "badgeToken": "sakura",
-        "summary": "Grown at 1,800 meters in volcanic Huila soil, this honey-processed micro-lot layers silky caramel sweetness with ripe plum and warm baking spice.",
-        "notes": [
-          "Salted Caramel",
-          "Ripe Plum",
-          "Sweet Almond",
-          "Silky Body"
-        ],
-        "ratings": {
-          "body": 4.3,
-          "sweetness": 4.8,
           "aroma": 4.5,
-          "acidity": 3.4
+          "acidity": 2.9
         }
       },
       {
-        "id": "kyoto-matcha",
-        "name": "Kyoto First-Harvest Tea",
-        "sublabel": "Ceremonial Green Tea",
-        "tagline": "Shade-Grown & Creamy",
-        "origin": "Uji & Wazuka, Kyoto, Japan",
-        "harvest": "May First Harvest · Stone-Milled",
-        "process": "21-Day Shaded Tencha",
-        "recommendedPrep": "Whisked Matcha & Botanical Lattes",
-        "badgeToken": "matcha",
-        "summary": "Our non-coffee house staple: vibrant stone-milled first-harvest green tea with soft sweet-cream umami and zero bitterness, whisked fresh to order.",
+        "id": "mt-apo-arabica",
+        "name": "Mt. Apo Single Origin",
+        "sublabel": "Davao del Sur Arabica",
+        "tagline": "Sweet & Fruity",
+        "origin": "Bansalan & Kapatagan, Mt. Apo",
+        "harvest": "Micro-Lot Harvest · Light-Medium Roast",
+        "process": "Honey & Natural Process",
+        "recommendedPrep": "Hand Pour-Over & Calamansi Espresso Tonic",
+        "badgeToken": "yuzu",
+        "summary": "Cultivated on the volcanic slopes of the Philippines’ highest peak. Vibrant tropical stone-fruit aroma with muscovado sweetness and a syrupy, clean finish.",
         "notes": [
-          "Sweet Cream",
-          "Soft Walnut",
-          "Fresh Leaf",
-          "Smooth Finish"
+          "Ripe Mango",
+          "Muscovado",
+          "Dark Chocolate",
+          "Bright Finish"
         ],
         "ratings": {
-          "body": 4.4,
-          "sweetness": 4.6,
+          "body": 4.1,
+          "sweetness": 4.8,
+          "aroma": 4.9,
+          "acidity": 4
+        }
+      },
+      {
+        "id": "sagada-bourbon",
+        "name": "Sagada Highland",
+        "sublabel": "Cordillera Arabica",
+        "tagline": "Crisp & Nutty",
+        "origin": "Sagada, Mountain Province, Luzon",
+        "harvest": "Dry Season Lot · Medium Roast",
+        "process": "Washed",
+        "recommendedPrep": "Pour-Over & Iced Americano",
+        "badgeToken": "matcha",
+        "summary": "A beloved Philippine highland classic grown among cool pine-scented terraces. Crisp, clean, and balanced with toasted almond and subtle floral tea notes.",
+        "notes": [
+          "Toasted Almond",
+          "Citrus Blossom",
+          "Sweet Cocoa",
+          "Clean Finish"
+        ],
+        "ratings": {
+          "body": 3.8,
+          "sweetness": 4.3,
           "aroma": 4.4,
-          "acidity": 1.1
+          "acidity": 3.5
+        }
+      },
+      {
+        "id": "davao-tablea",
+        "name": "Davao Heirloom Tablea",
+        "sublabel": "Single-Origin Cacao",
+        "tagline": "Rich & Velvety",
+        "origin": "Calinan, Davao City, Mindanao",
+        "harvest": "Fermented & Sun-Dried Cacao",
+        "process": "Roasted & Stone-Ground",
+        "recommendedPrep": "Traditional Tsokolate & Iced Tablea",
+        "badgeToken": "sakura",
+        "summary": "Single-estate Mindanao cacao nibs slowly roasted and stone-ground into pure unsweetened tablea discs—whisked warm for deep, bittersweet chocolate richness.",
+        "notes": [
+          "Pure Cacao",
+          "Warm Spice",
+          "Toasted Nut",
+          "Velvet Body"
+        ],
+        "ratings": {
+          "body": 5,
+          "sweetness": 4.2,
+          "aroma": 4.8,
+          "acidity": 1.6
         }
       }
     ],
     "crafts": {
       "pourover": {
         "id": "pourover",
-        "name": "Hand Pour-Over",
-        "sublabel": "Filter · Clean & Aromatic",
+        "name": "Highland Pour-Over",
+        "sublabel": "Filter · Mt. Apo & Sagada",
         "subtitle": "Single-Origin · 1:16 Ratio",
         "image": "./assets/brew-pourover.svg",
         "imageAlt": "Overhead pour-over coffee preparation with fluted ceramic dripper, gooseneck kettle, and blooming coffee grounds",
@@ -178,34 +178,34 @@ export const CAFE_FALLBACK_DATA = {
           "temperature": "93°C",
           "duration": "30s bloom"
         },
-        "tip": "Wet the paper filter with hot water before adding grounds to remove any paper taste and pre-warm your carafe.",
+        "tip": "Wet the paper filter with hot water before adding Mt. Apo or Sagada grounds to pre-warm your carafe and keep flavors crisp.",
         "steps": [
           {
             "number": "01",
             "title": "Rinse Filter & Weigh 18g Medium-Fine Grounds",
-            "detail": "Pre-warm your ceramic dripper and glass server, discard rinse water, then level freshly ground coffee evenly in the bed."
+            "detail": "Pre-warm your ceramic dripper and server, discard rinse water, then level freshly ground Philippine highland Arabica in the bed."
           },
           {
             "number": "02",
             "title": "Bloom with 40ml Water for 30 Seconds",
-            "detail": "Pour 93°C water in a gentle spiral to saturate all grounds. Let the coffee degas and dome for 30 seconds using the bloom timer."
+            "detail": "Pour 93°C water in a gentle spiral to saturate all grounds. Let the coffee dome and release fresh aromatics for 30 seconds."
           },
           {
             "number": "03",
             "title": "Slow Concentric Pours to 300ml",
-            "detail": "Continue pouring steadily in two calm stages, keeping the water level consistent without disturbing the paper walls."
+            "detail": "Pour steadily in two calm stages, keeping the water level even without washing grounds down the paper sides."
           },
           {
             "number": "04",
-            "title": "Swirl & Serve Warm",
-            "detail": "Allow drawdown to finish around 2:45, give the server a gentle swirl to blend layers, and pour into a pre-warmed cup."
+            "title": "Swirl & Serve Warm or Over Ice",
+            "detail": "Finish drawdown around 2:45, swirl the server gently, and serve warm—or brew over 120g clear ice for a bright PH afternoon refresher."
           }
         ]
       },
       "espresso": {
         "id": "espresso",
-        "name": "Signature Espresso",
-        "sublabel": "9 Bar · Syrupy & Rich",
+        "name": "Mindanao Espresso",
+        "sublabel": "9 Bar · Bukidnon Blend",
         "subtitle": "Double Shot · 1:2 Ratio",
         "image": "./assets/brew-espresso.svg",
         "imageAlt": "Overhead espresso preparation with glossy hazelnut crema demitasse, portafilter handle, and walnut tamper",
@@ -216,27 +216,27 @@ export const CAFE_FALLBACK_DATA = {
           "temperature": "93°C",
           "duration": "28 sec"
         },
-        "tip": "Stir your espresso gently with a small spoon before sipping so the aromatic top crema blends smoothly with the sweet heart beneath.",
+        "tip": "Our Bukidnon Highland double shot pairs naturally with sweetened condensed milk for Spanish Latte or salted cream cap for Sea Salt Latte.",
         "steps": [
           {
             "number": "01",
-            "title": "Dose 18g Freshly Ground Espresso",
+            "title": "Dose 18g Freshly Ground Bukidnon Arabica",
             "detail": "Grind fine right before extraction and distribute evenly in a warm, dry 58mm portafilter basket."
           },
           {
             "number": "02",
             "title": "Level Tamp with Firm, Even Pressure",
-            "detail": "Compress straight down so water flows uniformly through the coffee puck without channeling."
+            "detail": "Tamp straight down so 9-bar water extracts smoothly across the entire espresso puck."
           },
           {
             "number": "03",
             "title": "Extract 36g in 26–30 Seconds",
-            "detail": "Lock in and start the 28-second pull timer. Look for warm honey-like streams developing a glossy hazelnut crema."
+            "detail": "Start the 28-second pull timer and watch for syrupy caramel-brown streams developing a thick crema."
           },
           {
             "number": "04",
-            "title": "Enjoy Neat or Pair with Steamed Milk",
-            "detail": "Serve immediately in a warm demitasse, or fold into silky micro-foamed milk heated to 60°C for lattes and cappuccinos."
+            "title": "Serve Neat or Layer for Spanish & Sea Salt Lattes",
+            "detail": "Enjoy immediately as a double shot, or layer over chilled milk, condensed milk, or sea salt micro-foam."
           }
         ]
       }
@@ -249,22 +249,22 @@ export const CAFE_FALLBACK_DATA = {
       "addressLine2": "Cagayan de Oro City, 9000 Misamis Oriental, PH",
       "phone": "+63 (88) 555-0192",
       "email": "hello@housecafe.example",
-      "etiquette": "Walk-ins are always welcome for coffee and pastries. Reserve a sunlit window table ahead for weekend brunch or groups up to six.",
+      "etiquette": "Walk-ins are always welcome for kape and merienda. Reserve a table ahead for weekend brunch, catch-ups, or groups up to six.",
       "hours": [
         {
           "days": "Monday – Friday",
           "open": "07:00",
-          "close": "18:00",
-          "display": "7:00 AM – 6:00 PM"
+          "close": "21:00",
+          "display": "7:00 AM – 9:00 PM"
         },
         {
           "days": "Saturday – Sunday",
           "open": "08:00",
-          "close": "19:00",
-          "display": "8:00 AM – 7:00 PM"
+          "close": "22:00",
+          "display": "8:00 AM – 10:00 PM"
         }
       ],
-      "originCredit": "Direct-trade seasonal coffee, artisanal tea, and locally sourced bakery & kitchen ingredients."
+      "originCredit": "Direct-trade Bukidnon, Mt. Apo, and Sagada Arabica coffee, Davao tablea cacao, and fresh daily merienda."
     },
     "assets": {
       "hero": "./assets/hero-cafe-table.svg",
@@ -287,20 +287,20 @@ export const CAFE_FALLBACK_DATA = {
         "label": "Coffee & Espresso"
       },
       {
-        "id": "tea",
-        "label": "Tea & Matcha"
+        "id": "non-coffee",
+        "label": "Non-Coffee & Tablea"
       },
       {
         "id": "seasonal",
-        "label": "Seasonal Specials"
+        "label": "PH Specials"
       },
       {
         "id": "bakery",
-        "label": "Bakery & Pastries"
+        "label": "Bakery & Merienda"
       },
       {
         "id": "kitchen",
-        "label": "All-Day Kitchen"
+        "label": "All-Day Silog & Plates"
       }
     ],
     "customizationOptions": {
@@ -318,69 +318,124 @@ export const CAFE_FALLBACK_DATA = {
       ],
       "milks": [
         {
+          "id": "fresh",
+          "label": "Fresh Milk",
+          "priceDelta": 0
+        },
+        {
           "id": "oat",
-          "label": "House Oat Milk",
-          "priceDelta": 0
+          "label": "Oat Milk",
+          "priceDelta": 30
         },
         {
-          "id": "whole",
-          "label": "Organic Whole Milk",
-          "priceDelta": 0
-        },
-        {
-          "id": "almond",
-          "label": "Toasted Almond",
-          "priceDelta": 0.75
+          "id": "soy",
+          "label": "Soy Milk",
+          "priceDelta": 20
         }
       ],
       "sweetness": [
         {
-          "id": "unsweetened",
-          "label": "Unsweetened (0%)",
+          "id": "less-sweet",
+          "label": "Less Sweet (25%)",
           "priceDelta": 0
         },
         {
-          "id": "light-syrup",
-          "label": "Light Vanilla Syrup (25%)",
+          "id": "regular",
+          "label": "Regular (50%)",
           "priceDelta": 0
         },
         {
-          "id": "raw-honey",
-          "label": "Local Wildflower Honey",
-          "priceDelta": 0.5
+          "id": "muscovado",
+          "label": "Negros Muscovado",
+          "priceDelta": 15
         }
       ],
       "originUpgrades": [
         {
-          "id": "house-blend",
-          "label": "House Espresso Blend",
+          "id": "bukidnon-highland",
+          "label": "Bukidnon Highland",
           "priceDelta": 0
         },
         {
-          "id": "single-origin-reserve",
-          "label": "Single-Origin Reserve",
-          "priceDelta": 1.5
+          "id": "mt-apo-arabica",
+          "label": "Mt. Apo Single Origin",
+          "priceDelta": 35
         }
       ]
     },
     "items": [
       {
-        "id": "house-pourover",
-        "name": "Single-Origin Pour-Over",
-        "subtitle": "Hand-Brewed Filter",
+        "id": "spanish-latte",
+        "name": "Spanish Latte",
+        "subtitle": "Espresso & Sweetened Milk",
         "category": "coffee",
-        "origin": "ethiopia-yirgacheffe",
-        "price": 5.5,
+        "origin": "bukidnon-highland",
+        "price": 165,
+        "badge": "PH Bestseller",
+        "badgeToken": "hojicha",
+        "servingNote": "Hot or Iced",
+        "description": "Our signature Bukidnon Highland double espresso layered over creamy milk and a rich touch of condensed milk.",
+        "tastingNotes": [
+          "Creamy Sweet",
+          "Caramel Espresso",
+          "Smooth Finish"
+        ],
+        "pairing": "Ensaymada Brioche",
+        "tags": [
+          "vegetarian"
+        ],
+        "customizable": true,
+        "hasMilk": true,
+        "allowIced": true,
+        "allowOriginUpgrade": true,
+        "defaultTemp": "iced",
+        "image": "./assets/thumbs/ph-spanish-latte.svg"
+      },
+      {
+        "id": "sea-salt-latte",
+        "name": "Sea Salt Cream Latte",
+        "subtitle": "Salted Foam & Espresso",
+        "category": "coffee",
+        "origin": "bukidnon-highland",
+        "price": 175,
+        "badge": "House Favorite",
+        "badgeToken": "hojicha",
+        "servingNote": "Served Over Ice",
+        "description": "Double shot of Bukidnon espresso over chilled milk, crowned with a pillowy cap of lightly salted cream foam.",
+        "tastingNotes": [
+          "Sweet-Salty Foam",
+          "Velvet Espresso",
+          "Silky Body"
+        ],
+        "pairing": "Burnt Basque Cheesecake",
+        "tags": [
+          "vegetarian"
+        ],
+        "customizable": true,
+        "hasMilk": true,
+        "allowHot": false,
+        "allowIced": true,
+        "allowOriginUpgrade": true,
+        "defaultTemp": "iced",
+        "image": "./assets/thumbs/ph-seasalt-latte.svg"
+      },
+      {
+        "id": "highland-pourover",
+        "name": "Philippine Highland Pour-Over",
+        "subtitle": "Mt. Apo or Sagada Filter",
+        "category": "coffee",
+        "origin": "mt-apo-arabica",
+        "price": 150,
         "badge": "Single Origin",
         "badgeToken": "yuzu",
-        "servingNote": "Hot or Flash-Chilled",
-        "description": "Brewed to order with washed Ethiopian Yirgacheffe beans for bright bergamot aroma and a clean, honeyed finish.",
+        "servingNote": "Hot or Flash-Iced",
+        "description": "Hand-brewed single-origin Mt. Apo Arabica with fragrant ripe mango notes, brown sugar sweetness, and crisp clarity.",
         "tastingNotes": [
-          "Bergamot",
-          "White Peach",
-          "Floral Tea"
+          "Ripe Mango",
+          "Muscovado",
+          "Clean Finish"
         ],
-        "pairing": "Lemon Olive Oil Cake",
+        "pairing": "Ensaymada Brioche",
         "tags": [
           "dairy-free",
           "vegetarian"
@@ -390,110 +445,112 @@ export const CAFE_FALLBACK_DATA = {
         "allowIced": true,
         "allowOriginUpgrade": false,
         "defaultTemp": "hot",
-        "image": "./assets/thumbs/coffee-pourover.svg"
+        "image": "./assets/thumbs/ph-barako-pourover.svg"
       },
       {
-        "id": "signature-oat-latte",
-        "name": "House Signature Oat Latte",
-        "subtitle": "Double Espresso & Oat",
+        "id": "iced-americano",
+        "name": "Sagada Iced Americano",
+        "subtitle": "Crisp Highland Double Shot",
         "category": "coffee",
-        "origin": "house-blend",
-        "price": 5.75,
-        "badge": "House Favorite",
-        "badgeToken": "hojicha",
+        "origin": "sagada-bourbon",
+        "price": 135,
+        "badge": "Daily Staple",
+        "badgeToken": "matcha",
         "servingNote": "Hot or Iced",
-        "description": "Velvety double shot of our House Espresso Blend poured over silky steamed house oat milk.",
+        "description": "Clean, refreshing double shot pulled from Sagada Mountain Province Arabica over filtered water and clear ice.",
         "tastingNotes": [
-          "Milk Chocolate",
-          "Toasted Hazelnut",
-          "Creamy Oat"
+          "Toasted Almond",
+          "Bright Citrus",
+          "Crisp Coffee"
         ],
-        "pairing": "Butter Croissant",
-        "tags": [
-          "dairy-free",
-          "vegetarian"
-        ],
-        "customizable": true,
-        "hasMilk": true,
-        "allowIced": true,
-        "allowOriginUpgrade": true,
-        "defaultTemp": "hot",
-        "image": "./assets/thumbs/coffee-oat-latte.svg"
-      },
-      {
-        "id": "velvet-cappuccino",
-        "name": "Classic Cappuccino",
-        "subtitle": "6oz Double Espresso",
-        "category": "coffee",
-        "origin": "house-blend",
-        "price": 5,
-        "badge": "Barista Classic",
-        "badgeToken": "hojicha",
-        "servingNote": "Served Hot Only",
-        "description": "Balanced double ristretto topped with thick, glossy micro-foam in a pre-warmed ceramic cup.",
-        "tastingNotes": [
-          "Rich Crema",
-          "Brown Sugar",
-          "Silky Foam"
-        ],
-        "pairing": "Cardamom Morning Bun",
-        "tags": [
-          "dairy-free",
-          "vegetarian"
-        ],
-        "customizable": true,
-        "hasMilk": true,
-        "allowIced": false,
-        "allowOriginUpgrade": true,
-        "defaultTemp": "hot",
-        "image": "./assets/thumbs/coffee-cappuccino.svg"
-      },
-      {
-        "id": "cold-brew-tonic",
-        "name": "Citrus Espresso Tonic",
-        "subtitle": "Chilled Sparkling Coffee",
-        "category": "coffee",
-        "origin": "ethiopia-yirgacheffe",
-        "price": 6.25,
-        "badge": "Crisp & Bright",
-        "badgeToken": "yuzu",
-        "servingNote": "Served Over Ice",
-        "description": "Bright single-origin espresso floated over botanical tonic water and fresh expressed orange peel.",
-        "tastingNotes": [
-          "Citrus Zest",
-          "Sparkling Crisp",
-          "Light Floral"
-        ],
-        "pairing": "Lemon Olive Oil Cake",
+        "pairing": "Ube Cheese Pandesal (2 pcs)",
         "tags": [
           "dairy-free",
           "vegetarian"
         ],
         "customizable": true,
         "hasMilk": false,
+        "allowIced": true,
+        "allowOriginUpgrade": true,
+        "defaultTemp": "iced",
+        "image": "./assets/thumbs/ph-americano.svg"
+      },
+      {
+        "id": "ube-cream-latte",
+        "name": "Ube Cream Latte",
+        "subtitle": "Halaya Milk · Caffeine-Free",
+        "category": "non-coffee",
+        "origin": "none",
+        "price": 175,
+        "badge": "Pinoy Classic",
+        "badgeToken": "sakura",
+        "servingNote": "Served Over Ice",
+        "description": "House-made purple yam halaya folded into silky chilled milk and finished with light ube cream—naturally caffeine-free.",
+        "tastingNotes": [
+          "Creamy Ube",
+          "Vanilla Cream",
+          "Zero Caffeine"
+        ],
+        "pairing": "Ube Cheese Pandesal (2 pcs)",
+        "tags": [
+          "dairy-free",
+          "caffeine-free",
+          "vegetarian"
+        ],
+        "customizable": true,
+        "hasMilk": true,
         "allowHot": false,
         "allowIced": true,
         "allowOriginUpgrade": false,
         "defaultTemp": "iced",
-        "image": "./assets/thumbs/coffee-coldbrew.svg"
+        "image": "./assets/thumbs/ph-ube-latte.svg"
+      },
+      {
+        "id": "davao-tablea-tsokolate",
+        "name": "Davao Tablea Tsokolate",
+        "subtitle": "Stone-Ground Mindanao Cacao",
+        "category": "non-coffee",
+        "origin": "davao-tablea",
+        "price": 160,
+        "badge": "Mindanao Cacao",
+        "badgeToken": "hojicha",
+        "servingNote": "Hot or Iced",
+        "description": "Heirloom Davao tablea slowly whisked with milk and raw muscovado sugar for rich, comforting Filipino hot chocolate.",
+        "tastingNotes": [
+          "Dark Cacao",
+          "Warm Muscovado",
+          "Velvet Thick"
+        ],
+        "pairing": "Ensaymada Brioche",
+        "tags": [
+          "dairy-free",
+          "caffeine-free",
+          "vegetarian"
+        ],
+        "customizable": true,
+        "hasMilk": true,
+        "allowIced": true,
+        "allowOriginUpgrade": false,
+        "defaultTemp": "hot",
+        "image": "./assets/thumbs/ph-tablea-tsokolate.svg"
       },
       {
         "id": "ceremonial-matcha-latte",
         "name": "Ceremonial Matcha Latte",
-        "subtitle": "First-Harvest Uji Green Tea",
-        "category": "tea",
-        "origin": "kyoto-matcha",
-        "price": 6.25,
-        "badge": "Most Loved",
+        "subtitle": "Hand-Whisked Green Tea",
+        "category": "non-coffee",
+        "origin": "none",
+        "price": 180,
+        "badge": "Cafe Favorite",
         "badgeToken": "matcha",
         "servingNote": "Hot or Iced",
-        "description": "Stone-milled Kyoto green tea hand-whisked to order and folded gently into your choice of milk.",
+        "description": "Vibrant stone-milled green tea whisked to order and poured gently over your choice of fresh, oat, or soy milk.",
         "tastingNotes": [
           "Sweet Cream",
-          "Soft Walnut",
-          "Smooth Umami"
+          "Smooth Tea",
+          "Zero Bitterness"
         ],
-        "pairing": "Butter Croissant",
+        "pairing": "Burnt Basque Cheesecake",
         "tags": [
           "dairy-free",
           "vegetarian"
@@ -503,139 +560,82 @@ export const CAFE_FALLBACK_DATA = {
         "allowIced": true,
         "allowOriginUpgrade": false,
         "defaultTemp": "iced",
-        "image": "./assets/thumbs/tea-matcha.svg"
+        "image": "./assets/thumbs/ph-matcha-latte.svg"
       },
       {
-        "id": "roasted-hojicha-latte",
-        "name": "Roasted Hojicha Latte",
-        "subtitle": "Low-Caffeine Roasted Tea",
-        "category": "tea",
-        "origin": "kyoto-matcha",
-        "price": 5.75,
-        "badge": "Afternoon Calm",
-        "badgeToken": "hojicha",
-        "servingNote": "Hot or Iced",
-        "description": "Slow-roasted green tea leaves whisked into a comforting, nutty latte with warm cacao notes.",
-        "tastingNotes": [
-          "Roasted Nut",
-          "Warm Cacao",
-          "Gentle Finish"
-        ],
-        "pairing": "Cardamom Morning Bun",
-        "tags": [
-          "dairy-free",
-          "vegetarian"
-        ],
-        "customizable": true,
-        "hasMilk": true,
-        "allowIced": true,
-        "allowOriginUpgrade": false,
-        "defaultTemp": "hot",
-        "image": "./assets/thumbs/tea-hojicha.svg"
-      },
-      {
-        "id": "chamomile-honey-tea",
-        "name": "Chamomile & Wildflower Infusion",
-        "subtitle": "Whole-Blossom Herbal Tea",
-        "category": "tea",
-        "origin": "none",
-        "price": 4.75,
-        "badge": "Caffeine-Free",
+        "id": "calamansi-espresso-tonic",
+        "name": "Calamansi Espresso Tonic",
+        "subtitle": "Fresh Citrus & Sparkling Espresso",
+        "category": "seasonal",
+        "origin": "mt-apo-arabica",
+        "price": 170,
+        "badge": "PH Special",
         "badgeToken": "yuzu",
-        "servingNote": "Hot or Iced",
-        "description": "Fragrant whole chamomile blossoms steeped gently with lemon verbena and a touch of meadow honey.",
+        "servingNote": "Served Over Ice",
+        "description": "Freshly squeezed Philippine calamansi and crisp tonic bubbles topped with a bright shot of Mt. Apo single-origin espresso.",
         "tastingNotes": [
-          "Apple Blossom",
-          "Lemon Verbena",
-          "Zero Caffeine"
+          "Zesty Calamansi",
+          "Sparkling Crisp",
+          "Fruity Espresso"
         ],
-        "pairing": "Lemon Olive Oil Cake",
+        "pairing": "Kesong Puti & Herb Sourdough Toast",
         "tags": [
           "dairy-free",
-          "caffeine-free",
           "vegetarian"
         ],
         "customizable": true,
         "hasMilk": false,
+        "allowHot": false,
         "allowIced": true,
         "allowOriginUpgrade": false,
-        "defaultTemp": "hot",
-        "image": "./assets/thumbs/tea-chamomile.svg"
+        "defaultTemp": "iced",
+        "image": "./assets/thumbs/ph-calamansi-tonic.svg"
       },
       {
-        "id": "brown-sugar-cardamom",
-        "name": "Brown Sugar Cardamom Latte",
-        "subtitle": "House Spiced Espresso",
+        "id": "muscovado-oat-latte",
+        "name": "Negros Muscovado Oat Latte",
+        "subtitle": "Unrefined Cane & Espresso",
         "category": "seasonal",
-        "origin": "colombia-huila",
-        "price": 6.5,
-        "badge": "Seasonal Feature",
+        "origin": "bukidnon-highland",
+        "price": 175,
+        "badge": "Local Harvest",
         "badgeToken": "hojicha",
         "servingNote": "Hot or Iced",
-        "description": "Freshly cracked green cardamom simmered with dark muscovado sugar, paired with our Colombia Huila espresso.",
+        "description": "Aromatic Negros Occidental muscovado syrup swirled with velvety oat milk and our Bukidnon Highland double espresso.",
         "tastingNotes": [
-          "Warm Cardamom",
-          "Caramelized Sugar",
-          "Velvet Espresso"
+          "Rich Muscovado",
+          "Toasted Oat",
+          "Warm Molasses"
         ],
-        "pairing": "Cardamom Morning Bun",
+        "pairing": "Ensaymada Brioche",
         "tags": [
           "dairy-free",
           "vegetarian"
         ],
         "customizable": true,
         "hasMilk": true,
-        "allowIced": true,
-        "allowOriginUpgrade": true,
-        "defaultTemp": "hot",
-        "image": "./assets/thumbs/seasonal-cardamom.svg"
-      },
-      {
-        "id": "honey-lavender-latte",
-        "name": "Iced Honey Lavender Latte",
-        "subtitle": "Botanical Espresso",
-        "category": "seasonal",
-        "origin": "colombia-huila",
-        "price": 6.5,
-        "badge": "Spring Special",
-        "badgeToken": "sakura",
-        "servingNote": "Served Over Ice",
-        "description": "Subtle culinary lavender infused into raw wildflower honey, layered with chilled milk and double espresso.",
-        "tastingNotes": [
-          "Soft Lavender",
-          "Wildflower Honey",
-          "Silky Espresso"
-        ],
-        "pairing": "Butter Croissant",
-        "tags": [
-          "dairy-free",
-          "vegetarian"
-        ],
-        "customizable": true,
-        "hasMilk": true,
-        "allowHot": false,
         "allowIced": true,
         "allowOriginUpgrade": true,
         "defaultTemp": "iced",
-        "image": "./assets/thumbs/seasonal-lavender.svg"
+        "image": "./assets/thumbs/ph-muscovado-latte.svg"
       },
       {
-        "id": "strawberry-cream-matcha",
-        "name": "Strawberry Cream Matcha",
-        "subtitle": "Layered Fruit & Green Tea",
+        "id": "buko-pandan-matcha",
+        "name": "Buko Pandan Matcha",
+        "subtitle": "Pandan Cream & Green Tea",
         "category": "seasonal",
-        "origin": "kyoto-matcha",
-        "price": 6.75,
+        "origin": "none",
+        "price": 185,
         "badge": "Limited Release",
-        "badgeToken": "sakura",
+        "badgeToken": "matcha",
         "servingNote": "Served Over Ice",
-        "description": "House-macerated ripe strawberries folded under cold oat milk and topped with hand-whisked ceremonial matcha.",
+        "description": "Fragrant pandan-infused coconut cream milk layered beneath bright hand-whisked matcha for a nostalgic Filipino twist.",
         "tastingNotes": [
-          "Fresh Strawberry",
-          "Creamy Oat",
-          "Bright Matcha"
+          "Sweet Pandan",
+          "Creamy Coconut",
+          "Earthy Matcha"
         ],
-        "pairing": "Lemon Olive Oil Cake",
+        "pairing": "Ube Cheese Pandesal (2 pcs)",
         "tags": [
           "dairy-free",
           "vegetarian"
@@ -646,25 +646,25 @@ export const CAFE_FALLBACK_DATA = {
         "allowIced": true,
         "allowOriginUpgrade": false,
         "defaultTemp": "iced",
-        "image": "./assets/thumbs/seasonal-berry.svg"
+        "image": "./assets/thumbs/ph-buko-pandan-matcha.svg"
       },
       {
-        "id": "butter-croissant",
-        "name": "Cultured Butter Croissant",
-        "subtitle": "3-Day Laminated Pastry",
+        "id": "ensaymada-brioche",
+        "name": "Ensaymada Brioche",
+        "subtitle": "Soft Butter & Grated Queso",
         "category": "bakery",
         "origin": "none",
-        "price": 4.75,
-        "badge": "Baked at Dawn",
+        "price": 120,
+        "badge": "Baked Daily",
         "badgeToken": "yuzu",
-        "servingNote": "Served Warm",
-        "description": "Crisp honeycomb layers made with cultured Normandy-style butter, baked golden every morning.",
+        "servingNote": "Warmed to Order",
+        "description": "Pillowy Filipino brioche spiral brushed with whipped butter, light sugar, and generous aged Edam cheese curls.",
         "tastingNotes": [
-          "Flaky Crust",
-          "Cultured Butter",
-          "Airy Crumb"
+          "Whipped Butter",
+          "Salty Queso",
+          "Cloud-Soft Crumb"
         ],
-        "pairing": "House Signature Oat Latte",
+        "pairing": "Davao Tablea Tsokolate",
         "tags": [
           "caffeine-free",
           "vegetarian"
@@ -674,25 +674,53 @@ export const CAFE_FALLBACK_DATA = {
         "allowIced": false,
         "allowOriginUpgrade": false,
         "defaultTemp": "room",
-        "image": "./assets/thumbs/bakery-croissant.svg"
+        "image": "./assets/thumbs/ph-ensaymada.svg"
       },
       {
-        "id": "cardamom-morning-bun",
-        "name": "Cardamom Morning Bun",
-        "subtitle": "Spiced Brioche Knot",
+        "id": "ube-cheese-pandesal",
+        "name": "Ube Cheese Pandesal (2 pcs)",
+        "subtitle": "Warm Purple Yam Rolls",
         "category": "bakery",
         "origin": "none",
-        "price": 5.25,
-        "badge": "House Bakery",
+        "price": 115,
+        "badge": "Merienda Favorite",
+        "badgeToken": "sakura",
+        "servingNote": "Served Warm",
+        "description": "Fluffy ube-infused Filipino bread rolls filled with creamy cheese and dusted with crisp golden breadcrumbs.",
+        "tastingNotes": [
+          "Warm Ube",
+          "Melted Cheese",
+          "Soft Pandesal"
+        ],
+        "pairing": "Spanish Latte",
+        "tags": [
+          "caffeine-free",
+          "vegetarian"
+        ],
+        "customizable": false,
+        "hasMilk": false,
+        "allowIced": false,
+        "allowOriginUpgrade": false,
+        "defaultTemp": "room",
+        "image": "./assets/thumbs/ph-ube-pandesal.svg"
+      },
+      {
+        "id": "burnt-basque-cheesecake",
+        "name": "Burnt Basque Cheesecake",
+        "subtitle": "Caramelized Custard Slice",
+        "category": "bakery",
+        "origin": "none",
+        "price": 195,
+        "badge": "Pastry Pick",
         "badgeToken": "hojicha",
-        "servingNote": "Baked Fresh Daily",
-        "description": "Tender twisted brioche brushed with brown butter, freshly ground green cardamom, and pearl sugar.",
+        "servingNote": "Chilled Slice",
+        "description": "Deeply caramelized top with a soft, creamy vanilla-bean center—balanced to pair cleanly with black coffee or matcha.",
         "tastingNotes": [
-          "Cracked Cardamom",
-          "Brown Butter",
-          "Soft Brioche"
+          "Caramelized Crust",
+          "Silky Cream",
+          "Light Sweetness"
         ],
-        "pairing": "Classic Cappuccino",
+        "pairing": "Sea Salt Cream Latte",
         "tags": [
           "caffeine-free",
           "vegetarian"
@@ -702,113 +730,82 @@ export const CAFE_FALLBACK_DATA = {
         "allowIced": false,
         "allowOriginUpgrade": false,
         "defaultTemp": "room",
-        "image": "./assets/thumbs/bakery-cardamom.svg"
+        "image": "./assets/thumbs/ph-basque-cheesecake.svg"
       },
       {
-        "id": "lemon-olive-oil-cake",
-        "name": "Lemon Olive Oil Cake",
-        "subtitle": "Citrus Tea Cake Slice",
-        "category": "bakery",
+        "id": "longganisa-silog",
+        "name": "Longganisa & Garlic Rice Bowl",
+        "subtitle": "All-Day Filipino Silog",
+        "category": "kitchen",
         "origin": "none",
-        "price": 5.5,
-        "badge": "Pastry Favorite",
+        "price": 245,
+        "badge": "All-Day Silog",
         "badgeToken": "yuzu",
-        "servingNote": "Room Temperature",
-        "description": "Moist, fragrant citrus sponge baked with cold-pressed olive oil, Meyer lemon zest, and a light glaze.",
+        "servingNote": "Served All Day",
+        "description": "Savory garlicky Filipino longganisa over fragrant toasted sinangag rice, topped with a crispy-edged sunny egg and spiced vinegar.",
         "tastingNotes": [
-          "Meyer Lemon",
-          "Fruity Olive Oil",
-          "Tender Crumb"
+          "Savory Garlic",
+          "Toasted Sinangag",
+          "Runny Yolk"
         ],
-        "pairing": "Single-Origin Pour-Over",
+        "pairing": "Sagada Iced Americano",
         "tags": [
           "dairy-free",
-          "caffeine-free",
-          "vegetarian"
+          "caffeine-free"
         ],
         "customizable": false,
         "hasMilk": false,
         "allowIced": false,
         "allowOriginUpgrade": false,
         "defaultTemp": "room",
-        "image": "./assets/thumbs/bakery-lemon-cake.svg"
+        "image": "./assets/thumbs/ph-longganisa-silog.svg"
       },
       {
-        "id": "avocado-sourdough-toast",
-        "name": "Avocado & Herb Sourdough Toast",
-        "subtitle": "All-Day Kitchen Plate",
+        "id": "beef-tapa-silog",
+        "name": "House Beef Tapa Bowl",
+        "subtitle": "Cured Beef, Sinangag & Atchara",
         "category": "kitchen",
         "origin": "none",
-        "price": 11.5,
-        "badge": "Kitchen Staple",
-        "badgeToken": "matcha",
-        "servingNote": "Served Until 3 PM",
-        "description": "Thick-cut country sourdough topped with smashed avocado, toasted sesame dukkah, flaky sea salt, and fresh lemon.",
+        "price": 265,
+        "badge": "Kitchen Bestseller",
+        "badgeToken": "hojicha",
+        "servingNote": "Served All Day",
+        "description": "Tender calamansi-soy marinated beef tapa seared to order over garlic fried rice with sunny egg and crisp papaya atchara.",
         "tastingNotes": [
-          "Crisp Sourdough",
-          "Toasted Dukkah",
-          "Bright Lemon"
+          "Savory-Sweet Beef",
+          "Garlic Rice",
+          "Tangy Atchara"
         ],
-        "pairing": "Citrus Espresso Tonic",
+        "pairing": "Calamansi Espresso Tonic",
         "tags": [
           "dairy-free",
-          "caffeine-free",
-          "vegetarian"
+          "caffeine-free"
         ],
         "customizable": false,
         "hasMilk": false,
         "allowIced": false,
         "allowOriginUpgrade": false,
         "defaultTemp": "room",
-        "image": "./assets/thumbs/kitchen-avocado.svg"
+        "image": "./assets/thumbs/ph-tapa-silog.svg"
       },
       {
-        "id": "scrambled-egg-brioche",
-        "name": "Soft-Scrambled Egg Brioche",
-        "subtitle": "Warm Breakfast Sandwich",
+        "id": "kesong-puti-toast",
+        "name": "Kesong Puti & Herb Sourdough Toast",
+        "subtitle": "Carabao White Cheese Plate",
         "category": "kitchen",
         "origin": "none",
-        "price": 10.75,
-        "badge": "Morning Favorite",
-        "badgeToken": "yuzu",
-        "servingNote": "Served Warm",
-        "description": "Pasture-raised folded eggs, aged white cheddar, chives, and caramelized onion jam on toasted house brioche.",
-        "tastingNotes": [
-          "Custardy Egg",
-          "Aged Cheddar",
-          "Sweet Onion Jam"
-        ],
-        "pairing": "House Signature Oat Latte",
-        "tags": [
-          "caffeine-free",
-          "vegetarian"
-        ],
-        "customizable": false,
-        "hasMilk": false,
-        "allowIced": false,
-        "allowOriginUpgrade": false,
-        "defaultTemp": "room",
-        "image": "./assets/thumbs/kitchen-brioche.svg"
-      },
-      {
-        "id": "warm-grain-herb-bowl",
-        "name": "Warm Farro & Roasted Harvest Bowl",
-        "subtitle": "All-Day Lunch Plate",
-        "category": "kitchen",
-        "origin": "none",
-        "price": 13.5,
-        "badge": "Wholesome Plate",
+        "price": 220,
+        "badge": "Local Artisanal",
         "badgeToken": "matcha",
         "servingNote": "Served Until 4 PM",
-        "description": "Nutty heirloom farro with maple-roasted squash, baby greens, whipped tahini dressing, and toasted pumpkin seeds.",
+        "description": "Thick toasted country sourdough layered with creamy local kesong puti, roasted cherry tomatoes, basil oil, and flaky sea salt.",
         "tastingNotes": [
-          "Roasted Squash",
-          "Creamy Tahini",
-          "Fresh Herbs"
+          "Creamy Kesong Puti",
+          "Roasted Tomato",
+          "Crisp Sourdough"
         ],
-        "pairing": "Chamomile & Wildflower Infusion",
+        "pairing": "Philippine Highland Pour-Over",
         "tags": [
-          "dairy-free",
           "caffeine-free",
           "vegetarian"
         ],
@@ -817,7 +814,7 @@ export const CAFE_FALLBACK_DATA = {
         "allowIced": false,
         "allowOriginUpgrade": false,
         "defaultTemp": "room",
-        "image": "./assets/thumbs/kitchen-grain-bowl.svg"
+        "image": "./assets/thumbs/ph-kesong-puti-toast.svg"
       }
     ]
   }

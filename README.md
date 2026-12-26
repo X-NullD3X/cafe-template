@@ -1,13 +1,13 @@
-# Cafe Template (`House Cafe & Kitchen`)
+# Cafe Template (`House Cafe & Kitchen` — Philippine Cafe Edition)
 
-A clean, lightweight, multi-page HTML, CSS, and vanilla JavaScript template built for cafes, coffee shops, bakeries, tea houses, and neighborhood restaurants. No build step or framework required—ready to edit and deploy directly to GitHub Pages.
+A clean, lightweight, multi-page HTML, CSS, and vanilla JavaScript template built for **Philippine specialty cafes, coffee shops, bakeries, and neighborhood restaurants** (localized out of the box for **Cagayan de Oro, Philippines** with `₱` PHP pricing and `Asia/Manila` PHT live hours). No build step or framework required—ready to customize and deploy directly to GitHub Pages.
 
 ## Pages Included
-- **`index.html`** — Home hero, 3 craft/kitchen pillars, live open/closed counter badge, and quick directory.
-- **`menu.html`** — Filterable menu (categories + dietary tags + URL query filtering like `?category=coffee` or `?origin=house-blend`), drink customizer modal, and persistent Order Bag drawer.
-- **`origins.html`** — Interactive roasts & tea origins explorer with animated tasting meters and SVG sensory chart.
-- **`craft.html`** — Brew guide (*Pour-Over* vs. *Espresso*) with ratios, steps, and an interactive guided brew timer.
-- **`visit.html`** — Location, live timezone-aware open/closed hours, table reservation request form, and newsletter signup.
+- **`index.html`** — Home hero, 3 Cafe & Kitchen pillars, live PHT open/closed badge, and quick directory.
+- **`menu.html`** — Filterable Philippine cafe menu (Spanish Latte, Sea Salt Cream Latte, Ube Cream Latte, Davao Tablea Tsokolate, Calamansi Espresso Tonic, Ensaymada, Ube Cheese Pandesal, and All-Day Silog bowls) with drink customizer modal and persistent Order Bag.
+- **`origins.html`** — Philippine coffee & cacao origins explorer (*Bukidnon Highland*, *Mt. Apo*, *Sagada Highland*, and *Davao Heirloom Tablea*) with animated tasting meters and SVG sensory chart.
+- **`craft.html`** — Brew guide (*Highland Pour-Over* vs. *Mindanao Espresso*) with ratios, steps, and an interactive guided brew timer.
+- **`visit.html`** — Cagayan de Oro location, live `Asia/Manila` (PHT) open/closed hours, table reservation request form, and newsletter signup.
 
 ## How to Customize for Your Cafe or Restaurant
 1. **Update Brand, Hours & Story**: Edit [`data/cafe.json`](./data/cafe.json) to change your cafe name, tagline, location, timezone, hours, roasts/origins, and brew guide.
