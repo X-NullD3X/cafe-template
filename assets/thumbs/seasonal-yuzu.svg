@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-label="Kochi Yuzu Tonic Matcha">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FCF8EA"/>
+      <stop offset="100%" stop-color="#F5EBC8"/>
+    </linearGradient>
+    <filter id="g" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="7" result="n"/>
+      <feColorMatrix type="saturate" values="0" in="n" result="m"/>
+      <feComponentTransfer in="m" result="s"><feFuncA type="linear" slope="0.04"/></feComponentTransfer>
+      <feBlend in="SourceGraphic" in2="s" mode="multiply"/>
+    </filter>
+  </defs>
+  <rect width="320" height="240" fill="url(#bg)" filter="url(#g)"/>
+  
+    <ellipse cx="160" cy="202" rx="48" ry="11" fill="#C8BC90" opacity="0.3"/>
+    <path d="M118,50 L126,196 C127,202 193,202 194,196 L202,50 Z" fill="#FFFFFF" fill-opacity="0.72" stroke="#E2D5A7" stroke-width="1.8"/>
+    <path d="M123,110 L128,194 C129,199 191,199 192,194 L197,110 Z" fill="#F6E9B8"/>
+    <path d="M119,70 L123,114 C146,120 174,108 197,114 L201,70 Z" fill="#77A46F" opacity="0.9"/>
+    <g fill="#FFFFFF" opacity="0.82">
+      <circle cx="144" cy="144" r="2.5"/><circle cx="170" cy="158" r="2"/><circle cx="154" cy="174" r="3"/>
+      <circle cx="176" cy="134" r="2.2"/><circle cx="140" cy="166" r="1.8"/>
+    </g>
+    <circle cx="222" cy="180" r="18" fill="#F1DC8B" stroke="#DEC568" stroke-width="1.4"/>
+  
+</svg>

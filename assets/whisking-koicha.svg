@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Koicha thick tea preparation: artisanal stoneware bowl with glossy emerald nectar matcha free of foam, bamboo chasen, and sakura wagashi on folded paper">
+  <defs>
+    
+  <filter id="paper-grain" x="0%" y="0%" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="3" seed="11" result="noise"/>
+    <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+    <feComponentTransfer in="mono" result="soft">
+      <feFuncA type="linear" slope="0.045"/>
+    </feComponentTransfer>
+    <feBlend in="SourceGraphic" in2="soft" mode="multiply"/>
+  </filter>
+  <filter id="soft-shadow" x="-15%" y="-15%" width="130%" height="140%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="10"/>
+    <feOffset dx="0" dy="10"/>
+    <feComponentTransfer><feFuncA type="linear" slope="0.11"/></feComponentTransfer>
+    <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+    <linearGradient id="warmLinen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF9F5"/>
+      <stop offset="100%" stop-color="#F5EDE4"/>
+    </linearGradient>
+    <radialGradient id="koichaNectar" cx="44%" cy="40%" r="58%">
+      <stop offset="0%" stop-color="#5B8654"/>
+      <stop offset="46%" stop-color="#3E643A"/>
+      <stop offset="84%" stop-color="#2B4B28"/>
+      <stop offset="100%" stop-color="#20391E"/>
+    </radialGradient>
+    <radialGradient id="rakuOuter" cx="34%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#76736D"/>
+      <stop offset="55%" stop-color="#55534E"/>
+      <stop offset="100%" stop-color="#3A3A36"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#warmLinen)" filter="url(#paper-grain)"/>
+  <rect x="56" y="48" width="688" height="504" rx="28" fill="#F8F2EC" stroke="#E6DCD1" stroke-width="1.4"/>
+
+  <!-- Calm figure-8 kneading guide subtly drawn top left -->
+  <path d="M132,136 C132,114 164,114 176,136 C188,158 220,158 220,136 C220,114 188,114 176,136 C164,158 132,158 132,136 Z" fill="none" stroke="#B8D4B0" stroke-width="2"/>
+  <text x="128" y="182" font-family="Georgia, serif" font-size="14" fill="#5B675C" letter-spacing="2">SLOW FOLD · 75°C</text>
+
+  <!-- Folded kaishi paper + pale sakura nerikiri wagashi (bottom right) -->
+  <g filter="url(#soft-shadow)" transform="translate(534, 346)">
+    <polygon points="10,22 174,8 190,158 26,172" fill="#FFFFFF" stroke="#E5E0D6" stroke-width="1.3"/>
+    <line x1="16" y1="98" x2="182" y2="84" stroke="#EFECE4" stroke-width="1.2"/>
+    <!-- Sculpted 5-petal sakura nerikiri -->
+    <g transform="translate(102, 88)">
+      <circle cx="0" cy="-18" r="21" fill="#F3DCE0"/>
+      <circle cx="18" cy="-6" r="21" fill="#F6E3E6"/>
+      <circle cx="11" cy="16" r="21" fill="#EFCFD5"/>
+      <circle cx="-11" cy="16" r="21" fill="#F2D7DC"/>
+      <circle cx="-18" cy="-6" r="21" fill="#F7E6E9"/>
+      <circle cx="0" cy="0" r="9" fill="#F5EBC8"/>
+      <circle cx="0" cy="0" r="3" fill="#D5B97B"/>
+    </g>
+    <!-- Kuromoji wooden sweet pick -->
+    <line x1="28" y1="146" x2="162" y2="132" stroke="#C8AE86" stroke-width="3.2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Thick-walled stoneware raku chawan with glossy Koicha nectar -->
+  <g filter="url(#soft-shadow)">
+    <circle cx="348" cy="322" r="168" fill="url(#rakuOuter)" stroke="#484743" stroke-width="2"/>
+    <circle cx="348" cy="322" r="142" fill="#464541"/>
+    <circle cx="348" cy="322" r="130" fill="url(#koichaNectar)"/>
+    <!-- Silky ribbon sheen (glossy, foam-free nectar) -->
+    <path d="M262,276 C296,232 374,226 426,262 C384,252 316,264 274,306 Z" fill="#A6C89E" opacity="0.34"/>
+    <path d="M286,368 C332,402 406,396 436,348 C416,374 352,386 302,358 Z" fill="#82AB7A" opacity="0.28"/>
+    <ellipse cx="312" cy="274" rx="34" ry="12" transform="rotate(-24 312 274)" fill="#DCEBD6" opacity="0.48"/>
+    <ellipse cx="386" cy="364" rx="22" ry="7" transform="rotate(-24 386 364)" fill="#B8D4B0" opacity="0.32"/>
+  </g>
+
+  <!-- 80-prong dark-smoked bamboo chasen (top right) -->
+  <g filter="url(#soft-shadow)" transform="translate(580, 102) rotate(24)">
+    <rect x="24" y="74" width="36" height="82" rx="13" fill="#BFA077" stroke="#9F8059" stroke-width="1.3"/>
+    <path d="M24,74 C12,50 8,20 14,-22 L70,-22 C76,20 72,50 60,74 Z" fill="#D5BA92" stroke="#AD8E65" stroke-width="1.2"/>
+    <g stroke="#8E704B" stroke-width="1.3" opacity="0.85">
+      <line x1="21" y1="-20" x2="31" y2="72"/><line x1="31" y1="-21" x2="37" y2="72"/>
+      <line x1="42" y1="-22" x2="42" y2="72"/><line x1="53" y1="-21" x2="47" y2="72"/>
+      <line x1="63" y1="-20" x2="53" y2="72"/>
+    </g>
+    <path d="M20,50 Q42,56 64,50" fill="none" stroke="#232B24" stroke-width="1.6"/>
+  </g>
+</svg>

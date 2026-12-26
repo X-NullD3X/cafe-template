@@ -1,0 +1,239 @@
+{
+  "brand": {
+    "name": "Asagiri",
+    "fullName": "Asagiri Matcha House",
+    "japanese": "朝霧",
+    "meaning": "Morning Mist",
+    "tagline": "First-harvest Uji matcha, whisked to quiet perfection.",
+    "announcement": "Spring Ichibancha Harvest · Single-cultivar Uji Samidori & Gokou stone-milled daily",
+    "heroEyebrow": "UJI, KYOTO · STONE-MILLED DAILY",
+    "heroHeadline": "Quiet mornings, whisked from first-harvest leaves.",
+    "heroDescription": "We direct-source single-cultivar ceremonial tencha from partner family gardens in Uji and Wazuka, stone-milled in small batches and whisked to order alongside seasonal wagashi.",
+    "heroStats": [
+      { "value": "78°C", "label": "Soft Spring Water" },
+      { "value": "21 Days", "label": "Shade-Grown Leaves" },
+      { "value": "40g / hr", "label": "Granite Stone Mill" }
+    ],
+    "featuredPour": {
+      "label": "Now Pouring",
+      "title": "Uji Samidori",
+      "notes": "Sweet walnut, cocoa nibs & velvet umami"
+    }
+  },
+  "pillars": [
+    {
+      "id": "pillar-lattes",
+      "title": "Whisked to Order",
+      "subtitle": "Bowls & Oat Lattes",
+      "description": "Every bowl is sifted through fine mesh and hand-whisked with a 100-prong bamboo chasen — never pre-batched.",
+      "image": "./assets/iced-matcha-latte.svg",
+      "imageAlt": "Layered iced ceremonial matcha oat latte in a clear fluted glass beside a pastel ceramic plate",
+      "actionLabel": "Browse Drinks",
+      "targetPage": "./menu.html",
+      "filterCategory": "lattes"
+    },
+    {
+      "id": "pillar-wagashi",
+      "title": "Seasonal Wagashi",
+      "subtitle": "Pastries & Confections",
+      "description": "Delicate sakura nerikiri, yuzu butter shortbread, and airy matcha chiffon crafted each morning to soften and balance umami.",
+      "image": "./assets/wagashi-pastries.svg",
+      "imageAlt": "Minimalist Japanese wagashi sweets, pastel matcha chiffon slice, and yuzu shortbread on handmade ceramic plates",
+      "actionLabel": "Explore Confections",
+      "targetPage": "./menu.html",
+      "filterCategory": "wagashi"
+    },
+    {
+      "id": "pillar-space",
+      "title": "A Quiet Room",
+      "subtitle": "The Hinoki Counter",
+      "description": "Sunlit pale cypress wood, sheer linen light, and a 10-seat laptop-free tea bar designed for unhurried stillness.",
+      "image": "./assets/hinoki-counter-detail.svg",
+      "imageAlt": "Sunlit pale hinoki wood tea counter with ceramic chawan, matte natsume tea caddy, and camellia stem in a stoneware vase",
+      "actionLabel": "Plan a Visit",
+      "targetPage": "./visit.html",
+      "filterCategory": null
+    }
+  ],
+  "cultivars": [
+    {
+      "id": "samidori",
+      "name": "Samidori",
+      "japanese": "さみどり",
+      "translation": "Early Green",
+      "origin": "Uji, Kyoto Prefecture",
+      "harvest": "Early May · First Harvest (Ichibancha)",
+      "shading": "21 days under woven reed screens (honzu)",
+      "recommendedPrep": "Usucha & Signature Lattes",
+      "badgeToken": "matcha",
+      "summary": "A heritage Uji-native cultivar revered since 1954 for its serene poise. Samidori balances deep, rounded umami with virtually zero astringency, making it the quiet backbone of our house bowls.",
+      "notes": ["Sweet Walnut", "Cocoa Nibs", "Steamed Cream", "Clean Finish"],
+      "ratings": {
+        "umami": 4.4,
+        "sweetness": 4.5,
+        "creaminess": 4.3,
+        "astringency": 1.2
+      }
+    },
+    {
+      "id": "okumidori",
+      "name": "Okumidori",
+      "japanese": "おくみどり",
+      "translation": "Deep Green",
+      "origin": "Wazuka Valley, Kyoto",
+      "harvest": "Mid-May · Late-Budding First Harvest",
+      "shading": "24 days shaded highland gardens",
+      "recommendedPrep": "Koicha & Structured Oat Lattes",
+      "badgeToken": "matcha",
+      "summary": "Prized for its dark emerald brilliance and full-bodied calm. Okumidori yields a mellow, brothy depth with white-chocolate richness that holds its character gracefully both neat and over steamed oat milk.",
+      "notes": ["White Chocolate", "Savory Broth", "Toasted Almond", "Velvet Body"],
+      "ratings": {
+        "umami": 4.6,
+        "sweetness": 4.1,
+        "creaminess": 4.8,
+        "astringency": 1.4
+      }
+    },
+    {
+      "id": "gokou",
+      "name": "Gokou",
+      "japanese": "ごこう",
+      "translation": "Five Aromas",
+      "origin": "Ujitawara, Kyoto Prefecture",
+      "harvest": "Early May · Single-Estate Micro-Lot",
+      "shading": "28 days traditional full shade",
+      "recommendedPrep": "Pure Koicha & Meditative Usucha",
+      "badgeToken": "yuzu",
+      "summary": "One of Kyoto's rarest heritage cultivars, traditionally reserved for top-tier gyokuro. Stone-milled into single-cultivar matcha, Gokou unfolds with arresting warmth—roasted chestnut, heavy cream, and an enduring sweet-savory finish.",
+      "notes": ["Roasted Chestnut", "Warm Cream", "Sweet Cocoa", "Lingering Umami"],
+      "ratings": {
+        "umami": 5.0,
+        "sweetness": 4.7,
+        "creaminess": 4.9,
+        "astringency": 1.0
+      }
+    },
+    {
+      "id": "saemidori",
+      "name": "Saemidori",
+      "japanese": "さえみどり",
+      "translation": "Clear Green",
+      "origin": "Uji & Southern Kyoto Foothills",
+      "harvest": "Late April · Early Spring Flush",
+      "shading": "21 days light-filtered shade",
+      "recommendedPrep": "Bright Usucha & Cold-Whisked Bowls",
+      "badgeToken": "sakura",
+      "summary": "Born from crossing Yabukita with natural-gyokuro Asatsuyu, Saemidori glows with luminous jade clarity. Naturally fragrant with subtle floral vanilla and silky cashew sweetness, it is effortless for newcomers and cherished by purists.",
+      "notes": ["Steamed Milk", "Soft Vanilla", "Spring Blossom", "Silky Cashew"],
+      "ratings": {
+        "umami": 4.2,
+        "sweetness": 4.9,
+        "creaminess": 4.4,
+        "astringency": 0.9
+      }
+    }
+  ],
+  "rituals": {
+    "usucha": {
+      "id": "usucha",
+      "name": "Usucha",
+      "japanese": "薄茶",
+      "subtitle": "Thin Tea · Airy Micro-Foam",
+      "image": "./assets/whisking-usucha.svg",
+      "imageAlt": "Usucha thin tea preparation showing ceramic chawan with buoyant jade micro-foam, 100-prong bamboo chasen, and yuzamashi cooling pitcher",
+      "timerSeconds": 18,
+      "description": "Our everyday ceremonial pour. Crisp, buoyant, and crowned with a fine jade crema that carries fresh spring aromatics.",
+      "metrics": {
+        "matcha": "2.0 g",
+        "water": "70 ml",
+        "temperature": "78°C",
+        "duration": "18 sec"
+      },
+      "tip": "Never use boiling water. Cooling filtered spring water to 78°C preserves delicate L-theanine sweetness and prevents scorching.",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Warm the Chawan & Soften the Chasen",
+          "detail": "Swirl warm water inside the ceramic tea bowl and soak the bamboo whisk tines for 45 seconds so they flex cleanly without snapping, then wipe dry."
+        },
+        {
+          "number": "02",
+          "title": "Sift Two Bamboo Scoops (2g)",
+          "detail": "Press freshly opened ceremonial matcha through a fine mesh chakoshi directly into the bowl to eliminate static clumps."
+        },
+        {
+          "number": "03",
+          "title": "Pour 70ml Water at 78°C",
+          "detail": "Cool boiled water in a yuzamashi pitcher before pouring gently down the bowl's edge so the powder suspends evenly."
+        },
+        {
+          "number": "04",
+          "title": "Whisk in a Brisk M-Motion",
+          "detail": "Using the wrist rather than the arm, whisk back and forth for 15–20 seconds until a velvet jade micro-foam rises, then trace a gentle spiral to settle surface bubbles."
+        }
+      ]
+    },
+    "koicha": {
+      "id": "koicha",
+      "name": "Koicha",
+      "japanese": "濃茶",
+      "subtitle": "Thick Tea · Glossy Nectar",
+      "image": "./assets/whisking-koicha.svg",
+      "imageAlt": "Koicha thick tea preparation showing artisanal stoneware chawan with glossy dark-emerald matcha nectar, 80-prong chasen, and sakura nerikiri",
+      "timerSeconds": 30,
+      "description": "Reserved for formal tea gatherings and our rarest shaded cultivars like Gokou. Rich, luminous, and velvet-smooth like warm melted chocolate.",
+      "metrics": {
+        "matcha": "4.0 g",
+        "water": "35 ml",
+        "temperature": "75°C",
+        "duration": "30 sec"
+      },
+      "tip": "Always enjoy a bite of sweet wagashi just before sipping koicha—its gentle bean-paste sweetness opens the palate to pure umami.",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Pre-Warm the Thick-Walled Bowl",
+          "detail": "A warm ceramic chawan retains heat across the smaller 35ml pour. Soften an 80-prong chasen in warm water and dry the bowl thoroughly."
+        },
+        {
+          "number": "02",
+          "title": "Sift Four Heaping Scoops (4g)",
+          "detail": "Use only first-harvest, deeply shaded single-cultivar matcha (Gokou or Okumidori) so the concentrated ratio stays sweet and smooth."
+        },
+        {
+          "number": "03",
+          "title": "Add 35ml Cooled Water (75°C)",
+          "detail": "Begin with a splash of 15ml to fold the powder into a smooth emerald paste before integrating the remaining 20ml."
+        },
+        {
+          "number": "04",
+          "title": "Knead Gently — Do Not Froth",
+          "detail": "Move the chasen slowly in calm figure-eight and pressing folds for 30 seconds until glossy, ribbon-like, and completely free of foam."
+        }
+      ]
+    }
+  },
+  "location": {
+    "addressLine1": "418 NW 11th Avenue",
+    "addressLine2": "Pearl District, Portland, OR 97209",
+    "phone": "(503) 555-0148",
+    "email": "hello@asagiritea.example",
+    "instagram": "@asagiri.matcha",
+    "etiquette": "Our 10-seat hinoki wood counter is laptop-free to preserve a calm space for unhurried conversation, reading, and quiet tea.",
+    "hours": [
+      { "days": "Monday – Friday", "open": "08:00", "close": "18:00", "display": "8:00 AM – 6:00 PM" },
+      { "days": "Saturday – Sunday", "open": "09:00", "close": "18:30", "display": "9:00 AM – 6:30 PM" }
+    ],
+    "originCredit": "Direct-trade ceremonial tencha sourced from family estates in Uji & Wazuka, Kyoto."
+  },
+  "assets": {
+    "hero": "./assets/hero-matcha-bowl.svg",
+    "latte": "./assets/iced-matcha-latte.svg",
+    "wagashi": "./assets/wagashi-pastries.svg",
+    "hinoki": "./assets/hinoki-counter-detail.svg",
+    "ritualUsucha": "./assets/whisking-usucha.svg",
+    "ritualKoicha": "./assets/whisking-koicha.svg",
+    "ritual": "./assets/whisking-usucha.svg",
+    "interior": "./assets/tea-bar-interior.svg"
+  }
+}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-label="Sakura Blossom Nerikiri">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FCF4F6"/>
+      <stop offset="100%" stop-color="#F4E2E6"/>
+    </linearGradient>
+    <filter id="g" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="7" result="n"/>
+      <feColorMatrix type="saturate" values="0" in="n" result="m"/>
+      <feComponentTransfer in="m" result="s"><feFuncA type="linear" slope="0.04"/></feComponentTransfer>
+      <feBlend in="SourceGraphic" in2="s" mode="multiply"/>
+    </filter>
+  </defs>
+  <rect width="320" height="240" fill="url(#bg)" filter="url(#g)"/>
+  
+    <ellipse cx="160" cy="150" rx="88" ry="44" fill="#FFFFFF" stroke="#E5D5D9" stroke-width="1.8"/>
+    <g transform="translate(160, 134)">
+      <circle cx="0" cy="-22" r="24" fill="#F3DCE0"/>
+      <circle cx="22" cy="-7" r="24" fill="#F7E4E7"/>
+      <circle cx="14" cy="18" r="24" fill="#EFCFD6"/>
+      <circle cx="-14" cy="18" r="24" fill="#F2D6DC"/>
+      <circle cx="-22" cy="-7" r="24" fill="#F8E7EA"/>
+      <circle cx="0" cy="0" r="10" fill="#F5EBC8"/>
+      <circle cx="0" cy="0" r="3.5" fill="#D1B575"/>
+    </g>
+  
+</svg>

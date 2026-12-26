@@ -1,0 +1,215 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Delicate Kyoto wagashi pastries on matte ceramic plates: sakura blossom nerikiri, pale matcha chiffon cake slice, and yuzu butter shortbread">
+  <defs>
+    <linearGradient id="linenBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FCFBF8"/>
+      <stop offset="55%" stop-color="#FAF9F5"/>
+      <stop offset="100%" stop-color="#F2EFE7"/>
+    </linearGradient>
+
+    <linearGradient id="chiffonSponge" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#DCEBD6"/>
+      <stop offset="55%" stop-color="#C2DBBA"/>
+      <stop offset="100%" stop-color="#A8C79F"/>
+    </linearGradient>
+
+    <linearGradient id="chiffonCrust" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C2B193"/>
+      <stop offset="100%" stop-color="#B09E7E"/>
+    </linearGradient>
+
+    <radialGradient id="creamDollop" cx="38%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="70%" stop-color="#FAF7F0"/>
+      <stop offset="100%" stop-color="#EAE4D8"/>
+    </radialGradient>
+
+    <radialGradient id="sakuraPetal" cx="42%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FDF4F6"/>
+      <stop offset="58%" stop-color="#F3DCE0"/>
+      <stop offset="100%" stop-color="#E3BFC6"/>
+    </radialGradient>
+
+    <linearGradient id="yuzuCookie" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBF4DC"/>
+      <stop offset="58%" stop-color="#F5EBC8"/>
+      <stop offset="100%" stop-color="#E6D6A6"/>
+    </linearGradient>
+
+    <pattern id="fineLinen" width="14" height="14" patternUnits="userSpaceOnUse">
+      <path d="M0 7 H14 M7 0 V14" stroke="#D8D3C8" stroke-width="0.45" opacity="0.24"/>
+    </pattern>
+
+    <filter id="plateShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="itemShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="5.5"/>
+    </filter>
+  </defs>
+
+  <!-- Warm rice paper linen ground -->
+  <rect width="800" height="600" fill="url(#linenBg)"/>
+  <rect width="800" height="600" fill="url(#fineLinen)"/>
+  <polygon points="0,0 410,0 640,600 180,600" fill="#FFFFFF" opacity="0.26"/>
+
+  <!-- PLATE 1 (Upper-Left): Matcha Cloud Chiffon Cake Slice -->
+  <g id="plate-chiffon" transform="translate(262, 238)">
+    <!-- Soft cast shadow -->
+    <ellipse cx="14" cy="18" rx="158" ry="122" fill="#5D5648" opacity="0.11" filter="url(#plateShadow)"/>
+    <!-- Handmade oval ceramic plate -->
+    <ellipse cx="0" cy="4" rx="156" ry="118" fill="#E6E1D6"/>
+    <ellipse cx="0" cy="0" rx="156" ry="118" fill="#FCFBF8" stroke="#E0DBD0" stroke-width="1.2"/>
+    <ellipse cx="0" cy="2" rx="126" ry="92" fill="#F6F3EC" stroke="#E8E3D8" stroke-width="0.9"/>
+
+    <!-- Ceramic speckles -->
+    <g fill="#928B7E" opacity="0.34">
+      <circle cx="-116" cy="-22" r="1.2"/>
+      <circle cx="-96" cy="54" r="1.1"/>
+      <circle cx="114" cy="36" r="1.3"/>
+      <circle cx="122" cy="-34" r="1.0"/>
+      <circle cx="20" cy="84" r="1.1"/>
+    </g>
+
+    <!-- Chiffon cake shadow -->
+    <ellipse cx="10" cy="40" rx="88" ry="30" fill="#5C6457" opacity="0.16" filter="url(#itemShadow)"/>
+
+    <!-- Tall airy matcha chiffon wedge (3/4 editorial angle) -->
+    <!-- Back golden-soft baked outer crust -->
+    <path d="M-86,-42 C-86,-66 -28,-80 34,-74 L34,26 C-28,32 -86,18 -86,-6 Z" fill="url(#chiffonCrust)" opacity="0.72"/>
+    <!-- Left interior pale matcha sponge face -->
+    <path d="M-84,-40 L48,40 L48,-46 C48,-46 -22,-68 -84,-40 Z" fill="#CEE2C7"/>
+    <!-- Front cut airy matcha sponge face -->
+    <path d="M-84,-40 L48,40 L76,-28 L-48,-76 Z" fill="url(#chiffonSponge)" stroke="#B4CEAC" stroke-width="0.9"/>
+    <!-- Side slice face -->
+    <path d="M48,40 L76,-28 L76,22 L48,54 Z" fill="#B6D2AE"/>
+    <!-- Base sponge face -->
+    <path d="M-84,-40 L-84,8 L48,54 L48,40 Z" fill="#BBD6B3"/>
+
+    <!-- Airy sponge pores & fine matcha dusting -->
+    <g fill="#7A9E71" opacity="0.35">
+      <circle cx="-48" cy="-34" r="1.4"/>
+      <circle cx="-26" cy="-16" r="1.1"/>
+      <circle cx="-10" cy="-38" r="1.3"/>
+      <circle cx="14" cy="-18" r="1.5"/>
+      <circle cx="34" cy="-24" r="1.1"/>
+      <circle cx="-38" cy="-4" r="1.2"/>
+      <circle cx="6" cy="6" r="1.4"/>
+      <circle cx="32" cy="14" r="1.2"/>
+    </g>
+
+    <!-- Pillowy unsweetened Hokkaido whipped cream beside slice -->
+    <g transform="translate(56, 36)">
+      <ellipse cx="4" cy="14" rx="34" ry="14" fill="#635D52" opacity="0.14" filter="url(#itemShadow)"/>
+      <path d="M-32,8 C-34,-12 -14,-24 4,-22 C24,-20 34,-6 32,8 C28,18 -26,18 -32,8 Z" fill="url(#creamDollop)" stroke="#ECE7DC" stroke-width="0.9"/>
+      <path d="M-12,-10 C-4,-24 10,-26 16,-14 C8,-16 -2,-10 -12,-10 Z" fill="#FFFFFF" opacity="0.85"/>
+      <!-- Light matcha powder dusting on cream -->
+      <circle cx="2" cy="-12" r="1.1" fill="#82A779" opacity="0.6"/>
+      <circle cx="7" cy="-9" r="0.9" fill="#82A779" opacity="0.5"/>
+      <circle cx="-3" cy="-8" r="0.8" fill="#82A779" opacity="0.45"/>
+    </g>
+  </g>
+
+  <!-- PLATE 2 (Upper-Right): Sakura Blossom Nerikiri Wagashi -->
+  <g id="plate-nerikiri" transform="translate(578, 224)">
+    <ellipse cx="12" cy="16" rx="112" ry="102" fill="#5D5648" opacity="0.11" filter="url(#plateShadow)"/>
+    <!-- Round matte cream stoneware plate -->
+    <circle cx="0" cy="4" r="106" fill="#E5DFD5"/>
+    <circle cx="0" cy="0" r="106" fill="#FAF8F3" stroke="#DED8CC" stroke-width="1.2"/>
+    <circle cx="0" cy="0" r="78" fill="#F4F0E8" stroke="#E7E1D6" stroke-width="0.9"/>
+
+    <!-- Minimal kuromoji wooden wagashi pick resting on rim -->
+    <g transform="translate(46, 56) rotate(-36)">
+      <rect x="-48" y="-3" width="96" height="6" rx="3" fill="#DECBB0" stroke="#C8B292" stroke-width="0.7"/>
+      <path d="M44,-3 L54,0 L44,3 Z" fill="#DECBB0"/>
+    </g>
+
+    <!-- Soft shadow beneath nerikiri -->
+    <ellipse cx="5" cy="12" rx="46" ry="38" fill="#7D6268" opacity="0.18" filter="url(#itemShadow)"/>
+
+    <!-- Sculpted 5-petal Sakura Blossom Nerikiri -->
+    <g transform="translate(0, -2)">
+      <!-- Five soft hand-pressed shiro-an petals -->
+      <g fill="url(#sakuraPetal)" stroke="#E4C1C8" stroke-width="0.9">
+        <path d="M0,-8 C-14,-44 -6,-52 0,-44 C6,-52 14,-44 0,-8 Z" transform="rotate(0)"/>
+        <path d="M0,-8 C-14,-44 -6,-52 0,-44 C6,-52 14,-44 0,-8 Z" transform="rotate(72)"/>
+        <path d="M0,-8 C-14,-44 -6,-52 0,-44 C6,-52 14,-44 0,-8 Z" transform="rotate(144)"/>
+        <path d="M0,-8 C-14,-44 -6,-52 0,-44 C6,-52 14,-44 0,-8 Z" transform="rotate(216)"/>
+        <path d="M0,-8 C-14,-44 -6,-52 0,-44 C6,-52 14,-44 0,-8 Z" transform="rotate(288)"/>
+      </g>
+      <!-- Plump central cushion -->
+      <circle cx="0" cy="0" r="34" fill="url(#sakuraPetal)" opacity="0.88"/>
+      <!-- Delicate wooden-tool carved petal creases -->
+      <g stroke="#DCABB6" stroke-width="1" opacity="0.55" stroke-linecap="round">
+        <line x1="0" y1="-8" x2="0" y2="-32"/>
+        <line x1="7" y1="-3" x2="30" y2="-10"/>
+        <line x1="5" y1="6" x2="18" y2="26"/>
+        <line x1="-5" y1="6" x2="-18" y2="26"/>
+        <line x1="-7" y1="-3" x2="-30" y2="-10"/>
+      </g>
+      <!-- Pale yuzu-gold stamen center -->
+      <circle cx="0" cy="0" r="8" fill="#F5EBC8"/>
+      <g fill="#D9BE78">
+        <circle cx="0" cy="-3.5" r="1.4"/>
+        <circle cx="3.2" cy="1.2" r="1.4"/>
+        <circle cx="-3.2" cy="1.2" r="1.4"/>
+        <circle cx="0" cy="3.8" r="1.2"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- PLATE 3 (Lower-Center-Right): Yuzu Butter Shortbread Biscuits -->
+  <g id="plate-shortbread" transform="translate(442, 466)">
+    <ellipse cx="12" cy="14" rx="142" ry="68" fill="#5D5648" opacity="0.11" filter="url(#plateShadow)"/>
+    <!-- Minimal rectangular stoneware dessert plate -->
+    <rect x="-140" y="-58" width="280" height="118" rx="22" fill="#E6E0D6"/>
+    <rect x="-140" y="-62" width="280" height="118" rx="22" fill="#FCFBF8" stroke="#E0DBD0" stroke-width="1.2"/>
+    <rect x="-124" y="-48" width="248" height="90" rx="14" fill="#F5F1E9" stroke="#E8E2D7" stroke-width="0.9"/>
+
+    <!-- Biscuit 1 (left, slightly tilted) -->
+    <g transform="translate(-52, -2) rotate(-9)">
+      <rect x="-40" y="-26" width="84" height="62" rx="12" fill="#746954" opacity="0.16" filter="url(#itemShadow)"/>
+      <rect x="-42" y="-28" width="84" height="58" rx="11" fill="#DECA96"/>
+      <rect x="-42" y="-32" width="84" height="56" rx="11" fill="url(#yuzuCookie)" stroke="#DFCE9E" stroke-width="0.9"/>
+      <!-- Candied yuzu zest flecks & sea salt crystals -->
+      <g fill="#D2AC52" opacity="0.65">
+        <rect x="-24" y="-14" width="4.5" height="2" rx="1" transform="rotate(20 -24 -14)"/>
+        <rect x="8" y="-18" width="5" height="2" rx="1" transform="rotate(-15 8 -18)"/>
+        <rect x="18" y="4" width="4" height="2" rx="1" transform="rotate(35 18 4)"/>
+        <rect x="-14" y="10" width="4.5" height="2" rx="1" transform="rotate(-22 -14 10)"/>
+      </g>
+      <!-- Pricked sablé dimples -->
+      <g fill="#C9B37C" opacity="0.45">
+        <circle cx="-18" cy="-4" r="1.4"/>
+        <circle cx="0" cy="-4" r="1.4"/>
+        <circle cx="18" cy="-4" r="1.4"/>
+        <circle cx="-18" cy="8" r="1.4"/>
+        <circle cx="0" cy="8" r="1.4"/>
+        <circle cx="18" cy="8" r="1.4"/>
+      </g>
+      <circle cx="-4" cy="-12" r="1.3" fill="#FFFFFF" opacity="0.8"/>
+      <circle cx="12" cy="0" r="1.1" fill="#FFFFFF" opacity="0.75"/>
+    </g>
+
+    <!-- Biscuit 2 (right, gently overlapping) -->
+    <g transform="translate(46, 2) rotate(7)">
+      <rect x="-40" y="-26" width="84" height="62" rx="12" fill="#746954" opacity="0.16" filter="url(#itemShadow)"/>
+      <rect x="-42" y="-28" width="84" height="58" rx="11" fill="#DECA96"/>
+      <rect x="-42" y="-32" width="84" height="56" rx="11" fill="url(#yuzuCookie)" stroke="#DFCE9E" stroke-width="0.9"/>
+      <g fill="#D2AC52" opacity="0.65">
+        <rect x="-20" y="-16" width="5" height="2" rx="1" transform="rotate(-20 -20 -16)"/>
+        <rect x="12" y="-12" width="4" height="2" rx="1" transform="rotate(25 12 -12)"/>
+        <rect x="-8" y="12" width="4.5" height="2" rx="1" transform="rotate(12 -8 12)"/>
+        <rect x="20" y="8" width="4" height="2" rx="1" transform="rotate(-30 20 8)"/>
+      </g>
+      <g fill="#C9B37C" opacity="0.45">
+        <circle cx="-18" cy="-4" r="1.4"/>
+        <circle cx="0" cy="-4" r="1.4"/>
+        <circle cx="18" cy="-4" r="1.4"/>
+        <circle cx="-18" cy="8" r="1.4"/>
+        <circle cx="0" cy="8" r="1.4"/>
+        <circle cx="18" cy="8" r="1.4"/>
+      </g>
+      <circle cx="4" cy="-14" r="1.2" fill="#FFFFFF" opacity="0.8"/>
+    </g>
+  </g>
+</svg>

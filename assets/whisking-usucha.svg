@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Usucha thin tea preparation: ceramic chawan filled with airy jade micro-foam, 100-prong bamboo chasen, and 78 degree ceramic yuzamashi cooling pitcher">
+  <defs>
+    
+  <filter id="paper-grain" x="0%" y="0%" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="3" seed="11" result="noise"/>
+    <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+    <feComponentTransfer in="mono" result="soft">
+      <feFuncA type="linear" slope="0.045"/>
+    </feComponentTransfer>
+    <feBlend in="SourceGraphic" in2="soft" mode="multiply"/>
+  </filter>
+  <filter id="soft-shadow" x="-15%" y="-15%" width="130%" height="140%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="10"/>
+    <feOffset dx="0" dy="10"/>
+    <feComponentTransfer><feFuncA type="linear" slope="0.11"/></feComponentTransfer>
+    <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+    <linearGradient id="linenBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF9F5"/>
+      <stop offset="100%" stop-color="#F2EFE7"/>
+    </linearGradient>
+    <radialGradient id="usuchaFoam" cx="46%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#B8D4B0"/>
+      <stop offset="48%" stop-color="#87B17D"/>
+      <stop offset="86%" stop-color="#6B9463"/>
+      <stop offset="100%" stop-color="#587E52"/>
+    </radialGradient>
+    <radialGradient id="chawanOuter" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="70%" stop-color="#F1EDE4"/>
+      <stop offset="100%" stop-color="#DDD6C8"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#linenBg)" filter="url(#paper-grain)"/>
+  <!-- Subtle pale matcha linen runner -->
+  <rect x="56" y="48" width="688" height="504" rx="28" fill="#F3F6EE" stroke="#E3E8DC" stroke-width="1.4"/>
+  <!-- Soft M-motion rhythm lines subtly etched behind bowl -->
+  <path d="M135,160 L155,112 L175,160 L195,112 L215,160" fill="none" stroke="#B8D4B0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+  <text x="135" y="184" font-family="Georgia, serif" font-size="14" fill="#5B675C" letter-spacing="2">M-MOTION · 78°C</text>
+
+  <!-- Yuzamashi cooling pitcher (top right) -->
+  <g filter="url(#soft-shadow)" transform="translate(555, 118)">
+    <ellipse cx="64" cy="64" rx="58" ry="52" fill="#FFFFFF" stroke="#DCD7CC" stroke-width="1.5"/>
+    <ellipse cx="64" cy="64" rx="45" ry="40" fill="#EDF3F2"/>
+    <path d="M12,56 C-4,56 -6,72 12,72" fill="#FFFFFF" stroke="#DCD7CC" stroke-width="1.5"/>
+    <path d="M118,52 C142,48 144,80 118,76" fill="none" stroke="#DCD7CC" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="52" cy="54" r="18" fill="#FFFFFF" opacity="0.45"/>
+  </g>
+
+  <!-- Overhead Chawan with Usucha airy micro-foam -->
+  <g filter="url(#soft-shadow)">
+    <circle cx="348" cy="322" r="168" fill="url(#chawanOuter)" stroke="#D9D2C4" stroke-width="2"/>
+    <circle cx="348" cy="322" r="144" fill="#EAE5DB"/>
+    <circle cx="348" cy="322" r="134" fill="url(#usuchaFoam)"/>
+    <!-- Delicate micro-foam crema swirls & airy highlights -->
+    <ellipse cx="326" cy="296" rx="74" ry="56" fill="#DCEBD6" opacity="0.46"/>
+    <path d="M262,334 C290,290 364,274 422,306 C450,322 442,374 392,396 C340,418 272,388 262,334 Z" fill="#C9E0C2" opacity="0.34"/>
+    <g fill="#E9F4E5" opacity="0.72">
+      <circle cx="298" cy="286" r="4"/><circle cx="314" cy="276" r="2.5"/><circle cx="336" cy="270" r="3"/>
+      <circle cx="366" cy="278" r="2"/><circle cx="394" cy="300" r="3.5"/><circle cx="408" cy="324" r="2.5"/>
+      <circle cx="282" cy="316" r="2.8"/><circle cx="318" cy="310" r="2"/><circle cx="354" cy="338" r="3"/>
+      <circle cx="386" cy="358" r="2.2"/><circle cx="324" cy="378" r="3.2"/><circle cx="292" cy="356" r="2.5"/>
+    </g>
+    <!-- Speckled stoneware glaze flecks -->
+    <g fill="#B6ADA0" opacity="0.45">
+      <circle cx="206" cy="272" r="1.8"/><circle cx="236" cy="196" r="2"/><circle cx="468" cy="222" r="1.7"/>
+      <circle cx="496" cy="364" r="2"/><circle cx="428" cy="462" r="1.6"/><circle cx="242" cy="442" r="1.9"/>
+    </g>
+  </g>
+
+  <!-- 100-prong blonde bamboo chasen resting beside bowl -->
+  <g filter="url(#soft-shadow)" transform="translate(570, 355) rotate(-18)">
+    <rect x="26" y="76" width="38" height="86" rx="14" fill="#DFC396" stroke="#C5A676" stroke-width="1.3"/>
+    <line x1="26" y1="112" x2="64" y2="112" stroke="#B79664" stroke-width="2"/>
+    <path d="M26,76 C12,50 4,18 12,-28 L78,-28 C86,18 78,50 64,76 Z" fill="#EBD4AE" stroke="#C7AA7A" stroke-width="1.2"/>
+    <g stroke="#B89765" stroke-width="1.15" opacity="0.85">
+      <line x1="20" y1="-26" x2="31" y2="74"/><line x1="28" y1="-27" x2="36" y2="74"/>
+      <line x1="36" y1="-28" x2="41" y2="74"/><line x1="45" y1="-28" x2="45" y2="74"/>
+      <line x1="54" y1="-28" x2="49" y2="74"/><line x1="62" y1="-27" x2="54" y2="74"/>
+      <line x1="70" y1="-26" x2="59" y2="74"/>
+    </g>
+    <path d="M22,52 Q45,58 68,52" fill="none" stroke="#3B3A36" stroke-width="1.6"/>
+  </g>
+
+  <!-- Bamboo chashaku scoop with pale matcha tip -->
+  <g transform="translate(110, 466) rotate(-14)">
+    <path d="M0,12 C62,8 134,4 198,2 C210,1 218,-6 222,-14 C225,-4 218,10 202,13 C138,16 64,20 2,22 Z" fill="#DEC193" stroke="#C0A170" stroke-width="1.1"/>
+    <ellipse cx="204" cy="4" rx="10" ry="4" fill="#6F9668" opacity="0.85"/>
+  </g>
+</svg>

@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visit &amp; Tea Counter — Asagiri 朝霧 Matcha House</title>
+  <meta name="description" content="Visit Asagiri Matcha House in Portland’s Pearl District. Check live counter hours, request a quiet hinoki counter seat, or join our seasonal harvest letter.">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body data-page="visit">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="announcement-bar" id="announcement-bar" role="region" aria-label="Seasonal harvest notice">
+    <div class="container announcement-inner">
+      <span class="announcement-dot" aria-hidden="true"></span>
+      <p id="announcement-text">Spring Ichibancha Harvest · Single-cultivar Uji Samidori &amp; Gokou stone-milled daily</p>
+    </div>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="./index.html" aria-label="Asagiri Matcha House — Home">
+        <span class="brand-name">Asagiri</span>
+        <span class="brand-jp" lang="ja">朝霧</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="./index.html" class="nav-link">Home</a>
+        <a href="./menu.html" class="nav-link">Menu</a>
+        <a href="./cultivars.html" class="nav-link">Cultivars</a>
+        <a href="./ritual.html" class="nav-link">Whisking Ritual</a>
+        <a href="./visit.html" class="nav-link is-current" aria-current="page">Visit</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="bag-trigger"
+          id="open-bag-btn"
+          aria-label="Open Tasting Bag"
+          aria-controls="bag-drawer"
+          aria-expanded="false"
+        >
+          <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 8h12l-1 12H7L6 8Z"/>
+            <path d="M9 8V6a3 3 0 0 1 6 0v2"/>
+          </svg>
+          <span class="bag-trigger-label">Tasting Bag</span>
+          <span class="bag-count-badge" id="bag-count-badge" aria-live="polite">0</span>
+        </button>
+
+        <button
+          type="button"
+          class="mobile-menu-toggle"
+          id="mobile-menu-toggle"
+          aria-label="Open navigation menu"
+          aria-controls="mobile-nav-drawer"
+          aria-expanded="false"
+        >
+          <svg class="icon icon-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+          <svg class="icon icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+            <line x1="6" y1="6" x2="18" y2="18"/>
+            <line x1="18" y1="6" x2="6" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav-drawer" aria-label="Mobile navigation" aria-hidden="true" inert>
+      <div class="mobile-nav-clip">
+        <div class="container mobile-nav-inner">
+          <a href="./index.html" class="mobile-nav-link">Home</a>
+          <a href="./menu.html" class="mobile-nav-link">Seasonal Menu</a>
+          <a href="./cultivars.html" class="mobile-nav-link">Uji Single Cultivars</a>
+          <a href="./ritual.html" class="mobile-nav-link">Whisking Ritual</a>
+          <a href="./visit.html" class="mobile-nav-link is-current" aria-current="page">Visit &amp; Tea Counter</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <div class="data-error-banner" id="data-error-banner" role="alert" hidden>
+        <div>
+          <p class="data-error-title">We couldn’t load today’s counter details.</p>
+          <p class="data-error-copy" id="data-error-copy">Please check your connection and try refreshing.</p>
+        </div>
+        <button type="button" class="btn btn-secondary btn-sm" id="data-retry-btn">Try Again</button>
+      </div>
+    </div>
+
+    <section class="visit-section page-section-first" id="visit" aria-labelledby="visit-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">VISIT THE TEA COUNTER · PORTLAND</p>
+          <h1 class="page-title" id="visit-heading">Ten Seats Along Sunlit Hinoki</h1>
+        </div>
+
+        <div class="visit-grid">
+          <div class="visit-info-col">
+            <figure class="visit-figure">
+              <img
+                id="visit-image"
+                src="./assets/tea-bar-interior.svg"
+                alt="Minimalist Kyoto-inspired matcha cafe interior with blonde hinoki wood counter, warm rice-paper walls, and sunlit sheer linen drapery"
+                width="1280"
+                height="720"
+                decoding="async"
+              >
+            </figure>
+
+            <div class="visit-card">
+              <div class="status-row">
+                <span class="status-pill" id="live-status-pill" aria-live="polite">
+                  <span class="status-dot" aria-hidden="true"></span>
+                  <span id="live-status-text">Checking Portland counter hours…</span>
+                </span>
+              </div>
+
+              <div class="visit-details-grid">
+                <div>
+                  <h2 class="visit-subhead">Location</h2>
+                  <p class="visit-copy" id="visit-address">
+                    418 NW 11th Avenue<br>Pearl District, Portland, OR 97209
+                  </p>
+                  <p class="visit-meta" id="visit-contact">
+                    (503) 555-0148 · hello@asagiritea.example
+                  </p>
+                </div>
+
+                <div>
+                  <h2 class="visit-subhead">Counter Hours (PT)</h2>
+                  <ul class="hours-list" id="visit-hours-list">
+                    <li><span>Monday – Friday</span><span class="tabular">8:00 AM – 6:00 PM</span></li>
+                    <li><span>Saturday – Sunday</span><span class="tabular">9:00 AM – 6:30 PM</span></li>
+                  </ul>
+                </div>
+              </div>
+
+              <p class="etiquette-note" id="visit-etiquette">
+                Our 10-seat hinoki wood counter is laptop-free to preserve a calm space for unhurried conversation, reading, and quiet tea.
+              </p>
+            </div>
+          </div>
+
+          <div class="visit-form-col">
+            <div class="counter-card">
+              <div class="counter-card-tabs" role="tablist" aria-label="Tea counter requests">
+                <button type="button" class="counter-tab is-active" id="tab-seat-request" role="tab" aria-selected="true" tabindex="0" aria-controls="panel-seat-request">
+                  Reserve Tea Counter
+                </button>
+                <button type="button" class="counter-tab" id="tab-harvest-letter" role="tab" aria-selected="false" tabindex="-1" aria-controls="panel-harvest-letter">
+                  Harvest Letter
+                </button>
+              </div>
+
+              <!-- Tab 1: Reserve Tea Counter -->
+              <div class="counter-tab-panel" id="panel-seat-request" role="tabpanel" aria-labelledby="tab-seat-request">
+                <form id="seat-request-form" novalidate>
+                  <p class="form-intro">
+                    Walk-ins are always welcome at our counter. Request a quiet seat ahead for solo tastings or small gatherings up to four guests.
+                  </p>
+
+                  <div class="field-group">
+                    <label class="field-label" for="guest-name">Your Name</label>
+                    <input type="text" id="guest-name" name="guestName" class="field-input" placeholder="e.g. Hana Takahashi" autocomplete="name" required>
+                  </div>
+
+                  <div class="field-group">
+                    <span class="field-label" id="party-size-label">Party Size</span>
+                    <div class="pill-choice-row" role="radiogroup" aria-labelledby="party-size-label" id="party-size-group">
+                      <button type="button" class="choice-pill" data-party="1" role="radio" aria-checked="false" tabindex="-1">1 Guest</button>
+                      <button type="button" class="choice-pill is-selected" data-party="2" role="radio" aria-checked="true" tabindex="0">2 Guests</button>
+                      <button type="button" class="choice-pill" data-party="3" role="radio" aria-checked="false" tabindex="-1">3 Guests</button>
+                      <button type="button" class="choice-pill" data-party="4" role="radio" aria-checked="false" tabindex="-1">4 Guests</button>
+                    </div>
+                  </div>
+
+                  <div class="field-row-two">
+                    <div class="field-group">
+                      <label class="field-label" for="visit-date">Preferred Date</label>
+                      <input type="date" id="visit-date" name="visitDate" class="field-input tabular" required>
+                    </div>
+
+                    <div class="field-group">
+                      <span class="field-label" id="window-label">Time Window (PT)</span>
+                      <div class="pill-choice-stack" role="radiogroup" aria-labelledby="window-label" id="time-window-group">
+                        <button type="button" class="choice-pill is-selected" data-window="Morning (9:00 – 11:00)" data-cutoff-minutes="630" role="radio" aria-checked="true" tabindex="0">Morning · 9–11</button>
+                        <button type="button" class="choice-pill" data-window="Midday (12:00 – 2:00)" data-cutoff-minutes="810" role="radio" aria-checked="false" tabindex="-1">Midday · 12–2</button>
+                        <button type="button" class="choice-pill" data-window="Afternoon (3:00 – 5:00)" data-cutoff-minutes="990" role="radio" aria-checked="false" tabindex="-1">Afternoon · 3–5</button>
+                      </div>
+                      <p class="option-note" id="time-window-note" hidden></p>
+                    </div>
+                  </div>
+
+                  <div class="field-group">
+                    <span class="field-label" id="flight-label">Optional Tasting Flight</span>
+                    <div class="pill-choice-row" role="radiogroup" aria-labelledby="flight-label" id="flight-choice-group">
+                      <button type="button" class="choice-pill is-selected" data-flight="No flight — order at counter" role="radio" aria-checked="true" tabindex="0">Order at Counter</button>
+                      <button type="button" class="choice-pill" data-flight="Kyoto Two-Bowl Flight (+$14.50)" role="radio" aria-checked="false" tabindex="-1">Two-Bowl Flight (+$14.50)</button>
+                    </div>
+                  </div>
+
+                  <p class="form-error" id="seat-form-error" role="alert" hidden></p>
+
+                  <button type="submit" class="btn btn-primary btn-full">Request Quiet Counter Seat</button>
+                  <p class="form-footnote">Walk-ins always welcome · No deposit required.</p>
+                </form>
+
+                <div class="confirmation-card" id="seat-confirmation" hidden aria-live="polite">
+                  <span class="confirmation-badge">Counter Seat Noted</span>
+                  <h2 class="confirmation-title" id="seat-conf-code">Request #TEA-204</h2>
+                  <p class="confirmation-copy" id="seat-conf-summary"></p>
+                  <p class="confirmation-note">
+                    Share your reference number with our tea host at the hinoki counter when you arrive.
+                  </p>
+                  <button type="button" class="btn btn-secondary" id="seat-reset-btn">Make another request</button>
+                </div>
+              </div>
+
+              <!-- Tab 2: Harvest Letter -->
+              <div class="counter-tab-panel" id="panel-harvest-letter" role="tabpanel" aria-labelledby="tab-harvest-letter" hidden>
+                <form id="harvest-letter-form" novalidate>
+                  <p class="form-intro">
+                    Four quiet letters a year—sent when first-harvest Uji cultivars finish granite milling, seasonal wagashi rotate, or evening tea gatherings open.
+                  </p>
+
+                  <div class="field-group">
+                    <label class="field-label" for="harvest-email">Email Address</label>
+                    <input type="email" id="harvest-email" name="email" class="field-input" placeholder="you@example.com" autocomplete="email" required>
+                  </div>
+
+                  <p class="form-error" id="harvest-form-error" role="alert" hidden></p>
+
+                  <button type="submit" class="btn btn-primary btn-full">Join the Harvest Letter</button>
+                  <p class="form-footnote">Four unhurried seasonal letters a year—unsubscribe anytime.</p>
+                </form>
+
+                <div class="confirmation-card" id="harvest-confirmation" hidden aria-live="polite">
+                  <span class="confirmation-badge">Welcome to the Harvest List</span>
+                  <h2 class="confirmation-title">You’re on the list.</h2>
+                  <p class="confirmation-copy" id="harvest-conf-summary">
+                    You’re on the list for our next Kyoto micro-lot arrival.
+                  </p>
+                  <button type="button" class="btn btn-secondary" id="harvest-reset-btn">Use another email</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a class="brand-mark" href="./index.html">
+            <span class="brand-name">Asagiri</span>
+            <span class="brand-jp" lang="ja">朝霧</span>
+          </a>
+          <p class="footer-tagline" id="footer-tagline">
+            First-harvest Uji matcha, whisked to quiet perfection.
+          </p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <h3 class="footer-heading">Explore</h3>
+          <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./menu.html">Seasonal Menu</a></li>
+            <li><a href="./cultivars.html">Uji Cultivars</a></li>
+            <li><a href="./ritual.html">Whisking Ritual</a></li>
+            <li><a href="./visit.html">Visit &amp; Hours</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-origin-col">
+          <h3 class="footer-heading">Origin &amp; Hours</h3>
+          <p class="footer-origin-copy" id="footer-origin">
+            Direct-trade ceremonial tencha sourced from family estates in Uji &amp; Wazuka, Kyoto.
+          </p>
+          <p class="footer-hours tabular">Mon–Fri 8:00 AM – 6:00 PM · Sat–Sun 9:00 AM – 6:30 PM</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="footer-year">2026</span> Asagiri Matcha House. All rights reserved.</p>
+        <p class="footer-mode-note">Pearl District, Portland · Direct-Trade Uji Tea</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

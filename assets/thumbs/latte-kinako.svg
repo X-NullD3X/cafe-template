@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-label="Roasted Kinako Matcha Latte">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7F1E9"/>
+      <stop offset="100%" stop-color="#EAE0D2"/>
+    </linearGradient>
+    <filter id="g" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="7" result="n"/>
+      <feColorMatrix type="saturate" values="0" in="n" result="m"/>
+      <feComponentTransfer in="m" result="s"><feFuncA type="linear" slope="0.04"/></feComponentTransfer>
+      <feBlend in="SourceGraphic" in2="s" mode="multiply"/>
+    </filter>
+  </defs>
+  <rect width="320" height="240" fill="url(#bg)" filter="url(#g)"/>
+  
+    <ellipse cx="160" cy="186" rx="68" ry="15" fill="#BBA994" opacity="0.34"/>
+    <path d="M104,90 C104,148 124,184 160,184 C196,184 216,148 216,90 Z" fill="#F4EDE3" stroke="#D5C7B6" stroke-width="2"/>
+    <path d="M214,108 C236,108 238,144 210,148" fill="none" stroke="#D5C7B6" stroke-width="8" stroke-linecap="round"/>
+    <ellipse cx="160" cy="90" rx="56" ry="16" fill="#7CA474"/>
+    <ellipse cx="160" cy="90" rx="34" ry="9" fill="#D5B27E" opacity="0.78"/>
+    <circle cx="144" cy="88" r="1.8" fill="#A67E4D"/><circle cx="172" cy="92" r="1.8" fill="#A67E4D"/><circle cx="160" cy="86" r="1.5" fill="#A67E4D"/>
+  
+</svg>

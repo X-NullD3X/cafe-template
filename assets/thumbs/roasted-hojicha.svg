@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-label="Charcoal-Roasted Hojicha Latte">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5EFE8"/>
+      <stop offset="100%" stop-color="#E4D5C7"/>
+    </linearGradient>
+    <filter id="g" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="7" result="n"/>
+      <feColorMatrix type="saturate" values="0" in="n" result="m"/>
+      <feComponentTransfer in="m" result="s"><feFuncA type="linear" slope="0.04"/></feComponentTransfer>
+      <feBlend in="SourceGraphic" in2="s" mode="multiply"/>
+    </filter>
+  </defs>
+  <rect width="320" height="240" fill="url(#bg)" filter="url(#g)"/>
+  
+    <ellipse cx="160" cy="186" rx="68" ry="15" fill="#AE9A88" opacity="0.34"/>
+    <path d="M102,90 C102,148 124,184 160,184 C196,184 218,148 218,90 Z" fill="#FAF7F2" stroke="#D5C8BB" stroke-width="2"/>
+    <ellipse cx="160" cy="90" rx="58" ry="16" fill="#A68262"/>
+    <path d="M132,90 C144,82 176,82 188,90 C176,97 144,97 132,90 Z" fill="#EFE4D6" opacity="0.85"/>
+    <circle cx="160" cy="90" r="6" fill="#FAF6F0"/>
+  
+</svg>

@@ -1,0 +1,255 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Minimalist Kyoto-inspired modern matcha tea house interior with blonde hinoki wood counter, warm rice-paper limewash walls, sheer sunlit linen drapery, ceramic chawan bowls on a floating shelf, and a slender botanical branch in a stoneware vase">
+  <defs>
+    <!-- Rice paper limewash wall -->
+    <linearGradient id="limeWall" x1="0" y1="0" x2="1" y2="0.8">
+      <stop offset="0%" stop-color="#FCFBF8"/>
+      <stop offset="52%" stop-color="#FAF9F5"/>
+      <stop offset="100%" stop-color="#F1EDE4"/>
+    </linearGradient>
+
+    <!-- Warm sunlight through sheer shoji/linen window -->
+    <linearGradient id="windowGlow" x1="0" y1="0" x2="1" y2="0.6">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+      <stop offset="55%" stop-color="#FAF7EE" stop-opacity="0.68"/>
+      <stop offset="100%" stop-color="#F5EFE2" stop-opacity="0.15"/>
+    </linearGradient>
+
+    <!-- Diagonal floor & counter sunbeam -->
+    <linearGradient id="sunBeam" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="70%" stop-color="#FFFDF5" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#FFFDF5" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Blonde Hinoki wood counter top -->
+    <linearGradient id="counterTop" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F4E9D8"/>
+      <stop offset="48%" stop-color="#ECDDC7"/>
+      <stop offset="100%" stop-color="#E2CFB4"/>
+    </linearGradient>
+
+    <!-- Hinoki vertical slatted front -->
+    <linearGradient id="counterFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E7D6BC"/>
+      <stop offset="100%" stop-color="#D7C1A2"/>
+    </linearGradient>
+
+    <!-- Pale terrazzo / limestone floor -->
+    <linearGradient id="floorTone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EFECE4"/>
+      <stop offset="100%" stop-color="#E5E0D6"/>
+    </linearGradient>
+
+    <!-- Sheer linen curtain folds -->
+    <linearGradient id="curtainFold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FAF8F3" stop-opacity="0.92"/>
+      <stop offset="50%" stop-color="#EFECE3" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.88"/>
+    </linearGradient>
+
+    <filter id="archShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="softBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+
+  <!-- Main limewash wall & ceiling plane -->
+  <rect width="1280" height="720" fill="url(#limeWall)"/>
+  <!-- Subtle architectural plaster shadow near ceiling -->
+  <rect x="0" y="0" width="1280" height="44" fill="#EAE5DB" opacity="0.38"/>
+  <line x1="0" y1="44" x2="1280" y2="44" stroke="#E4DFD4" stroke-width="1"/>
+
+  <!-- Pale limestone floor -->
+  <rect x="0" y="574" width="1280" height="146" fill="url(#floorTone)"/>
+
+  <!-- LEFT ARCHITECTURAL WINDOW WITH SHEER LINEN DRAPERY -->
+  <g id="sunlit-window">
+    <!-- Window recess -->
+    <rect x="64" y="44" width="290" height="530" fill="#F3EFE6"/>
+    <!-- Bright diffused daylight pane -->
+    <rect x="78" y="56" width="262" height="506" fill="url(#windowGlow)"/>
+    <!-- Delicate cedar shoji mullion hints behind sheer curtain -->
+    <g stroke="#E3D7C3" stroke-width="2" opacity="0.45">
+      <line x1="165" y1="56" x2="165" y2="562"/>
+      <line x1="252" y1="56" x2="252" y2="562"/>
+      <line x1="78" y1="210" x2="340" y2="210"/>
+      <line x1="78" y1="380" x2="340" y2="380"/>
+    </g>
+    <!-- Soft sheer linen curtain panels -->
+    <rect x="78" y="56" width="66" height="506" fill="url(#curtainFold)"/>
+    <rect x="144" y="56" width="66" height="506" fill="url(#curtainFold)" opacity="0.82"/>
+    <rect x="210" y="56" width="66" height="506" fill="url(#curtainFold)" opacity="0.76"/>
+    <rect x="276" y="56" width="64" height="506" fill="url(#curtainFold)"/>
+    <!-- Clean wooden window frame -->
+    <rect x="78" y="56" width="262" height="506" fill="none" stroke="#DECBB1" stroke-width="4"/>
+  </g>
+
+  <!-- Soft angled daylight cast across wall and counter -->
+  <polygon points="340,56 760,56 1090,720 420,720" fill="url(#sunBeam)"/>
+
+  <!-- FLOATING HINOKI SHELF & CERAMIC CHAWAN COLLECTION -->
+  <g id="floating-shelf">
+    <!-- Shelf cast shadow -->
+    <rect x="448" y="266" width="684" height="22" rx="4" fill="#635B4C" opacity="0.11" filter="url(#archShadow)"/>
+    <!-- Blonde hinoki floating shelf -->
+    <rect x="442" y="246" width="690" height="20" rx="3" fill="url(#counterTop)" stroke="#D9C6AA" stroke-width="1"/>
+    <rect x="442" y="260" width="690" height="6" rx="2" fill="#D5BF9F"/>
+
+    <!-- Minimal handmade tea bowls & caddies lined calmly on shelf -->
+    <!-- Bowl 1: Cream ceramic chawan -->
+    <g transform="translate(508, 246)">
+      <path d="M-34,-34 C-34,-12 -24,-2 0,-2 C24,-2 34,-12 34,-34 Z" fill="#F4F1EA" stroke="#DDD7CA" stroke-width="1"/>
+      <rect x="-15" y="-3" width="30" height="4" rx="1" fill="#D2C8B6"/>
+    </g>
+    <!-- Bowl 2: Pastel celadon chawan -->
+    <g transform="translate(604, 246)">
+      <path d="M-36,-38 C-36,-14 -24,-2 0,-2 C24,-2 36,-14 36,-38 Z" fill="#DCEBD6" stroke="#C0D5B8" stroke-width="1"/>
+      <rect x="-16" y="-3" width="32" height="4" rx="1" fill="#C9C1B0"/>
+    </g>
+    <!-- Tea Caddy (Natsume): Warm oak/hojicha tone -->
+    <g transform="translate(700, 246)">
+      <rect x="-24" y="-52" width="48" height="50" rx="12" fill="#E4D5C7" stroke="#D1BFA9" stroke-width="1"/>
+      <line x1="-24" y1="-36" x2="24" y2="-36" stroke="#CBB69F" stroke-width="1.2"/>
+    </g>
+    <!-- Bowl 3: Pale sakura blush ceramic bowl -->
+    <g transform="translate(796, 246)">
+      <path d="M-32,-32 C-32,-10 -22,-2 0,-2 C22,-2 32,-10 32,-32 Z" fill="#F3DCE0" stroke="#E1C2C8" stroke-width="1"/>
+      <rect x="-14" y="-3" width="28" height="4" rx="1" fill="#D2C6BA"/>
+    </g>
+    <!-- Ceramic Kyusu / Water Pitcher -->
+    <g transform="translate(902, 246)">
+      <path d="M-28,-56 L22,-56 C28,-38 30,-14 22,-2 L-28,-2 C-34,-14 -34,-38 -28,-56 Z" fill="#FAF8F2" stroke="#DDD8CC" stroke-width="1"/>
+      <path d="M24,-44 C40,-44 40,-16 24,-16" fill="none" stroke="#DDD8CC" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <!-- Stoneware Vase with Slender Green Botanical Branch -->
+    <g transform="translate(1038, 246)">
+      <!-- Botanical branch rising gently -->
+      <path d="M-2,-78 C-14,-116 -28,-148 -58,-178" fill="none" stroke="#7E8D74" stroke-width="2" stroke-linecap="round"/>
+      <path d="M-18,-126 C-6,-150 16,-168 38,-182" fill="none" stroke="#7E8D74" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M-34,-152 C-52,-158 -68,-154 -84,-148" fill="none" stroke="#8A997F" stroke-width="1.4" stroke-linecap="round"/>
+      <!-- Delicate pastel sage leaves -->
+      <g fill="#9BB991" opacity="0.88">
+        <ellipse cx="-64" cy="-182" rx="13" ry="5" transform="rotate(-32 -64 -182)"/>
+        <ellipse cx="-44" cy="-164" rx="11" ry="4.5" transform="rotate(14 -44 -164)"/>
+        <ellipse cx="-82" cy="-148" rx="11" ry="4.2" transform="rotate(-12 -82 -148)"/>
+        <ellipse cx="40" cy="-184" rx="12" ry="4.8" transform="rotate(-24 40 -184)"/>
+        <ellipse cx="14" cy="-164" rx="10" ry="4.2" transform="rotate(28 14 -164)"/>
+        <ellipse cx="-14" cy="-142" rx="9" ry="4" transform="rotate(-50 -14 -142)"/>
+      </g>
+      <!-- Matte stoneware vase -->
+      <path d="M-12,-82 L12,-82 C14,-64 30,-48 28,-18 C26,-6 18,-2 0,-2 C-18,-2 -26,-6 -28,-18 C-30,-48 -14,-64 -12,-82 Z"
+            fill="#EAE5DA" stroke="#D5CFC1" stroke-width="1.1"/>
+      <ellipse cx="0" cy="-82" rx="12" ry="3" fill="#DDD7C8"/>
+    </g>
+  </g>
+
+  <!-- Subtle minimal framed noren / paper calligraphy plaque on far left wall -->
+  <g transform="translate(392, 118)" opacity="0.72">
+    <rect x="0" y="0" width="2" height="124" fill="#DCD6C8"/>
+  </g>
+
+  <!-- BLONDE HINOKI WOOD TEA COUNTER -->
+  <g id="hinoki-counter">
+    <!-- Counter cast shadow on floor -->
+    <rect x="332" y="616" width="948" height="32" fill="#5D5446" opacity="0.14" filter="url(#archShadow)"/>
+
+    <!-- Counter base vertical hinoki slats -->
+    <rect x="348" y="454" width="932" height="174" fill="url(#counterFront)"/>
+    <g stroke="#CBB492" stroke-width="1" opacity="0.48">
+      <line x1="388" y1="454" x2="388" y2="628"/>
+      <line x1="428" y1="454" x2="428" y2="628"/>
+      <line x1="468" y1="454" x2="468" y2="628"/>
+      <line x1="508" y1="454" x2="508" y2="628"/>
+      <line x1="548" y1="454" x2="548" y2="628"/>
+      <line x1="588" y1="454" x2="588" y2="628"/>
+      <line x1="628" y1="454" x2="628" y2="628"/>
+      <line x1="668" y1="454" x2="668" y2="628"/>
+      <line x1="708" y1="454" x2="708" y2="628"/>
+      <line x1="748" y1="454" x2="748" y2="628"/>
+      <line x1="788" y1="454" x2="788" y2="628"/>
+      <line x1="828" y1="454" x2="828" y2="628"/>
+      <line x1="868" y1="454" x2="868" y2="628"/>
+      <line x1="908" y1="454" x2="908" y2="628"/>
+      <line x1="948" y1="454" x2="948" y2="628"/>
+      <line x1="988" y1="454" x2="988" y2="628"/>
+      <line x1="1028" y1="454" x2="1028" y2="628"/>
+      <line x1="1068" y1="454" x2="1068" y2="628"/>
+      <line x1="1108" y1="454" x2="1108" y2="628"/>
+      <line x1="1148" y1="454" x2="1148" y2="628"/>
+      <line x1="1188" y1="454" x2="1188" y2="628"/>
+      <line x1="1228" y1="454" x2="1228" y2="628"/>
+    </g>
+
+    <!-- Recessed shadow line under counter overhang -->
+    <rect x="348" y="454" width="932" height="10" fill="#B59B78" opacity="0.32"/>
+
+    <!-- Thick solid blonde hinoki tabletop -->
+    <polygon points="326,412 1280,412 1280,444 326,444" fill="url(#counterTop)"/>
+    <rect x="326" y="440" width="954" height="18" rx="2" fill="#DFCAAE" stroke="#D0B898" stroke-width="1"/>
+
+    <!-- Quiet Tea Preparation Set Resting on the Counter -->
+    <!-- Tray + freshly whisked chawan -->
+    <g transform="translate(590, 412)">
+      <rect x="-86" y="-8" width="172" height="10" rx="3" fill="#DEC8AB"/>
+      <path d="M-34,-36 C-34,-14 -22,-6 0,-6 C22,-6 34,-14 34,-36 Z" fill="#F6F3EC" stroke="#DBD5C8" stroke-width="1"/>
+      <ellipse cx="0" cy="-36" rx="33" ry="6" fill="#7EA673"/>
+      <!-- Tiny bamboo chasen standing upright beside bowl -->
+      <path d="M52,-44 C45,-34 46,-18 52,-8 L64,-8 C70,-18 71,-34 64,-44 Z" fill="#E9DCBE" stroke="#CBB58E" stroke-width="0.9"/>
+    </g>
+
+    <!-- Minimal gooseneck kettle (matte cream) -->
+    <g transform="translate(888, 412)">
+      <path d="M-38,-2 L-30,-56 L26,-56 L34,-2 Z" fill="#FBF9F4" stroke="#DCD6CA" stroke-width="1"/>
+      <ellipse cx="-2" cy="-56" rx="28" ry="5" fill="#EFEBE2" stroke="#DCD6CA" stroke-width="1"/>
+      <circle cx="-2" cy="-62" r="5" fill="#D7C3A5"/>
+      <!-- Slender spout -->
+      <path d="M-32,-14 C-56,-18 -60,-46 -72,-54" fill="none" stroke="#E7E2D7" stroke-width="6" stroke-linecap="round"/>
+      <!-- Handle -->
+      <path d="M28,-48 C50,-48 52,-12 32,-12" fill="none" stroke="#D5C1A3" stroke-width="5" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- THREE MINIMAL HINOKI WOOD COUNTER STOOLS -->
+  <g id="counter-stools">
+    <!-- Stool 1 -->
+    <g transform="translate(490, 524)">
+      <ellipse cx="0" cy="146" rx="50" ry="10" fill="#5D5446" opacity="0.14" filter="url(#softBlur)"/>
+      <line x1="-28" y1="8" x2="-38" y2="144" stroke="#D5BE9E" stroke-width="8" stroke-linecap="round"/>
+      <line x1="28" y1="8" x2="38" y2="144" stroke="#D5BE9E" stroke-width="8" stroke-linecap="round"/>
+      <line x1="-32" y1="98" x2="32" y2="98" stroke="#CBB290" stroke-width="4.5"/>
+      <rect x="-46" y="-4" width="92" height="16" rx="8" fill="#EFE1CC" stroke="#D6C1A2" stroke-width="1"/>
+    </g>
+    <!-- Stool 2 -->
+    <g transform="translate(756, 524)">
+      <ellipse cx="0" cy="146" rx="50" ry="10" fill="#5D5446" opacity="0.14" filter="url(#softBlur)"/>
+      <line x1="-28" y1="8" x2="-38" y2="144" stroke="#D5BE9E" stroke-width="8" stroke-linecap="round"/>
+      <line x1="28" y1="8" x2="38" y2="144" stroke="#D5BE9E" stroke-width="8" stroke-linecap="round"/>
+      <line x1="-32" y1="98" x2="32" y2="98" stroke="#CBB290" stroke-width="4.5"/>
+      <rect x="-46" y="-4" width="92" height="16" rx="8" fill="#EFE1CC" stroke="#D6C1A2" stroke-width="1"/>
+    </g>
+    <!-- Stool 3 -->
+    <g transform="translate(1022, 524)">
+      <ellipse cx="0" cy="146" rx="50" ry="10" fill="#5D5446" opacity="0.14" filter="url(#softBlur)"/>
+      <line x1="-28" y1="8" x2="-38" y2="144" stroke="#D5BE9E" stroke-width="8" stroke-linecap="round"/>
+      <line x1="28" y1="8" x2="38" y2="144" stroke="#D5BE9E" stroke-width="8" stroke-linecap="round"/>
+      <line x1="-32" y1="98" x2="32" y2="98" stroke="#CBB290" stroke-width="4.5"/>
+      <rect x="-46" y="-4" width="92" height="16" rx="8" fill="#EFE1CC" stroke="#D6C1A2" stroke-width="1"/>
+    </g>
+  </g>
+
+  <!-- Minimal warm pendant lamps descending subtly from ceiling -->
+  <g id="pendant-lights">
+    <g transform="translate(612, 44)">
+      <line x1="0" y1="0" x2="0" y2="92" stroke="#D5CFC3" stroke-width="1.4"/>
+      <path d="M-24,116 C-22,94 -12,88 0,88 C12,88 22,94 24,116 Z" fill="#FAF7F0" stroke="#DDD7C8" stroke-width="1"/>
+      <ellipse cx="0" cy="116" rx="24" ry="4" fill="#F5EBC8" opacity="0.65"/>
+    </g>
+    <g transform="translate(918, 44)">
+      <line x1="0" y1="0" x2="0" y2="92" stroke="#D5CFC3" stroke-width="1.4"/>
+      <path d="M-24,116 C-22,94 -12,88 0,88 C12,88 22,94 24,116 Z" fill="#FAF7F0" stroke="#DDD7C8" stroke-width="1"/>
+      <ellipse cx="0" cy="116" rx="24" ry="4" fill="#F5EBC8" opacity="0.65"/>
+    </g>
+  </g>
+</svg>
