@@ -1,4 +1,4 @@
-# Cafe Template (`Linden Cafe & Kitchen`)
+# Cafe Template (`House Cafe & Kitchen`)
 
 A clean, lightweight, multi-page HTML, CSS, and vanilla JavaScript template built for cafes, coffee shops, bakeries, tea houses, and neighborhood restaurants. No build step or framework required—ready to edit and deploy directly to GitHub Pages.
 

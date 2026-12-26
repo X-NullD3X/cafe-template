@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Cafe Template (Linden Cafe & Kitchen) — Pastel Minimal Light-Mode System
+   Cafe Template (House Cafe & Kitchen) — Pastel Minimal Light-Mode System
    WCAG AA compliant contrast · GPU-composited motion · Strictly light mode
    ========================================================================== */
 
@@ -1264,7 +1264,7 @@ section[id] {
 }
 
 /* ==========================================================================
-   Section 5: Uji Single-Cultivar Tasting Explorer (GPU scaleX + Radar)
+   Section 5: Roasts & Origins Explorer (GPU scaleX + Radar)
    ========================================================================== */
 .cultivars-section {
   padding-block: var(--section-pad-desktop);

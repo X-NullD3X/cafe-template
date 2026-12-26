@@ -1,7 +1,7 @@
 {
   "brand": {
-    "name": "Linden",
-    "fullName": "Linden Cafe & Kitchen",
+    "name": "House",
+    "fullName": "House Cafe & Kitchen",
     "subtitle": "Cafe & Kitchen",
     "tagline": "Seasonal coffee, warm pastries, and unhurried neighborhood plates.",
     "announcement": "Seasonal Menu Live · Fresh house roasts, morning pastries & all-day kitchen plates",
@@ -57,7 +57,7 @@
   "origins": [
     {
       "id": "house-blend",
-      "name": "Linden House Blend",
+      "name": "House Espresso Blend",
       "sublabel": "Signature Espresso",
       "tagline": "Balanced & Velvet",
       "origin": "Colombia & Brazil Partner Farms",
@@ -217,7 +217,7 @@
     "addressLine1": "240 Maple Street",
     "addressLine2": "Downtown District, Portland, OR 97209",
     "phone": "(503) 555-0192",
-    "email": "hello@lindencafe.example",
+    "email": "hello@housecafe.example",
     "etiquette": "Walk-ins are always welcome for coffee and pastries. Reserve a sunlit window table ahead for weekend brunch or groups up to six.",
     "hours": [
       { "days": "Monday – Friday", "open": "07:00", "close": "18:00", "display": "7:00 AM – 6:00 PM" },

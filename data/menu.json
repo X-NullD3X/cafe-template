@@ -23,7 +23,7 @@
       { "id": "raw-honey", "label": "Local Wildflower Honey", "priceDelta": 0.5 }
     ],
     "originUpgrades": [
-      { "id": "house-blend", "label": "Linden House Blend", "priceDelta": 0 },
+      { "id": "house-blend", "label": "House Espresso Blend", "priceDelta": 0 },
       { "id": "single-origin-reserve", "label": "Single-Origin Reserve", "priceDelta": 1.5 }
     ]
   },
@@ -51,7 +51,7 @@
     },
     {
       "id": "signature-oat-latte",
-      "name": "Linden Signature Oat Latte",
+      "name": "House Signature Oat Latte",
       "subtitle": "Double Espresso & Oat",
       "category": "coffee",
       "origin": "house-blend",
@@ -59,7 +59,7 @@
       "badge": "House Favorite",
       "badgeToken": "hojicha",
       "servingNote": "Hot or Iced",
-      "description": "Velvety double shot of our Linden House Blend poured over silky steamed house oat milk.",
+      "description": "Velvety double shot of our House Espresso Blend poured over silky steamed house oat milk.",
       "tastingNotes": ["Milk Chocolate", "Toasted Hazelnut", "Creamy Oat"],
       "pairing": "Butter Croissant",
       "tags": ["dairy-free", "vegetarian"],
@@ -253,7 +253,7 @@
       "servingNote": "Served Warm",
       "description": "Crisp honeycomb layers made with cultured Normandy-style butter, baked golden every morning.",
       "tastingNotes": ["Flaky Crust", "Cultured Butter", "Airy Crumb"],
-      "pairing": "Linden Signature Oat Latte",
+      "pairing": "House Signature Oat Latte",
       "tags": ["caffeine-free", "vegetarian"],
       "customizable": false,
       "hasMilk": false,
@@ -337,7 +337,7 @@
       "servingNote": "Served Warm",
       "description": "Pasture-raised folded eggs, aged white cheddar, chives, and caramelized onion jam on toasted house brioche.",
       "tastingNotes": ["Custardy Egg", "Aged Cheddar", "Sweet Onion Jam"],
-      "pairing": "Linden Signature Oat Latte",
+      "pairing": "House Signature Oat Latte",
       "tags": ["caffeine-free", "vegetarian"],
       "customizable": false,
       "hasMilk": false,

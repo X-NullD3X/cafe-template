@@ -2,8 +2,8 @@
 export const CAFE_FALLBACK_DATA = {
   "cafe": {
     "brand": {
-      "name": "Linden",
-      "fullName": "Linden Cafe & Kitchen",
+      "name": "House",
+      "fullName": "House Cafe & Kitchen",
       "subtitle": "Cafe & Kitchen",
       "tagline": "Seasonal coffee, warm pastries, and unhurried neighborhood plates.",
       "announcement": "Seasonal Menu Live · Fresh house roasts, morning pastries & all-day kitchen plates",
@@ -68,7 +68,7 @@ export const CAFE_FALLBACK_DATA = {
     "origins": [
       {
         "id": "house-blend",
-        "name": "Linden House Blend",
+        "name": "House Espresso Blend",
         "sublabel": "Signature Espresso",
         "tagline": "Balanced & Velvet",
         "origin": "Colombia & Brazil Partner Farms",
@@ -248,7 +248,7 @@ export const CAFE_FALLBACK_DATA = {
       "addressLine1": "240 Maple Street",
       "addressLine2": "Downtown District, Portland, OR 97209",
       "phone": "(503) 555-0192",
-      "email": "hello@lindencafe.example",
+      "email": "hello@housecafe.example",
       "etiquette": "Walk-ins are always welcome for coffee and pastries. Reserve a sunlit window table ahead for weekend brunch or groups up to six.",
       "hours": [
         {
@@ -353,7 +353,7 @@ export const CAFE_FALLBACK_DATA = {
       "originUpgrades": [
         {
           "id": "house-blend",
-          "label": "Linden House Blend",
+          "label": "House Espresso Blend",
           "priceDelta": 0
         },
         {
@@ -394,7 +394,7 @@ export const CAFE_FALLBACK_DATA = {
       },
       {
         "id": "signature-oat-latte",
-        "name": "Linden Signature Oat Latte",
+        "name": "House Signature Oat Latte",
         "subtitle": "Double Espresso & Oat",
         "category": "coffee",
         "origin": "house-blend",
@@ -402,7 +402,7 @@ export const CAFE_FALLBACK_DATA = {
         "badge": "House Favorite",
         "badgeToken": "hojicha",
         "servingNote": "Hot or Iced",
-        "description": "Velvety double shot of our Linden House Blend poured over silky steamed house oat milk.",
+        "description": "Velvety double shot of our House Espresso Blend poured over silky steamed house oat milk.",
         "tastingNotes": [
           "Milk Chocolate",
           "Toasted Hazelnut",
@@ -664,7 +664,7 @@ export const CAFE_FALLBACK_DATA = {
           "Cultured Butter",
           "Airy Crumb"
         ],
-        "pairing": "Linden Signature Oat Latte",
+        "pairing": "House Signature Oat Latte",
         "tags": [
           "caffeine-free",
           "vegetarian"
@@ -778,7 +778,7 @@ export const CAFE_FALLBACK_DATA = {
           "Aged Cheddar",
           "Sweet Onion Jam"
         ],
-        "pairing": "Linden Signature Oat Latte",
+        "pairing": "House Signature Oat Latte",
         "tags": [
           "caffeine-free",
           "vegetarian"

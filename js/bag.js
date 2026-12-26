@@ -449,7 +449,7 @@ function showPickupSlip() {
   const subEl = byId('receipt-subtotal');
   const listEl = byId('receipt-items-list');
 
-  if (codeEl) codeEl.textContent = `Slip #LND-${orderNumber}`;
+  if (codeEl) codeEl.textContent = `Slip #CAF-${orderNumber}`;
   if (metaEl) metaEl.textContent = `Estimated ready in ~${prepMins} mins at ${state.cafe?.location?.addressLine1 || '240 Maple Street'}`;
   if (subEl) subEl.textContent = formatPrice(subtotal);
 

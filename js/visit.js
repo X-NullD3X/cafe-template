@@ -307,7 +307,7 @@ export function initVisitForms() {
       const partySize = partyBtn ? partyBtn.dataset.party : '2';
       const timeWindow = windowBtn.dataset.window;
       const seating = seatingBtn ? seatingBtn.dataset.seating : 'Dining Room Table';
-      const code = `LND-${Math.floor(120 + Math.random() * 860)}`;
+      const code = `CAF-${Math.floor(120 + Math.random() * 860)}`;
 
       const record = {
         code,
