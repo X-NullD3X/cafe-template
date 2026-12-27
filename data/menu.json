@@ -47,7 +47,7 @@
       "allowIced": true,
       "allowOriginUpgrade": true,
       "defaultTemp": "iced",
-      "image": "./assets/thumbs/ph-spanish-latte.svg"
+      "image": "./assets/menu/spanish-latte.webp"
     },
     {
       "id": "sea-salt-latte",
@@ -69,7 +69,7 @@
       "allowIced": true,
       "allowOriginUpgrade": true,
       "defaultTemp": "iced",
-      "image": "./assets/thumbs/ph-seasalt-latte.svg"
+      "image": "./assets/menu/sea-salt-cream-latte.webp"
     },
     {
       "id": "highland-pourover",
@@ -90,7 +90,7 @@
       "allowIced": true,
       "allowOriginUpgrade": false,
       "defaultTemp": "hot",
-      "image": "./assets/thumbs/ph-barako-pourover.svg"
+      "image": "./assets/menu/highland-pour-over.webp"
     },
     {
       "id": "iced-americano",
@@ -111,7 +111,7 @@
       "allowIced": true,
       "allowOriginUpgrade": true,
       "defaultTemp": "iced",
-      "image": "./assets/thumbs/ph-americano.svg"
+      "image": "./assets/menu/sagada-iced-americano.webp"
     },
     {
       "id": "ube-cream-latte",
@@ -133,7 +133,7 @@
       "allowIced": true,
       "allowOriginUpgrade": false,
       "defaultTemp": "iced",
-      "image": "./assets/thumbs/ph-ube-latte.svg"
+      "image": "./assets/menu/ube-cream-latte.webp"
     },
     {
       "id": "davao-tablea-tsokolate",
@@ -154,7 +154,7 @@
       "allowIced": true,
       "allowOriginUpgrade": false,
       "defaultTemp": "hot",
-      "image": "./assets/thumbs/ph-tablea-tsokolate.svg"
+      "image": "./assets/menu/davao-tablea-tsokolate.webp"
     },
     {
       "id": "ceremonial-matcha-latte",
@@ -175,7 +175,7 @@
       "allowIced": true,
       "allowOriginUpgrade": false,
       "defaultTemp": "iced",
-      "image": "./assets/thumbs/ph-matcha-latte.svg"
+      "image": "./assets/menu/ceremonial-matcha-latte.webp"
     },
     {
       "id": "calamansi-espresso-tonic",
@@ -197,7 +197,7 @@
       "allowIced": true,
       "allowOriginUpgrade": false,
       "defaultTemp": "iced",
-      "image": "./assets/thumbs/ph-calamansi-tonic.svg"
+      "image": "./assets/menu/calamansi-espresso-tonic.webp"
     },
     {
       "id": "muscovado-oat-latte",
@@ -218,7 +218,7 @@
       "allowIced": true,
       "allowOriginUpgrade": true,
       "defaultTemp": "iced",
-      "image": "./assets/thumbs/ph-muscovado-latte.svg"
+      "image": "./assets/menu/muscovado-oat-latte.webp"
     },
     {
       "id": "buko-pandan-matcha",
@@ -240,7 +240,7 @@
       "allowIced": true,
       "allowOriginUpgrade": false,
       "defaultTemp": "iced",
-      "image": "./assets/thumbs/ph-buko-pandan-matcha.svg"
+      "image": "./assets/menu/buko-pandan-matcha.webp"
     },
     {
       "id": "ensaymada-brioche",
@@ -261,7 +261,7 @@
       "allowIced": false,
       "allowOriginUpgrade": false,
       "defaultTemp": "room",
-      "image": "./assets/thumbs/ph-ensaymada.svg"
+      "image": "./assets/menu/ensaymada-brioche.webp"
     },
     {
       "id": "ube-cheese-pandesal",
@@ -282,7 +282,7 @@
       "allowIced": false,
       "allowOriginUpgrade": false,
       "defaultTemp": "room",
-      "image": "./assets/thumbs/ph-ube-pandesal.svg"
+      "image": "./assets/menu/ube-cheese-pandesal.webp"
     },
     {
       "id": "burnt-basque-cheesecake",
@@ -303,7 +303,7 @@
       "allowIced": false,
       "allowOriginUpgrade": false,
       "defaultTemp": "room",
-      "image": "./assets/thumbs/ph-basque-cheesecake.svg"
+      "image": "./assets/menu/burnt-basque-cheesecake.webp"
     },
     {
       "id": "longganisa-silog",
@@ -324,7 +324,7 @@
       "allowIced": false,
       "allowOriginUpgrade": false,
       "defaultTemp": "room",
-      "image": "./assets/thumbs/ph-longganisa-silog.svg"
+      "image": "./assets/menu/longganisa-garlic-rice-bowl.webp"
     },
     {
       "id": "beef-tapa-silog",
@@ -345,7 +345,7 @@
       "allowIced": false,
       "allowOriginUpgrade": false,
       "defaultTemp": "room",
-      "image": "./assets/thumbs/ph-tapa-silog.svg"
+      "image": "./assets/menu/beef-tapa-bowl.webp"
     },
     {
       "id": "kesong-puti-toast",
@@ -366,7 +366,7 @@
       "allowIced": false,
       "allowOriginUpgrade": false,
       "defaultTemp": "room",
-      "image": "./assets/thumbs/ph-kesong-puti-toast.svg"
+      "image": "./assets/menu/kesong-puti-toast.webp"
     }
   ]
 }

@@ -135,10 +135,10 @@
           <figure class="hero-figure">
             <img
               id="hero-image"
-              src="./assets/hero-cafe-table.svg"
-              alt="Morning ceramic latte cup with micro-foam art, flaky croissant on a stoneware plate, and sunlit wooden cafe table"
-              width="800"
-              height="600"
+              src="./assets/scenes/hero-table.webp"
+              alt="Iced Spanish latte, a hot latte with leaf art, and an ensaymada on an oak board"
+              width="1400"
+              height="1320"
               decoding="async"
             >
             <figcaption class="hero-pour-note" id="hero-pour-note">
@@ -168,14 +168,11 @@
       </div>
     </section>
 
-    <!-- Dedicated Pages Directory Strip -->
-    <section class="home-directory-section" aria-labelledby="directory-heading">
+    <!-- House Favorites (items listed in cafe.json "favorites") -->
+    <section class="favorites-section" aria-labelledby="favorites-heading">
       <div class="container">
-        <div class="home-directory-head">
-          <div class="section-header section-header-flush">
-            <p class="eyebrow">INSIDE THE CAFE</p>
-            <h2 class="section-title" id="directory-heading">Explore at your own pace.</h2>
-          </div>
+        <div class="favorites-head">
+          <h2 class="section-title" id="favorites-heading">House favorites</h2>
 
           <span class="status-pill" id="live-status-pill" aria-live="polite">
             <span class="status-dot" aria-hidden="true"></span>
@@ -183,37 +180,11 @@
           </span>
         </div>
 
-        <div class="directory-grid">
-          <a href="./origins.html" class="directory-card">
-            <span class="directory-num tabular">01</span>
-            <h3 class="directory-title">Roasts &amp; Tea Origins</h3>
-            <p class="directory-desc">Compare our house espresso blend, seasonal single-origin coffees, and first-harvest tea across body, aroma, and sweetness.</p>
-            <span class="pillar-link">
-              <span>Explore Origins</span>
-              <span class="pillar-link-arrow" aria-hidden="true">→</span>
-            </span>
-          </a>
-
-          <a href="./craft.html" class="directory-card">
-            <span class="directory-num tabular">02</span>
-            <h3 class="directory-title">Pour-Over &amp; Espresso Guide</h3>
-            <p class="directory-desc">Step-by-step brew ratios, water temperatures, and an interactive guided timer for home brewers.</p>
-            <span class="pillar-link">
-              <span>Open Brew Guide</span>
-              <span class="pillar-link-arrow" aria-hidden="true">→</span>
-            </span>
-          </a>
-
-          <a href="./visit.html" class="directory-card">
-            <span class="directory-num tabular">03</span>
-            <h3 class="directory-title">Tables &amp; Dining Room</h3>
-            <p class="directory-desc">Check live daily hours, reserve a sunlit table for coffee or brunch, or join our seasonal menu newsletter.</p>
-            <span class="pillar-link">
-              <span>Visit &amp; Reserve</span>
-              <span class="pillar-link-arrow" aria-hidden="true">→</span>
-            </span>
-          </a>
+        <div class="favorites-grid" id="favorites-grid">
+          <!-- Populated from cafe.json + menu.json -->
         </div>
+
+        <a href="./menu.html" class="btn btn-secondary favorites-more">See the full menu</a>
       </div>
     </section>
   </main>

@@ -87,6 +87,36 @@ export function renderPillars() {
     .join('');
 }
 
+export function renderFavorites() {
+  const grid = byId('favorites-grid');
+  if (!grid || !state.cafe || !state.menu) return;
+
+  grid.innerHTML = (state.cafe.favorites || [])
+    .map((id) => state.menu.items.find((item) => item.id === id))
+    .filter(Boolean)
+    .map(
+      (item) => `
+      <a class="favorite-card" href="./menu.html?category=${encodeURIComponent(item.category)}">
+        <span class="favorite-media">
+          <img
+            src="${escapeHtml(item.image)}"
+            alt=""
+            width="960"
+            height="720"
+            loading="lazy"
+            decoding="async"
+          >
+        </span>
+        <span class="favorite-row">
+          <span class="favorite-name">${escapeHtml(item.name)}</span>
+          <span class="favorite-price tabular">${formatPrice(item.price)}</span>
+        </span>
+        <span class="favorite-note">${escapeHtml(item.subtitle || '')}</span>
+      </a>`
+    )
+    .join('');
+}
+
 export function clearDietaryTags() {
   state.activeTags.clear();
   $$('[data-filter-tag]').forEach((btn) => {
@@ -234,58 +264,54 @@ export function renderMenuGrid() {
       const originBadge = originLabel
         ? `<span class="tasting-pill tasting-pill-cultivar">${escapeHtml(originLabel)}</span>`
         : '';
+      // Keep the card to two pills: origin + one note, or two notes
       const notesHtml = (item.tastingNotes || [])
+        .slice(0, originBadge ? 1 : 2)
         .map((note) => `<span class="tasting-pill">${escapeHtml(note)}</span>`)
         .join('');
       const actionLabel = item.customizable ? 'Customize' : '+ Add';
       const actionClass = item.customizable ? 'btn btn-soft btn-sm' : 'btn btn-secondary btn-sm';
-      const thumbSrc = item.image || './assets/thumbs/ph-spanish-latte.svg';
+      const thumbSrc = item.image || './assets/menu/spanish-latte.webp';
 
       return `
         <article class="menu-card" data-item-id="${escapeHtml(item.id)}">
-          <div class="menu-card-top-row">
-            <div class="menu-card-thumb">
-              <img
-                src="${escapeHtml(thumbSrc)}"
-                alt="${escapeHtml(item.name)}"
-                width="160"
-                height="120"
-                loading="lazy"
-                decoding="async"
-              >
-            </div>
-            <div class="menu-card-head-col">
-              <div class="menu-card-meta">
-                <span class="pastel-badge ${escapeHtml(badgeClass)}">${escapeHtml(item.badge)}</span>
-                <span class="serving-meta">${escapeHtml(item.servingNote)}</span>
-              </div>
-              <div class="menu-card-header">
-                <div>
-                  <h3 class="menu-card-title">${escapeHtml(item.name)}</h3>
-                  <p class="menu-card-jp">${escapeHtml(item.subtitle || '')}</p>
-                </div>
-                <span class="menu-card-price tabular">${formatPrice(item.price)}</span>
-              </div>
-            </div>
-          </div>
-
-          <p class="menu-card-desc">${escapeHtml(item.description)}</p>
-
-          <div class="tasting-notes">
-            ${originBadge}
-            ${notesHtml}
-          </div>
-
-          <div class="menu-card-footer">
-            <p class="pairing-note">Pairs with: <strong>${escapeHtml(item.pairing)}</strong></p>
-            <button
-              type="button"
-              class="${actionClass}"
-              data-menu-action="${item.customizable ? 'customize' : 'quick-add'}"
-              data-item-id="${escapeHtml(item.id)}"
+          <div class="menu-card-media">
+            <img
+              src="${escapeHtml(thumbSrc)}"
+              alt="${escapeHtml(item.name)}"
+              width="960"
+              height="720"
+              loading="lazy"
+              decoding="async"
             >
-              ${actionLabel}
-            </button>
+            <span class="pastel-badge menu-card-badge ${escapeHtml(badgeClass)}">${escapeHtml(item.badge)}</span>
+          </div>
+
+          <div class="menu-card-body">
+            <div class="menu-card-header">
+              <h3 class="menu-card-title">${escapeHtml(item.name)}</h3>
+              <span class="menu-card-price tabular">${formatPrice(item.price)}</span>
+            </div>
+            <p class="serving-meta">${escapeHtml(item.servingNote)}</p>
+
+            <p class="menu-card-desc">${escapeHtml(item.description)}</p>
+
+            <div class="tasting-notes">
+              ${originBadge}
+              ${notesHtml}
+            </div>
+
+            <div class="menu-card-footer">
+              <p class="pairing-note">Pairs with: <strong>${escapeHtml(item.pairing)}</strong></p>
+              <button
+                type="button"
+                class="${actionClass}"
+                data-menu-action="${item.customizable ? 'customize' : 'quick-add'}"
+                data-item-id="${escapeHtml(item.id)}"
+              >
+                ${actionLabel}
+              </button>
+            </div>
           </div>
         </article>`;
     })

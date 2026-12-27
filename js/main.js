@@ -16,6 +16,7 @@ import { mountSharedOverlays } from './shell.js';
 import {
   renderBrandAndHero,
   renderPillars,
+  renderFavorites,
   applyMenuQueryParams,
   buildMenuCategoriesOnce,
   syncMenuCategoryTabs,
@@ -176,6 +177,9 @@ async function bootstrap() {
 
     if (byId('pillars-grid')) {
       renderPillars();
+    }
+    if (byId('favorites-grid')) {
+      renderFavorites();
     }
     if (byId('menu-grid')) {
       applyMenuQueryParams();

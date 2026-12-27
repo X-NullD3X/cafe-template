@@ -25,8 +25,8 @@
       "title": "PH Specialty Coffee & Drinks",
       "subtitle": "Espresso, Spanish Latte & Tablea",
       "description": "Creamy Spanish lattes, sea salt espresso, calamansi tonics, and heirloom Davao tablea tsokolate crafted to order.",
-      "image": "./assets/craft-drinks.svg",
-      "imageAlt": "Layered iced specialty latte and matcha drink in fluted glasses on warm limestone",
+      "image": "./assets/scenes/drinks-trio.webp",
+      "imageAlt": "Iced Spanish latte, ube cream latte, and buko pandan matcha in clear glasses",
       "actionLabel": "Browse Drinks",
       "targetPage": "./menu.html",
       "filterCategory": "coffee"
@@ -36,8 +36,8 @@
       "title": "Bakery & All-Day Silog Plates",
       "subtitle": "Merienda & Kitchen",
       "description": "Soft ensaymada, warm ube cheese pandesal, burnt Basque cheesecake, and hearty all-day Filipino rice bowls.",
-      "image": "./assets/craft-kitchen.svg",
-      "imageAlt": "Artisan cafe pastries, sourdough toast, and baked cake slices on ceramic plates",
+      "image": "./assets/scenes/kitchen-spread.webp",
+      "imageAlt": "Longganisa garlic rice bowl, burnt Basque cheesecake, and ensaymada on an oak board",
       "actionLabel": "Explore Food Menu",
       "targetPage": "./menu.html",
       "filterCategory": "kitchen"
@@ -47,13 +47,14 @@
       "title": "The Dining Room",
       "subtitle": "Corrales Ave · CDO",
       "description": "Sunlit pale wood counters, relaxed tables for tambay or study, and warm Kagay-anon hospitality all day.",
-      "image": "./assets/craft-dining-room.svg",
-      "imageAlt": "Sunlit oak cafe counter with glass pour-over carafe, stoneware vase, and soft morning light",
+      "image": "./assets/scenes/dining-room.webp",
+      "imageAlt": "Slatted oak cafe counter with stools, pendant lamps, and an espresso machine in morning light",
       "actionLabel": "Plan Your Visit",
       "targetPage": "./visit.html",
       "filterCategory": null
     }
   ],
+  "favorites": ["spanish-latte", "ube-cream-latte", "ensaymada-brioche", "beef-tapa-silog"],
   "origins": [
     {
       "id": "bukidnon-highland",
@@ -138,8 +139,8 @@
       "name": "Highland Pour-Over",
       "sublabel": "Filter · Mt. Apo & Sagada",
       "subtitle": "Single-Origin · 1:16 Ratio",
-      "image": "./assets/brew-pourover.svg",
-      "imageAlt": "Overhead pour-over coffee preparation with fluted ceramic dripper, gooseneck kettle, and blooming coffee grounds",
+      "image": "./assets/scenes/brew-pour-over.webp",
+      "imageAlt": "Ceramic pour-over dripper on a glass server beside a cup of black coffee",
       "timerSeconds": 30,
       "metrics": {
         "dose": "18 g",
@@ -176,8 +177,8 @@
       "name": "Mindanao Espresso",
       "sublabel": "9 Bar · Bukidnon Blend",
       "subtitle": "Double Shot · 1:2 Ratio",
-      "image": "./assets/brew-espresso.svg",
-      "imageAlt": "Overhead espresso preparation with glossy hazelnut crema demitasse, portafilter handle, and walnut tamper",
+      "image": "./assets/scenes/brew-espresso.webp",
+      "imageAlt": "Espresso with golden crema in a small glass, with coffee beans and a spoon",
       "timerSeconds": 28,
       "metrics": {
         "dose": "18 g",
@@ -226,12 +227,12 @@
     "originCredit": "Direct-trade Bukidnon, Mt. Apo, and Sagada Arabica coffee, Davao tablea cacao, and fresh daily merienda."
   },
   "assets": {
-    "hero": "./assets/hero-cafe-table.svg",
-    "drinks": "./assets/craft-drinks.svg",
-    "kitchen": "./assets/craft-kitchen.svg",
-    "diningRoom": "./assets/craft-dining-room.svg",
-    "brewPourover": "./assets/brew-pourover.svg",
-    "brewEspresso": "./assets/brew-espresso.svg",
-    "interior": "./assets/cafe-interior.svg"
+    "hero": "./assets/scenes/hero-table.webp",
+    "drinks": "./assets/scenes/drinks-trio.webp",
+    "kitchen": "./assets/scenes/kitchen-spread.webp",
+    "diningRoom": "./assets/scenes/dining-room.webp",
+    "brewPourover": "./assets/scenes/brew-pour-over.webp",
+    "brewEspresso": "./assets/scenes/brew-espresso.webp",
+    "interior": "./assets/scenes/cafe-interior.webp"
   }
 }

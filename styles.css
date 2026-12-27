@@ -597,65 +597,78 @@ section[id] {
   margin-bottom: 40px;
 }
 
-.home-directory-section {
+.favorites-section {
   padding-block: var(--section-pad-desktop);
   background-color: var(--bg-canvas);
 }
 
-.home-directory-head {
+.favorites-head {
   display: flex;
   flex-wrap: wrap;
-  align-items: flex-end;
+  align-items: center;
   justify-content: space-between;
-  gap: var(--space-5);
+  gap: var(--space-4) var(--space-5);
   margin-bottom: 36px;
 }
 
-.directory-grid {
+.favorites-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: var(--space-6);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-8) var(--space-5);
 }
 
-.directory-card {
+.favorite-card {
   display: flex;
   flex-direction: column;
-  padding: 28px 26px;
-  border-radius: var(--radius-card);
-  background-color: var(--bg-elevated);
-  border: 1px solid var(--border-hairline);
-  transition: transform var(--transition-calm), border-color var(--transition-calm);
-}
-
-.directory-card:hover {
-  transform: translateY(-2px);
-  border-color: var(--matcha-pastel);
-}
-
-.directory-card:hover .pillar-link-arrow {
-  transform: translateX(4px);
-}
-
-.directory-num {
-  font-family: var(--font-display);
-  font-size: 1.35rem;
-  color: var(--matcha-accent-hover);
-}
-
-.directory-title {
-  margin-top: 10px;
-  font-family: var(--font-display);
-  font-size: 1.65rem;
-  font-weight: 500;
-  line-height: 1.18;
   color: var(--text-primary);
 }
 
-.directory-desc {
-  margin-top: 10px;
-  font-size: 0.92rem;
+.favorite-media {
+  display: block;
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  background-color: var(--bg-surface-alt);
+}
+
+.favorite-media img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.favorite-card:hover .favorite-media img {
+  transform: scale(1.03);
+}
+
+.favorite-row {
+  margin-top: 14px;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.favorite-name {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 500;
+  line-height: 1.18;
+}
+
+.favorite-price {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.favorite-note {
+  margin-top: 2px;
+  font-size: var(--text-sm);
   color: var(--text-secondary);
-  flex: 1;
+}
+
+.favorites-more {
+  margin-top: 40px;
 }
 
 .ritual-next-cta {
@@ -727,6 +740,7 @@ section[id] {
 .hero-stat {
   display: flex;
   flex-direction: column-reverse;
+  justify-content: flex-end;
   gap: var(--space-1);
   padding-right: 14px;
   border-right: 1px solid var(--border-hairline);
@@ -762,7 +776,7 @@ section[id] {
 
 .hero-figure img {
   width: 100%;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 35 / 33;
   object-fit: cover;
 }
 
@@ -1071,14 +1085,14 @@ section[id] {
 
 .menu-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--space-5);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-6);
 }
 
 .menu-card {
   display: flex;
   flex-direction: column;
-  padding: 22px;
+  overflow: hidden;
   border-radius: var(--radius-card);
   background-color: var(--bg-elevated);
   border: 1px solid var(--border-hairline);
@@ -1090,44 +1104,34 @@ section[id] {
   transform: translateY(-2px);
 }
 
-.menu-card-top-row {
-  display: flex;
-  gap: var(--space-4);
-  align-items: flex-start;
-}
-
-.menu-card-thumb {
-  width: 108px;
-  height: 82px;
-  flex-shrink: 0;
-  border-radius: 12px;
+.menu-card-media {
+  position: relative;
   overflow: hidden;
-  border: 1px solid var(--border-hairline);
-  background-color: var(--bg-surface);
+  background-color: var(--bg-surface-alt);
 }
 
-.menu-card-thumb img {
+.menu-card-media img {
   width: 100%;
-  height: 100%;
+  aspect-ratio: 4 / 3;
   object-fit: cover;
-  transition: transform 360ms cubic-bezier(0.22, 1, 0.36, 1);
+  transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.menu-card:hover .menu-card-thumb img {
-  transform: scale(1.04);
+.menu-card:hover .menu-card-media img {
+  transform: scale(1.03);
 }
 
-.menu-card-head-col {
-  flex: 1;
-  min-width: 0;
+.menu-card-badge {
+  position: absolute;
+  top: 14px;
+  left: 14px;
 }
 
-.menu-card-meta {
+.menu-card-body {
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  flex-wrap: wrap;
+  flex-direction: column;
+  flex: 1;
+  padding: 20px 22px 22px;
 }
 
 .pastel-badge {
@@ -1158,12 +1162,12 @@ section[id] {
 }
 
 .serving-meta {
+  margin-top: 4px;
   font-size: 0.76rem;
   color: var(--text-secondary);
 }
 
 .menu-card-header {
-  margin-top: 10px;
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
@@ -1176,13 +1180,6 @@ section[id] {
   font-weight: 500;
   line-height: 1.16;
   color: var(--text-primary);
-}
-
-.menu-card-jp {
-  margin-top: 2px;
-  font-size: 0.78rem;
-  color: var(--text-secondary);
-  letter-spacing: 0.06em;
 }
 
 .menu-card-price {
@@ -1766,8 +1763,9 @@ section[id] {
 
 .visit-figure img {
   width: 100%;
-  aspect-ratio: 16 / 9;
+  aspect-ratio: 16 / 10;
   object-fit: cover;
+  object-position: 50% 72%;
 }
 
 .visit-card {
@@ -1845,12 +1843,13 @@ section[id] {
 
 .hours-list li {
   display: flex;
-  justify-content: space-between;
-  gap: var(--space-3);
+  flex-direction: column;
+  gap: 1px;
   color: var(--text-secondary);
 }
 
 .hours-list li span:last-child {
+  white-space: nowrap;
   color: var(--text-primary);
   font-weight: 500;
 }
@@ -2740,16 +2739,21 @@ section[id] {
   .cultivars-section,
   .ritual-section,
   .visit-section,
-  .home-directory-section {
+  .favorites-section {
     padding-block: var(--section-pad-tablet);
   }
 
-  .directory-grid {
+  .favorites-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .directory-grid .directory-card:last-child {
-    grid-column: 1 / -1;
+  .menu-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hero-figure img {
+    aspect-ratio: 4 / 3;
+    object-position: 50% 58%;
   }
 
   .hero-grid,
@@ -2793,7 +2797,7 @@ section[id] {
   }
 }
 
-@media (max-width: 899px) {
+@media (max-width: 639px) {
   .menu-grid {
     grid-template-columns: 1fr;
   }
@@ -2829,20 +2833,12 @@ section[id] {
   .cultivars-section,
   .ritual-section,
   .visit-section,
-  .home-directory-section {
+  .favorites-section {
     padding-block: var(--section-pad-mobile);
   }
 
   .page-section-first {
     padding-top: 40px;
-  }
-
-  .directory-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .directory-grid .directory-card:last-child {
-    grid-column: auto;
   }
 
   .hero-stats {
@@ -2966,26 +2962,21 @@ section[id] {
     grid-template-columns: 1fr;
   }
 
-  .menu-card {
+  .menu-card-body {
     padding: 18px;
   }
 
-  .menu-card-top-row {
-    flex-direction: column;
+  .favorites-grid {
+    gap: var(--space-6) var(--space-4);
   }
 
-  .menu-card-thumb {
-    width: 100%;
-    height: 152px;
+  .favorite-row {
+    flex-direction: column;
+    gap: 2px;
   }
 
   .menu-card-footer {
     flex-wrap: wrap;
-  }
-
-  .hours-list li {
-    flex-wrap: wrap;
-    gap: 2px var(--space-3);
   }
 
   .sensory-head-row {

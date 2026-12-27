@@ -36,8 +36,8 @@ export const CAFE_FALLBACK_DATA = {
         "title": "PH Specialty Coffee & Drinks",
         "subtitle": "Espresso, Spanish Latte & Tablea",
         "description": "Creamy Spanish lattes, sea salt espresso, calamansi tonics, and heirloom Davao tablea tsokolate crafted to order.",
-        "image": "./assets/craft-drinks.svg",
-        "imageAlt": "Layered iced specialty latte and matcha drink in fluted glasses on warm limestone",
+        "image": "./assets/scenes/drinks-trio.webp",
+        "imageAlt": "Iced Spanish latte, ube cream latte, and buko pandan matcha in clear glasses",
         "actionLabel": "Browse Drinks",
         "targetPage": "./menu.html",
         "filterCategory": "coffee"
@@ -47,8 +47,8 @@ export const CAFE_FALLBACK_DATA = {
         "title": "Bakery & All-Day Silog Plates",
         "subtitle": "Merienda & Kitchen",
         "description": "Soft ensaymada, warm ube cheese pandesal, burnt Basque cheesecake, and hearty all-day Filipino rice bowls.",
-        "image": "./assets/craft-kitchen.svg",
-        "imageAlt": "Artisan cafe pastries, sourdough toast, and baked cake slices on ceramic plates",
+        "image": "./assets/scenes/kitchen-spread.webp",
+        "imageAlt": "Longganisa garlic rice bowl, burnt Basque cheesecake, and ensaymada on an oak board",
         "actionLabel": "Explore Food Menu",
         "targetPage": "./menu.html",
         "filterCategory": "kitchen"
@@ -58,12 +58,18 @@ export const CAFE_FALLBACK_DATA = {
         "title": "The Dining Room",
         "subtitle": "Corrales Ave · CDO",
         "description": "Sunlit pale wood counters, relaxed tables for tambay or study, and warm Kagay-anon hospitality all day.",
-        "image": "./assets/craft-dining-room.svg",
-        "imageAlt": "Sunlit oak cafe counter with glass pour-over carafe, stoneware vase, and soft morning light",
+        "image": "./assets/scenes/dining-room.webp",
+        "imageAlt": "Slatted oak cafe counter with stools, pendant lamps, and an espresso machine in morning light",
         "actionLabel": "Plan Your Visit",
         "targetPage": "./visit.html",
         "filterCategory": null
       }
+    ],
+    "favorites": [
+      "spanish-latte",
+      "ube-cream-latte",
+      "ensaymada-brioche",
+      "beef-tapa-silog"
     ],
     "origins": [
       {
@@ -111,7 +117,7 @@ export const CAFE_FALLBACK_DATA = {
           "body": 4.1,
           "sweetness": 4.8,
           "aroma": 4.9,
-          "acidity": 4
+          "acidity": 4.0
         }
       },
       {
@@ -156,7 +162,7 @@ export const CAFE_FALLBACK_DATA = {
           "Velvet Body"
         ],
         "ratings": {
-          "body": 5,
+          "body": 5.0,
           "sweetness": 4.2,
           "aroma": 4.8,
           "acidity": 1.6
@@ -169,8 +175,8 @@ export const CAFE_FALLBACK_DATA = {
         "name": "Highland Pour-Over",
         "sublabel": "Filter · Mt. Apo & Sagada",
         "subtitle": "Single-Origin · 1:16 Ratio",
-        "image": "./assets/brew-pourover.svg",
-        "imageAlt": "Overhead pour-over coffee preparation with fluted ceramic dripper, gooseneck kettle, and blooming coffee grounds",
+        "image": "./assets/scenes/brew-pour-over.webp",
+        "imageAlt": "Ceramic pour-over dripper on a glass server beside a cup of black coffee",
         "timerSeconds": 30,
         "metrics": {
           "dose": "18 g",
@@ -207,8 +213,8 @@ export const CAFE_FALLBACK_DATA = {
         "name": "Mindanao Espresso",
         "sublabel": "9 Bar · Bukidnon Blend",
         "subtitle": "Double Shot · 1:2 Ratio",
-        "image": "./assets/brew-espresso.svg",
-        "imageAlt": "Overhead espresso preparation with glossy hazelnut crema demitasse, portafilter handle, and walnut tamper",
+        "image": "./assets/scenes/brew-espresso.webp",
+        "imageAlt": "Espresso with golden crema in a small glass, with coffee beans and a spoon",
         "timerSeconds": 28,
         "metrics": {
           "dose": "18 g",
@@ -267,13 +273,13 @@ export const CAFE_FALLBACK_DATA = {
       "originCredit": "Direct-trade Bukidnon, Mt. Apo, and Sagada Arabica coffee, Davao tablea cacao, and fresh daily merienda."
     },
     "assets": {
-      "hero": "./assets/hero-cafe-table.svg",
-      "drinks": "./assets/craft-drinks.svg",
-      "kitchen": "./assets/craft-kitchen.svg",
-      "diningRoom": "./assets/craft-dining-room.svg",
-      "brewPourover": "./assets/brew-pourover.svg",
-      "brewEspresso": "./assets/brew-espresso.svg",
-      "interior": "./assets/cafe-interior.svg"
+      "hero": "./assets/scenes/hero-table.webp",
+      "drinks": "./assets/scenes/drinks-trio.webp",
+      "kitchen": "./assets/scenes/kitchen-spread.webp",
+      "diningRoom": "./assets/scenes/dining-room.webp",
+      "brewPourover": "./assets/scenes/brew-pour-over.webp",
+      "brewEspresso": "./assets/scenes/brew-espresso.webp",
+      "interior": "./assets/scenes/cafe-interior.webp"
     }
   },
   "menu": {
@@ -389,7 +395,7 @@ export const CAFE_FALLBACK_DATA = {
         "allowIced": true,
         "allowOriginUpgrade": true,
         "defaultTemp": "iced",
-        "image": "./assets/thumbs/ph-spanish-latte.svg"
+        "image": "./assets/menu/spanish-latte.webp"
       },
       {
         "id": "sea-salt-latte",
@@ -417,7 +423,7 @@ export const CAFE_FALLBACK_DATA = {
         "allowIced": true,
         "allowOriginUpgrade": true,
         "defaultTemp": "iced",
-        "image": "./assets/thumbs/ph-seasalt-latte.svg"
+        "image": "./assets/menu/sea-salt-cream-latte.webp"
       },
       {
         "id": "highland-pourover",
@@ -445,7 +451,7 @@ export const CAFE_FALLBACK_DATA = {
         "allowIced": true,
         "allowOriginUpgrade": false,
         "defaultTemp": "hot",
-        "image": "./assets/thumbs/ph-barako-pourover.svg"
+        "image": "./assets/menu/highland-pour-over.webp"
       },
       {
         "id": "iced-americano",
@@ -473,7 +479,7 @@ export const CAFE_FALLBACK_DATA = {
         "allowIced": true,
         "allowOriginUpgrade": true,
         "defaultTemp": "iced",
-        "image": "./assets/thumbs/ph-americano.svg"
+        "image": "./assets/menu/sagada-iced-americano.webp"
       },
       {
         "id": "ube-cream-latte",
@@ -503,7 +509,7 @@ export const CAFE_FALLBACK_DATA = {
         "allowIced": true,
         "allowOriginUpgrade": false,
         "defaultTemp": "iced",
-        "image": "./assets/thumbs/ph-ube-latte.svg"
+        "image": "./assets/menu/ube-cream-latte.webp"
       },
       {
         "id": "davao-tablea-tsokolate",
@@ -532,7 +538,7 @@ export const CAFE_FALLBACK_DATA = {
         "allowIced": true,
         "allowOriginUpgrade": false,
         "defaultTemp": "hot",
-        "image": "./assets/thumbs/ph-tablea-tsokolate.svg"
+        "image": "./assets/menu/davao-tablea-tsokolate.webp"
       },
       {
         "id": "ceremonial-matcha-latte",
@@ -560,7 +566,7 @@ export const CAFE_FALLBACK_DATA = {
         "allowIced": true,
         "allowOriginUpgrade": false,
         "defaultTemp": "iced",
-        "image": "./assets/thumbs/ph-matcha-latte.svg"
+        "image": "./assets/menu/ceremonial-matcha-latte.webp"
       },
       {
         "id": "calamansi-espresso-tonic",
@@ -589,7 +595,7 @@ export const CAFE_FALLBACK_DATA = {
         "allowIced": true,
         "allowOriginUpgrade": false,
         "defaultTemp": "iced",
-        "image": "./assets/thumbs/ph-calamansi-tonic.svg"
+        "image": "./assets/menu/calamansi-espresso-tonic.webp"
       },
       {
         "id": "muscovado-oat-latte",
@@ -617,7 +623,7 @@ export const CAFE_FALLBACK_DATA = {
         "allowIced": true,
         "allowOriginUpgrade": true,
         "defaultTemp": "iced",
-        "image": "./assets/thumbs/ph-muscovado-latte.svg"
+        "image": "./assets/menu/muscovado-oat-latte.webp"
       },
       {
         "id": "buko-pandan-matcha",
@@ -646,7 +652,7 @@ export const CAFE_FALLBACK_DATA = {
         "allowIced": true,
         "allowOriginUpgrade": false,
         "defaultTemp": "iced",
-        "image": "./assets/thumbs/ph-buko-pandan-matcha.svg"
+        "image": "./assets/menu/buko-pandan-matcha.webp"
       },
       {
         "id": "ensaymada-brioche",
@@ -674,7 +680,7 @@ export const CAFE_FALLBACK_DATA = {
         "allowIced": false,
         "allowOriginUpgrade": false,
         "defaultTemp": "room",
-        "image": "./assets/thumbs/ph-ensaymada.svg"
+        "image": "./assets/menu/ensaymada-brioche.webp"
       },
       {
         "id": "ube-cheese-pandesal",
@@ -702,7 +708,7 @@ export const CAFE_FALLBACK_DATA = {
         "allowIced": false,
         "allowOriginUpgrade": false,
         "defaultTemp": "room",
-        "image": "./assets/thumbs/ph-ube-pandesal.svg"
+        "image": "./assets/menu/ube-cheese-pandesal.webp"
       },
       {
         "id": "burnt-basque-cheesecake",
@@ -730,7 +736,7 @@ export const CAFE_FALLBACK_DATA = {
         "allowIced": false,
         "allowOriginUpgrade": false,
         "defaultTemp": "room",
-        "image": "./assets/thumbs/ph-basque-cheesecake.svg"
+        "image": "./assets/menu/burnt-basque-cheesecake.webp"
       },
       {
         "id": "longganisa-silog",
@@ -758,7 +764,7 @@ export const CAFE_FALLBACK_DATA = {
         "allowIced": false,
         "allowOriginUpgrade": false,
         "defaultTemp": "room",
-        "image": "./assets/thumbs/ph-longganisa-silog.svg"
+        "image": "./assets/menu/longganisa-garlic-rice-bowl.webp"
       },
       {
         "id": "beef-tapa-silog",
@@ -786,7 +792,7 @@ export const CAFE_FALLBACK_DATA = {
         "allowIced": false,
         "allowOriginUpgrade": false,
         "defaultTemp": "room",
-        "image": "./assets/thumbs/ph-tapa-silog.svg"
+        "image": "./assets/menu/beef-tapa-bowl.webp"
       },
       {
         "id": "kesong-puti-toast",
@@ -814,7 +820,7 @@ export const CAFE_FALLBACK_DATA = {
         "allowIced": false,
         "allowOriginUpgrade": false,
         "defaultTemp": "room",
-        "image": "./assets/thumbs/ph-kesong-puti-toast.svg"
+        "image": "./assets/menu/kesong-puti-toast.webp"
       }
     ]
   }
